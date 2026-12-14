@@ -144,4 +144,4 @@ One sample per seed per pass, L3-full only (the headline screen is pass 0; two m
 
 <!-- Filled once per participant, after reading the Competition Terms and the README of this branch. -->
 
-- Rules read and accepted by: <!-- TODO(Jerry): @github-handle, YYYY-MM-DD -->
+- Rules read and accepted by: @jerrydjin, 2026-12-13 <!-- TODO(Jerry): @github-handle, YYYY-MM-DD -->
