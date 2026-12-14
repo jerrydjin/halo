@@ -13,7 +13,7 @@ final_review, Best-use Modal, agent model name) stay as TODO in the manifest. --
 - Category (optimization tracks): n/a
 - Reference row (optimization tracks): n/a
 - Best-use tracks: none <!-- TODO(Jerry): modal? Same value as partner_tracks. -->
-- Team lead: @TODO-github-handle
+- Team lead: @jerrydjin
 - Branch of the public fork that holds the final code: submission
 
 ## What changed and why
