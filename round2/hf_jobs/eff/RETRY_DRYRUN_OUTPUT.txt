@@ -1,0 +1,50 @@
+   reward = c * (1 - 0.1 * min(floor(L/512), 8) / 8)   (c = frozen-scorer correct; wrong 0; unfinished masked)
+   L -> r : 100:1.0000, 511:1.0000, 512:0.9875, 1023:0.9875, 1024:0.9750, 1500:0.9750, 2047:0.9625, 2048:0.9500, 3000:0.9375, 4095:0.9125, 4096:0.9000
+   selected 480: {"groups": 480, "n_ge2_correct": 351, "ranking_changed": 154, "length_signal_kept": 307, "same_as_A2": 173, "pairs_ordered_continuous": 764, "pairs_ordered_binned": 561, "groups_with_tie_among_correct_after_binning": 154}
+   all 2812 mixed: {"groups": 2812, "n_ge2_correct": 2072, "ranking_changed": 875, "length_signal_kept": 1794, "same_as_A2": 1018, "pairs_ordered_continuous": 4430, "pairs_ordered_binned": 3370, "groups_with_tie_among_correct_after_binning": 876}
+   seeds [342012, 344549] distinct 480 strata {'L1-full': 27, 'L3-full': 250, 'L3-mid': 113, 'L3-mini': 90} completions 1783 correct 1038
+[OK] 1 groups: 480 mixed groups / 60 steps x 8, sha256 4bf4836ac43e8766.. (rebuild identical: True); input check ok=True, tampered sha refused=True ['groups sha256 mismatch']
+   diff vs A2: {"init_adapter": ["/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50", "/tmp/effwork/ckpt50"], "max_steps": [40, 60], "output_dir": ["checkpoints/interp-pivot-fs-grpo_a2-lora", "checkpoints/eff-retry-a2-lora"], "save_total_limit": [3, 5]}
+   plan-only: EFF_TRAIN_PLAN_OK {"rows": 480, "max_steps": 60, "grad_accum": 8, "lr": 5e-05, "rows_needed": 480, "save_steps": 20}
+[OK] 2 config: accum 8, 60 steps, lr 5e-5 cosine warmup 3, saves at 20/40/60 (save_steps 20; limit 5), 480 rows needed = 480 given; --groups-dir together with --prerendered refused
+   synthetic steady -0.4: trip at None
+   synthetic one spike -2.0 at step 30: trip at None
+   synthetic slow drift (-0.5, -0.02/step from 10): trip at 28 (rolling mean -0.81)
+   synthetic fast drift (-0.5, -0.12/step from 12): trip at 18 (rolling mean -0.87)
+   synthetic dips to -0.85 for 4 steps: trip at None
+   synthetic dips to -0.85 for 5 steps: trip at 25 (rolling mean -0.86)
+   REAL failed 265-step run: 265 logged steps, per-step logp min -3.666 max -0.475; guard (window 5, floor -0.8) trips at step 40 (rolling -0.805)
+   REAL A2 (40 steps, healthy): 40 logged steps, per-step logp min -0.688 max -0.490; guard (window 5, floor -0.8) never trips
+   trainer: [grpo] LOGP_GUARD stop+save at step 17: rolling mean -0.87 < -0.8 over 5 steps
+   trainer: global_step at exit 17 of max_steps 60; guard record {"step": 17, "rolling_mean_logp": -0.87, "window": 5, "floor": -0.8, "values": [-0.63, -0.75, -0.87, -0.99, -1.11]}
+   trainer: checkpoints ['checkpoint-17']
+   trainer: TINY_TRAINER_GUARD_OK
+[OK] 3 guard: synthetic trips {'steady -0.4': None, 'one spike -2.0 at step 30': None, 'slow drift (-0.5, -0.02/step from 10)': 28, 'fast drift (-0.5, -0.12/step from 12)': 18, 'dips to -0.85 for 4 steps': None, 'dips to -0.85 for 5 steps': 25}; non-finite/missing values ignored=True; real Trainer: stop + save + clean exit; failed-run replay trips at 40, A2 replay trips at None
+   all healthy: arms ['c20', 'c40', 'c60'] skipped [] window means {c20: -0.4, c40: -0.4, c60: -0.4}
+   drops below -1.0 after step 30: arms ['c20'] skipped ['c40', 'c60'] window means {c20: -0.4, c40: -1.2, c60: -1.2}
+   -1.5 from step 21 (c20 window ends at step 20): arms ['c20'] skipped ['c40', 'c60'] window means {c20: -0.4, c40: -1.5, c60: -1.5}
+   stopped at 37 (ckpt 20 and 37 exist): arms ['c20'] skipped [] window means {c20: -0.4}
+   all below -1.0: arms [] skipped ['c20', 'c40', 'c60'] window means {c20: -1.5, c40: -1.5, c60: -1.5}
+   CLI: EVAL_ARGS --arm ckpt50=/bucket/adapter/ckpt50 --arm c20=/bucket/out/eff/eff-retry-train_JOBID/ckpt/checkpoint-20
+   CLI, nothing survives: exit 3 | NO_EVAL: every scheduled checkpoint is below the pre-filter floor or missing; do not launch the eval
+   REAL failed-run logs read at steps 20/40/60: arms ['c20', 'c40'] skipped ['c60'] window means {c20: -0.5415, c40: -0.805, c60: -1.6347}
+[OK] 4 prefilter: skips a scheduled checkpoint whose last-5-logged-step mean logp < -1.0; ckpt-50 always arm 1; the guard-stop checkpoint is never an arm; no survivors -> exit 3, no eval
+   (a) a REAL trip on fake records (nothing parses, success 0 < 6/30):
+      [eff-eval] guard c20 {"checks": {"cwf": true, "success_floor": false, "empty_le_10pct": false, "median_finished_len_ge_300": false}, "trip_stop": true, "success": 0, "cwf": 0.0, "ref_cwf": 0.0}
+      [eff-eval] EARLY STOP at c20 not generated: ['c40', 'c60']
+      EFF_EVAL {"mode": "retry30", "arms": {"c20": {"success": 0, "finished": 20, "cwf_rate": 0.0, "mean_tokens_all": 144.5}, "ckpt50": {"success": 0, "finished": 20, "cwf_rate": 0.0, "mean_tokens_all": 184.5}}, "dev_pick": {"stop": tru
+      records per arm: {'ckpt50': 30, 'c20': 30, 'c40': 0, 'c60': 0} | generation order: [('ckpt50', 0), ('c20', 0)]
+   (b) scripted guards [pass, TRIP]: stopped at c40 records {'ckpt50': 30, 'c20': 30, 'c40': 30, 'c60': 0} pick None
+   (c) scripted guards [pass, pass, pass] (cycled): early_stop {'arm': None} records {'ckpt50': 30, 'c20': 30, 'c40': 30, 'c60': 30} dev_pick {'stop': False, 'pick': 'c20'}
+   (d) non-fresh seeds refused: retry30 seeds must lie in the fresh block 430000-430029
+[OK] 5 early stop: ckpt-50 first (PEFT default) then c20, c40, c60 arm-major; guard checked after each candidate arm; first trip stops (later arms never generated); records.json + log.json rewritten after every batch; seeds must lie in 430000-430029
+   retry-train: flavor h200, timeout 1800 s, cap USD 2.5823
+     argv: hf jobs run --detach --flavor h200 --timeout 1800s --name eff-retry-train --label eff=1 -e CODE_SHA=0000000000000000000000000000000000000000 -e HF_HOME=/tmp/hf -e HF_XET_HIGH_PERFORMANCE=1 -e PYTHONUNBUFFERED=1 -v hf://buckets/jerrydjin/halo-tl20-eval:/bucket public.ecr.aws/whitecircle/halo:hopper-1.3.0 -- bash /bucket/code/0000000000000000000000000000000000000000/round2/hf_jobs/eff/eff_job_entry.sh train eff-retry-train --prerendered /bucket/groups/eff_retry --config /tmp/code/round2/hf_jobs/eff/configs/eff-retry-a2.yaml --logp-guard-floor=-0.8 --logp-guard-window 5 --prefilter-floor=-1.0 --timeout-s 1800
+   retry-eval: flavor h200, timeout 3600 s, cap USD 5.0813
+     argv: hf jobs run --detach --flavor h200 --timeout 3600s --name eff-retry-eval --label eff=1 -e CODE_SHA=0000000000000000000000000000000000000000 -e HF_HOME=/tmp/hf -e HF_XET_HIGH_PERFORMANCE=1 -e PYTHONUNBUFFERED=1 -v hf://buckets/jerrydjin/halo-tl20-eval:/bucket public.ecr.aws/whitecircle/halo:hopper-1.3.0 -- bash /bucket/code/0000000000000000000000000000000000000000/round2/hf_jobs/eff/eff_job_entry.sh eval eff-retry-eval --ref ckpt50 --seeds 430000-430029 --mode retry30 --early-stop --job-index 5 --arm ckpt50=/bucket/adapter/ckpt50 --arm c20=/bucket/out/eff/eff-retry-train_JOBID/ckpt/checkpoint-20
+   launcher (live balance faked at 98.2493): floor check:    balance - open caps - this cap = $95.6670 (floor $46.67) | DRY: guard passes; add --launch to submit | REFUSED: retry presets need a NEW approval; --autorecharge-off-confirmed must cite it (text containing 'retry'); the 2026-12-09 'Training shot' approval ended in a STOP
+   open cap 46.00 + retry-eval cap 5.08 vs floor 46.67: 0 ['floor check:    balance - open caps - this cap = $47.1680 (floor $46.67)', 'DRY: guard passes; add --launch to submit']
+   open cap 47.00 + retry-eval cap 5.08 vs floor 46.67: 3 ['floor check:    balance - open caps - this cap = $46.1680 (floor $46.67)', 'REFUSED: spent $58.42 + open caps $47.00 + this cap $5.08 > total cap $110.00', 'REFUSED: balance would fall below the $46.67 floor ($46.17)']
+   local pack (no upload): rc 0, retry files present True; last line: EFF_PACK_OK
+[OK] 6 job spec: train 1800 s cap USD 2.58, eval 3600 s cap USD 5.08; launcher refuses without a retry approval and when open caps push balance below the 46.67 floor; pack contains the retry files
+EFF_RETRY_DRYRUN_OK

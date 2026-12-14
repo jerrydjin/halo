@@ -1,0 +1,18 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-8mAFUwBqvvAv6t6l5fX9vb
+✓ Created objects.
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/modal_pivot_vllm.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-staging/round2/r2_second_pass.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal
+├── ✓ Created Function remote_probe.
+├── ✓ Created Function remote_sample.
+└── ✓ Created Function preflight.
+[pivot] spawned sample call_id fc-01M93Y51Q0NHQ3YP92YAQW7TK6
+[modal-client] 2026-12-05T20:26:07+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/jerrydjin/main/ap-8mAFUwBqvvAv6t6l5fX9vb

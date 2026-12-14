@@ -1,0 +1,6 @@
+# Fail-fast gate for the forced-stop training round (sft_health_gate semantics: checked after the first 3 logged steps, first step excluded from s/step).
+# Estimate 12.5 s/step (forced rows ~3.65k tokens; GRPO measured 9.6); abort if it blows past the estimate: > 20 s/step (1.6x) would overrun the priced timeout.
+check_after_steps: 3
+max_seconds_per_step: 20
+max_peak_mem_gib: 120
+max_loss_increase: 1.0e+6

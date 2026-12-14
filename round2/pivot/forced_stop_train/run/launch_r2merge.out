@@ -1,0 +1,24 @@
+stage r2merge file ../grpo_r2/modal_r2_merge.py timeout 1500 deadline 1488 watchdog 1500 worst_usd 0.1975 stage_cap 0.30 cumulative_spent 20.28
+preflight marker present (/workspace/r2push/round2/pivot/forced_stop_train/run/PREFLIGHT_OK_r2merge_76d85e9a9d5ad8b5)
+launch_utc 2026-12-08T13:19:54Z r2merge deadline 1488 watchdog 1500 cap 0.30 worst 0.1975 cum_before 20.28
+watchdog pid 1286875
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_train.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_vllm.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_tiny_model.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/build_r2_groups.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/compare_lp.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/convert_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/fresh_seeds_r2.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/hf_score_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/merge_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_hfscore.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_merge.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_sample.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/r2_sample_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/test_convert_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/test_merge_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/test_r2_sample.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/out/hf_ref.json
+├── ✓ Created Function remote_merge.
+└── ✓ Created Function preflight.
+[pivot] spawned r2 merge call_id fc-01M9AWZD06Q46NTF5A9D268DQ9

@@ -1,0 +1,73 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-OwoYfFIVysWp5ejbEV676M
+✓ Created objects.
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/modal_preflight_trai
+│   n.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/halo
+├── ✓ Uploaded /workspace/halo-pkg/repo/scripts
+├── ✓ Uploaded /workspace/halo-pkg/repo/competition
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/configs/grpo_health_gate_pivot.yaml
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_tiny_model.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo/grpo_callbacks.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/grpo/run_tiny_offline_grpo.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs_health_ga
+│   te.yaml
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fixtures
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/adapter_keycheck.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_common.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_offline_grpo.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_stage.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/build_groups.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/run_tiny_fs_grpo.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/tiny_fs_body.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-reinforce
+│   -from-base.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-reinforce
+│   -from-grpo50.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-combined-
+│   grpo-plus-forced.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-combined-
+│   from-grpo50.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-fix-from-
+│   ckpt50.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-ansstop-f
+│   rom-ckpt50.yaml
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/tokenizer.json
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/tokenizer_config.json
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/chat_template.jinja
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/config.json
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/groups.jsonl
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/combined.jsonl
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/fix.jsonl
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/fix_b.jsonl
+├── ✓ Created Function preflight_fs.
+├── ✓ Created Function remote_fs_train.
+└── ✓ Created Function remote_fs_train_c.
+[pivot] spawned fs_train arm=ansstop50 call_id fc-01M962FSJSZR8XP2Y5E72CEFA0
+[fs] 0.2 fs_offline_grpo: dataset /workspace/fs_data/fix_b.jsonl pre-rendered rows=777
+[modal-client] 2026-12-06T16:20:23+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/jerrydjin/main/ap-OwoYfFIVysWp5ejbEV676M

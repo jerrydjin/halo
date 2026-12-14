@@ -1,0 +1,102 @@
+{
+ "items": [
+  {
+   "seed": 356984,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 356985,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356986,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356987,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356988,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356989,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356990,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356991,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356992,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356993,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 356994,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 356995,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 356996,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 356997,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 356998,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 356999,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 357000,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 357001,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 357002,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 357003,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 357004,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 357005,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 357006,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 357007,
+   "stratum": "L3-mid"
+  }
+ ],
+ "n": 24,
+ "sha256": "136a1acd45fb039874a7756d6a98908b4feaac8a0ef8a1e4acc47b5bd7e6efc0"
+}

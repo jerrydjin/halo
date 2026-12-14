@@ -1,0 +1,24 @@
+{
+ "verdict": "INCONCLUSIVE",
+ "n": 128,
+ "vllm_base_vs_hf_base": {
+  "mean_abs_diff": 0.08753579123785582,
+  "max_abs_diff": 1.7107982635498047,
+  "n": 128
+ },
+ "vllm_lora_vs_hf_lora": {
+  "mean_abs_diff": 0.08972753985367432,
+  "max_abs_diff": 1.2256450653076172,
+  "n": 128
+ },
+ "hf_lora_vs_hf_base": {
+  "mean_abs_diff": 0.13811781930778128,
+  "max_abs_diff": 1.9345169067382812,
+  "n": 128
+ },
+ "vllm_lora_vs_vllm_base": {
+  "mean_abs_diff": 0.14862042078239995,
+  "max_abs_diff": 1.4404935836791992,
+  "n": 128
+ }
+}

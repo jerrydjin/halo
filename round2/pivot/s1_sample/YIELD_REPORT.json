@@ -1,0 +1,360 @@
+{
+ "by_stratum": {
+  "L3-full": {
+   "items": 248,
+   "samples": 992,
+   "finish_rate": 0.3,
+   "correct_when_finished": [
+    265,
+    298
+   ],
+   "second_pass_among_correct": [
+    97,
+    265
+   ],
+   "candidate_samples": 168,
+   "per_sample_accept_rate": 0.1694,
+   "items_accepted": 89,
+   "per_item_yield": 0.3589,
+   "per_item_yield_wilson": [
+    0.302,
+    0.42
+   ],
+   "candidates_per_item_hist": {
+    "0": 159,
+    "1": 37,
+    "2": 32,
+    "3": 13,
+    "4": 7
+   },
+   "candidate_len": {
+    "n": 168,
+    "min": 769,
+    "p10": 997,
+    "median": 1406,
+    "p90": 1842,
+    "max": 2019,
+    "mean": 1404.8
+   },
+   "selected_len": {
+    "n": 89,
+    "min": 769,
+    "p10": 955,
+    "median": 1291,
+    "p90": 1836,
+    "max": 2015,
+    "mean": 1351.0
+   },
+   "mean_len_gain_from_shortest_of_k": 176.0,
+   "reasons": {
+    "not_finished": 694,
+    "accepted_candidate": 168,
+    "second_pass": 97,
+    "wrong:wrong_circuit": 33
+   }
+  },
+  "L2-mid": {
+   "items": 40,
+   "samples": 160,
+   "finish_rate": 1.0,
+   "correct_when_finished": [
+    152,
+    160
+   ],
+   "second_pass_among_correct": [
+    0,
+    152
+   ],
+   "candidate_samples": 152,
+   "per_sample_accept_rate": 0.95,
+   "items_accepted": 39,
+   "per_item_yield": 0.975,
+   "per_item_yield_wilson": [
+    0.871,
+    0.996
+   ],
+   "candidates_per_item_hist": {
+    "0": 1,
+    "1": 0,
+    "2": 1,
+    "3": 2,
+    "4": 36
+   },
+   "candidate_len": {
+    "n": 152,
+    "min": 198,
+    "p10": 309,
+    "median": 560,
+    "p90": 793,
+    "max": 1856,
+    "mean": 559.9
+   },
+   "selected_len": {
+    "n": 39,
+    "min": 198,
+    "p10": 268,
+    "median": 330,
+    "p90": 580,
+    "max": 681,
+    "mean": 381.4
+   },
+   "mean_len_gain_from_shortest_of_k": 178.4,
+   "reasons": {
+    "accepted_candidate": 152,
+    "wrong:causal_ok_distractor_wrong": 8
+   }
+  },
+  "L2-full": {
+   "items": 40,
+   "samples": 160,
+   "finish_rate": 0.969,
+   "correct_when_finished": [
+    143,
+    155
+   ],
+   "second_pass_among_correct": [
+    0,
+    143
+   ],
+   "candidate_samples": 143,
+   "per_sample_accept_rate": 0.8938,
+   "items_accepted": 38,
+   "per_item_yield": 0.95,
+   "per_item_yield_wilson": [
+    0.835,
+    0.986
+   ],
+   "candidates_per_item_hist": {
+    "0": 2,
+    "1": 1,
+    "2": 1,
+    "3": 4,
+    "4": 32
+   },
+   "candidate_len": {
+    "n": 143,
+    "min": 236,
+    "p10": 334,
+    "median": 529,
+    "p90": 980,
+    "max": 1960,
+    "mean": 612.8
+   },
+   "selected_len": {
+    "n": 38,
+    "min": 236,
+    "p10": 265,
+    "median": 377,
+    "p90": 618,
+    "max": 1924,
+    "mean": 464.3
+   },
+   "mean_len_gain_from_shortest_of_k": 185.2,
+   "reasons": {
+    "accepted_candidate": 143,
+    "wrong:causal_ok_distractor_wrong": 12,
+    "not_finished": 5
+   }
+  },
+  "L1-full": {
+   "items": 180,
+   "samples": 720,
+   "finish_rate": 0.472,
+   "correct_when_finished": [
+    336,
+    340
+   ],
+   "second_pass_among_correct": [
+    255,
+    336
+   ],
+   "candidate_samples": 81,
+   "per_sample_accept_rate": 0.1125,
+   "items_accepted": 60,
+   "per_item_yield": 0.3333,
+   "per_item_yield_wilson": [
+    0.269,
+    0.405
+   ],
+   "candidates_per_item_hist": {
+    "0": 120,
+    "1": 42,
+    "2": 15,
+    "3": 3,
+    "4": 0
+   },
+   "candidate_len": {
+    "n": 81,
+    "min": 523,
+    "p10": 1117,
+    "median": 1560,
+    "p90": 1953,
+    "max": 2013,
+    "mean": 1500.6
+   },
+   "selected_len": {
+    "n": 60,
+    "min": 523,
+    "p10": 884,
+    "median": 1446,
+    "p90": 1953,
+    "max": 2013,
+    "mean": 1453.6
+   },
+   "mean_len_gain_from_shortest_of_k": 174.0,
+   "reasons": {
+    "second_pass": 255,
+    "not_finished": 380,
+    "accepted_candidate": 81,
+    "wrong:wrong_features": 3,
+    "wrong:right_features_wrong_gate": 1
+   }
+  },
+  "L3-mini": {
+   "items": 140,
+   "samples": 558,
+   "finish_rate": 0.254,
+   "correct_when_finished": [
+    134,
+    142
+   ],
+   "second_pass_among_correct": [
+    61,
+    134
+   ],
+   "candidate_samples": 73,
+   "per_sample_accept_rate": 0.1308,
+   "items_accepted": 49,
+   "per_item_yield": 0.35,
+   "per_item_yield_wilson": [
+    0.276,
+    0.432
+   ],
+   "candidates_per_item_hist": {
+    "0": 91,
+    "1": 32,
+    "2": 11,
+    "3": 5,
+    "4": 1
+   },
+   "candidate_len": {
+    "n": 73,
+    "min": 1025,
+    "p10": 1222,
+    "median": 1632,
+    "p90": 1975,
+    "max": 2041,
+    "mean": 1589.2
+   },
+   "selected_len": {
+    "n": 49,
+    "min": 1025,
+    "p10": 1134,
+    "median": 1563,
+    "p90": 1957,
+    "max": 2015,
+    "mean": 1535.3
+   },
+   "mean_len_gain_from_shortest_of_k": 222.3,
+   "reasons": {
+    "not_finished": 416,
+    "accepted_candidate": 73,
+    "second_pass": 61,
+    "wrong:wrong_circuit": 8
+   }
+  },
+  "L3-mid": {
+   "items": 133,
+   "samples": 532,
+   "finish_rate": 0.259,
+   "correct_when_finished": [
+    120,
+    138
+   ],
+   "second_pass_among_correct": [
+    40,
+    120
+   ],
+   "candidate_samples": 80,
+   "per_sample_accept_rate": 0.1504,
+   "items_accepted": 48,
+   "per_item_yield": 0.3609,
+   "per_item_yield_wilson": [
+    0.284,
+    0.445
+   ],
+   "candidates_per_item_hist": {
+    "0": 85,
+    "1": 28,
+    "2": 11,
+    "3": 6,
+    "4": 3
+   },
+   "candidate_len": {
+    "n": 80,
+    "min": 701,
+    "p10": 1089,
+    "median": 1455,
+    "p90": 1870,
+    "max": 2018,
+    "mean": 1462.2
+   },
+   "selected_len": {
+    "n": 48,
+    "min": 701,
+    "p10": 963,
+    "median": 1464,
+    "p90": 1838,
+    "max": 2018,
+    "mean": 1428.5
+   },
+   "mean_len_gain_from_shortest_of_k": 229.8,
+   "reasons": {
+    "not_finished": 394,
+    "accepted_candidate": 80,
+    "wrong:wrong_circuit": 18,
+    "second_pass": 40
+   }
+  }
+ },
+ "totals": {
+  "accepted_informative": 246,
+  "accepted_l2_raw": 77,
+  "accepted_l2_counted": 60,
+  "accepted_full_targets": 24,
+  "accepted_total_counted": 330,
+  "target": 300,
+  "informative_item_yield": 0.3509,
+  "informative_item_yield_wilson": [
+   0.316,
+   0.387
+  ],
+  "informative_sample_accept_rate": 0.1435,
+  "informative_selected_len": {
+   "n": 246,
+   "min": 523,
+   "p10": 992,
+   "median": 1434,
+   "p90": 1890,
+   "max": 2018,
+   "mean": 1427.8
+  },
+  "stop_rule_300_met": true,
+  "sft_rows": 426,
+  "rows_sha256": "227ca639a34f175c081a16c9a58f79e6e5be16172b3a2fa680b909d5e1ea56e0"
+ },
+ "full": {
+  "targets": 64,
+  "trajectories": 256,
+  "candidates": 45,
+  "buckets": {
+   "success": 48,
+   "wrong_circuit": 178,
+   "truncated": 18,
+   "distractor": 12
+  },
+  "second_pass": 3,
+  "not_all_finished": 8,
+  "targets_accepted": 24
+ }
+}

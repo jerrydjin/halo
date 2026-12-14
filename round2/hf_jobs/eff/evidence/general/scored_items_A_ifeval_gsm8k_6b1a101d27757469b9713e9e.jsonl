@@ -1,0 +1,672 @@
+{"key": "ifeval:1000", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1278, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1000", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1271, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1001", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 620, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1001", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 658, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1012", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 462, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1012", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 564, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1051", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 191, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1051", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 223, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1082", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 370, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:1082", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 480, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1107", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 398, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1107", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 423, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1127", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 285, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1127", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 311, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1128", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 182, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1128", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 176, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1129", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 951, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1129", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 822, "prompt_loose": false, "inst_strict": [true, true], "inst_loose": [false, true]}
+{"key": "ifeval:1130", "task": "ifeval", "arm": "adapter", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:1130", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:1131", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 578, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1131", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 556, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1132", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1190, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1132", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 869, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1148", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 198, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1148", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 219, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1153", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 269, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1153", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 364, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1162", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 487, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1162", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 289, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1174", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 572, "prompt_loose": false, "inst_strict": [false, true, true], "inst_loose": [false, true, true]}
+{"key": "ifeval:1174", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 652, "prompt_loose": false, "inst_strict": [false, true, true], "inst_loose": [false, true, true]}
+{"key": "ifeval:1180", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 346, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1180", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 447, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1187", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 306, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1187", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 381, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1203", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1356, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1203", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1805, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1216", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 1602, "prompt_loose": false, "inst_strict": [true, false], "inst_loose": [true, false]}
+{"key": "ifeval:1216", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1692, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1217", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 886, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1217", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1050, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1219", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1169, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1219", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1259, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1220", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 337, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1220", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 343, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1242", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 242, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1242", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 183, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1248", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 555, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1248", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 514, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1258", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1305, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1258", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1326, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1259", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 377, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1259", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 567, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1268", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 451, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1268", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 337, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1307", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1076, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1307", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 961, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1332", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 621, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1332", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 795, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1348", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 635, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1348", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 655, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1375", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 306, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1375", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 570, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1377", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 517, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1377", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 510, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1379", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1607, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1379", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1914, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1381", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 395, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1381", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 487, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1392", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 686, "prompt_loose": false, "inst_strict": [true, true, false], "inst_loose": [true, true, false]}
+{"key": "ifeval:1392", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 883, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1393", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 279, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1393", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 370, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1402", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1695, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1402", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1889, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:142", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 423, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:142", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 395, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:143", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 312, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:143", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 325, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1476", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 317, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1476", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 245, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1480", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 543, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1480", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 525, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1516", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1101, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1516", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1013, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:152", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 1756, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:152", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1558, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1531", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1048, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1531", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1184, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1537", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 390, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1537", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 406, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1546", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 667, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:1546", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 636, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1548", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 384, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1548", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 476, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1551", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 490, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1551", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 453, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1566", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 773, "prompt_loose": true, "inst_strict": [false], "inst_loose": [true]}
+{"key": "ifeval:1566", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 987, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1582", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 354, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1582", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 402, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:16", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 635, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:16", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 531, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1601", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 524, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1601", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 605, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1619", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 811, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1619", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 525, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:163", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 776, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:163", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 837, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1634", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 269, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1634", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 293, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1643", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1735, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1643", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1585, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1645", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 536, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:1645", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 460, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1656", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 443, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1656", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 529, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1658", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 389, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1658", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 495, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1667", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1356, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1667", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1439, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:167", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 741, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:167", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1053, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1675", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 226, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1675", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 286, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1686", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 609, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1686", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 662, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1691", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 764, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1691", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1278, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1730", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 781, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1730", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 727, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1738", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 148, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1738", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 235, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1739", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 371, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1739", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 339, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1759", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 401, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1759", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 384, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1781", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1848, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1781", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1823, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:179", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1575, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:179", "task": "ifeval", "arm": "base", "correct": true, "finished": false, "n_tokens": 2048, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1793", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 863, "prompt_loose": true, "inst_strict": [false, true], "inst_loose": [true, true]}
+{"key": "ifeval:1793", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 608, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1802", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 255, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1802", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 318, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1823", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1561, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1823", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1585, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1837", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1150, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1837", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 914, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1843", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 139, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:1843", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 175, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:1879", "task": "ifeval", "arm": "adapter", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:1879", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1821, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1883", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 2022, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1883", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false, false], "inst_loose": [false, false]}
+{"key": "ifeval:19", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1433, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:19", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false, false], "inst_loose": [false, false]}
+{"key": "ifeval:1922", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 733, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1922", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1061, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:1928", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 557, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1928", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 698, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:1967", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 286, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:1967", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 513, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:201", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 1945, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:201", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:2010", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 478, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2010", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 766, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2015", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 237, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2015", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 197, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:202", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 293, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:202", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 190, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:2028", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 545, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2028", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 735, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2034", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 312, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2034", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 476, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2041", "task": "ifeval", "arm": "adapter", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:2041", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1590, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2070", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 437, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2070", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 335, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2071", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 230, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2071", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 313, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2084", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 634, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2084", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 884, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2097", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 735, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2097", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1297, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2107", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 507, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2107", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 570, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2136", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 187, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2136", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 235, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2143", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 368, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2143", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 433, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2162", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 623, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2162", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 442, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2169", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1239, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2169", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1177, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:218", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 569, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:218", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 919, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2180", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 733, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2180", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1050, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:219", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 192, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:219", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 200, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2207", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 265, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2207", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 349, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2215", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 474, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2215", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 505, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2229", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1136, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2229", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1251, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2243", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 754, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2243", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 848, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2246", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1196, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2246", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1111, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2253", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 558, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2253", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 473, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2265", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 380, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2265", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 473, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2266", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 529, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2266", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 435, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2268", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 222, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2268", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 222, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2304", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 654, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2304", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1078, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2314", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 114, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2314", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 153, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2324", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 398, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2324", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 469, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2328", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 624, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2328", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 626, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2355", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 434, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2355", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 357, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2357", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 745, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2357", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 607, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2359", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 413, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2359", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 472, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2372", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 489, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2372", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 618, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2383", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 239, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2383", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 354, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2391", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 824, "prompt_loose": false, "inst_strict": [true, false], "inst_loose": [true, false]}
+{"key": "ifeval:2391", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 847, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2392", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 452, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2392", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 399, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2395", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 614, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2395", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 588, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:24", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 847, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:24", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 561, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2404", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 237, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2404", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 323, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2422", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 597, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2422", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 1075, "prompt_loose": true, "inst_strict": [false, true], "inst_loose": [true, true]}
+{"key": "ifeval:2436", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 305, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2436", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 282, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2449", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 823, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2449", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 531, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2457", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 346, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2457", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 285, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2464", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 848, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2464", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1102, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2465", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 459, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2465", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 466, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2467", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 539, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2467", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 551, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:247", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 712, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:247", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 655, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2471", "task": "ifeval", "arm": "adapter", "correct": true, "finished": false, "n_tokens": 2048, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2471", "task": "ifeval", "arm": "base", "correct": true, "finished": false, "n_tokens": 2048, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2475", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 370, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2475", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 386, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2485", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 257, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2485", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 242, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2515", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 179, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2515", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 181, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2549", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 735, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2549", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 826, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2563", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 664, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2563", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 981, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2567", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 487, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2567", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 792, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2571", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 188, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2571", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 96, "prompt_loose": false, "inst_strict": [false, true, true], "inst_loose": [false, true, true]}
+{"key": "ifeval:2583", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 355, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2583", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 361, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2589", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 659, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2589", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 469, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2596", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 780, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2596", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1334, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2616", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 371, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2616", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 447, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:2628", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 424, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2628", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 543, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2637", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 994, "prompt_loose": false, "inst_strict": [true, false], "inst_loose": [true, false]}
+{"key": "ifeval:2637", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1382, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2649", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 402, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2649", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 265, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2667", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 200, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2667", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 243, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2685", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 764, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2685", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1467, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2704", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 874, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2704", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1405, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2716", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 917, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2716", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 678, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2724", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 618, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2724", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 874, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2728", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 488, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2728", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 584, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2736", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 558, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:2736", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 453, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:2739", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1166, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2739", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1531, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2759", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 366, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2759", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 301, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2765", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 548, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2765", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 794, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:279", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 1440, "prompt_loose": true, "inst_strict": [false, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:279", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1431, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2807", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 436, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2807", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 408, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2817", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 627, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2817", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 750, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2828", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 600, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2828", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 437, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2832", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 474, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2832", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 426, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2844", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 768, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2844", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 756, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2857", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1177, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2857", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 935, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2859", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 250, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2859", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 298, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2887", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 447, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2887", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 607, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2889", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 808, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2889", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 620, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2904", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1179, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2904", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1602, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2908", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 338, "prompt_loose": false, "inst_strict": [true, false], "inst_loose": [true, false]}
+{"key": "ifeval:2908", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 433, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:2925", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 458, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2925", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 411, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:295", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 406, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:295", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 391, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2957", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1191, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2957", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1656, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:296", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 985, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:296", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 990, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:2985", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 507, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:2985", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 450, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3001", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 251, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3001", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 210, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3025", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 232, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3025", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 331, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3041", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 443, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3041", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 569, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3048", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 1143, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:3048", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:3057", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 331, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3057", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 263, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3063", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 563, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3063", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 492, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3069", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 712, "prompt_loose": true, "inst_strict": [true, false, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3069", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 978, "prompt_loose": true, "inst_strict": [true, false, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3071", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 742, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3071", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 494, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3091", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 620, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3091", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 609, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3112", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 345, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3112", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 558, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3114", "task": "ifeval", "arm": "adapter", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [true, false, false], "inst_loose": [true, false, false]}
+{"key": "ifeval:3114", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false, true, false], "inst_loose": [false, true, false]}
+{"key": "ifeval:3130", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 354, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3130", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 285, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3131", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 641, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3131", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 661, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3166", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 229, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3166", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 255, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3186", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 799, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3186", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1520, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3188", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 546, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3188", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 980, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:32", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1678, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:32", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1413, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3204", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 778, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3204", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1039, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:321", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 965, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:321", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1188, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3223", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 836, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3223", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 665, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3224", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 875, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3224", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1040, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3263", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 268, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3263", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 469, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3280", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 561, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3280", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 538, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3281", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 641, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3281", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1018, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3305", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 992, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3305", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1223, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3327", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1174, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3327", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1116, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3335", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 786, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3335", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 630, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3351", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 703, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3351", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 549, "prompt_loose": false, "inst_strict": [false, true], "inst_loose": [false, true]}
+{"key": "ifeval:3362", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 577, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3362", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 776, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3367", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 436, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3367", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 400, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:337", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 899, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:337", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1380, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3380", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 400, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3380", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 705, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3407", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 1654, "prompt_loose": true, "inst_strict": [true, false], "inst_loose": [true, true]}
+{"key": "ifeval:3407", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false, false], "inst_loose": [false, false]}
+{"key": "ifeval:3414", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 774, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3414", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1222, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3424", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 352, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3424", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 685, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3425", "task": "ifeval", "arm": "adapter", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:3425", "task": "ifeval", "arm": "base", "correct": false, "finished": true, "n_tokens": 1679, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:3428", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 864, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3428", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 851, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3429", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 2026, "prompt_loose": false, "inst_strict": [true, false], "inst_loose": [true, false]}
+{"key": "ifeval:3429", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [true, false], "inst_loose": [true, false]}
+{"key": "ifeval:3439", "task": "ifeval", "arm": "adapter", "correct": true, "finished": false, "n_tokens": 2048, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3439", "task": "ifeval", "arm": "base", "correct": false, "finished": false, "n_tokens": 2048, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:3445", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 480, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3445", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 474, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3453", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 382, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3453", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 369, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3455", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 492, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3455", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 494, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3502", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 342, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3502", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 469, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3538", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1400, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3538", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1218, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3540", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 554, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3540", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 508, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3549", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1039, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3549", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1492, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3563", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 194, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3563", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 224, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3569", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1074, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3569", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 1224, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3572", "task": "ifeval", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 166, "prompt_loose": false, "inst_strict": [false], "inst_loose": [false]}
+{"key": "ifeval:3572", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 175, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3606", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 269, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3606", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 304, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3629", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 733, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3629", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 466, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3644", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 686, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3644", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 836, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3669", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 438, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3669", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 953, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3672", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 211, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3672", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 177, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+{"key": "ifeval:3680", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 773, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3680", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 709, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3682", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 558, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3682", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 662, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3697", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 713, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3697", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 801, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3709", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 417, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3709", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 564, "prompt_loose": true, "inst_strict": [true, true], "inst_loose": [true, true]}
+{"key": "ifeval:3719", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 600, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3719", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 492, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3743", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 461, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3743", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 363, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3749", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 77, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3749", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 54, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3750", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 136, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3750", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 113, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3752", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 123, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3752", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 169, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3753", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 63, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3753", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 63, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3755", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 85, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3755", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 99, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3757", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 92, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "ifeval:3757", "task": "ifeval", "arm": "base", "correct": true, "finished": true, "n_tokens": 70, "prompt_loose": true, "inst_strict": [true], "inst_loose": [true]}
+{"key": "gsm8k:12", "task": "gsm8k", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 482, "extracted": "12"}
+{"key": "gsm8k:12", "task": "gsm8k", "arm": "base", "correct": false, "finished": true, "n_tokens": 505, "extracted": "12"}
+{"key": "gsm8k:14", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 187, "extracted": "60"}
+{"key": "gsm8k:14", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 190, "extracted": "60"}
+{"key": "gsm8k:69", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 96, "extracted": "60"}
+{"key": "gsm8k:69", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 99, "extracted": "60"}
+{"key": "gsm8k:72", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 161, "extracted": "221"}
+{"key": "gsm8k:72", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 188, "extracted": "221"}
+{"key": "gsm8k:83", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 88, "extracted": "600"}
+{"key": "gsm8k:83", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 108, "extracted": "600"}
+{"key": "gsm8k:84", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 218, "extracted": "15"}
+{"key": "gsm8k:84", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 219, "extracted": "15"}
+{"key": "gsm8k:87", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 724, "extracted": "9360"}
+{"key": "gsm8k:87", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 453, "extracted": "9,360"}
+{"key": "gsm8k:99", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 245, "extracted": "58"}
+{"key": "gsm8k:99", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 228, "extracted": "58"}
+{"key": "gsm8k:102", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 495, "extracted": "26"}
+{"key": "gsm8k:102", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 932, "extracted": "26"}
+{"key": "gsm8k:108", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 261, "extracted": "50"}
+{"key": "gsm8k:108", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 338, "extracted": "50"}
+{"key": "gsm8k:146", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 395, "extracted": "2125"}
+{"key": "gsm8k:146", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 551, "extracted": "2125"}
+{"key": "gsm8k:157", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 753, "extracted": "80"}
+{"key": "gsm8k:157", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 502, "extracted": "80"}
+{"key": "gsm8k:175", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 269, "extracted": "15"}
+{"key": "gsm8k:175", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 273, "extracted": "15"}
+{"key": "gsm8k:181", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 454, "extracted": "160"}
+{"key": "gsm8k:181", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 524, "extracted": "160"}
+{"key": "gsm8k:188", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 164, "extracted": "50"}
+{"key": "gsm8k:188", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 153, "extracted": "50"}
+{"key": "gsm8k:197", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 140, "extracted": "6277"}
+{"key": "gsm8k:197", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 156, "extracted": "6277"}
+{"key": "gsm8k:206", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 270, "extracted": "860"}
+{"key": "gsm8k:206", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 369, "extracted": "860"}
+{"key": "gsm8k:213", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 180, "extracted": "250"}
+{"key": "gsm8k:213", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 185, "extracted": "250"}
+{"key": "gsm8k:222", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 112, "extracted": "140"}
+{"key": "gsm8k:222", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 112, "extracted": "140"}
+{"key": "gsm8k:246", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 341, "extracted": "27,000"}
+{"key": "gsm8k:246", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 308, "extracted": "27,000"}
+{"key": "gsm8k:250", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 184, "extracted": "17"}
+{"key": "gsm8k:250", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 228, "extracted": "17"}
+{"key": "gsm8k:272", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 180, "extracted": "5.00"}
+{"key": "gsm8k:272", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 225, "extracted": "5.00"}
+{"key": "gsm8k:276", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 213, "extracted": "9"}
+{"key": "gsm8k:276", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 208, "extracted": "9"}
+{"key": "gsm8k:311", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 169, "extracted": "91"}
+{"key": "gsm8k:311", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 168, "extracted": "91"}
+{"key": "gsm8k:312", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 128, "extracted": "32"}
+{"key": "gsm8k:312", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 127, "extracted": "32"}
+{"key": "gsm8k:322", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 298, "extracted": "9"}
+{"key": "gsm8k:322", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 697, "extracted": "9"}
+{"key": "gsm8k:331", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 392, "extracted": "8,400"}
+{"key": "gsm8k:331", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 268, "extracted": "8,400"}
+{"key": "gsm8k:339", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 220, "extracted": "160"}
+{"key": "gsm8k:339", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 212, "extracted": "160"}
+{"key": "gsm8k:348", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 188, "extracted": "10"}
+{"key": "gsm8k:348", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 153, "extracted": "10"}
+{"key": "gsm8k:361", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 208, "extracted": "20"}
+{"key": "gsm8k:361", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 210, "extracted": "20"}
+{"key": "gsm8k:386", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 154, "extracted": "80"}
+{"key": "gsm8k:386", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 154, "extracted": "80"}
+{"key": "gsm8k:391", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 133, "extracted": "15"}
+{"key": "gsm8k:391", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 133, "extracted": "15"}
+{"key": "gsm8k:393", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 223, "extracted": "20"}
+{"key": "gsm8k:393", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 223, "extracted": "20"}
+{"key": "gsm8k:408", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 194, "extracted": "20"}
+{"key": "gsm8k:408", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 187, "extracted": "20"}
+{"key": "gsm8k:426", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 158, "extracted": "11"}
+{"key": "gsm8k:426", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 186, "extracted": "11"}
+{"key": "gsm8k:453", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 238, "extracted": "6400"}
+{"key": "gsm8k:453", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 228, "extracted": "6400"}
+{"key": "gsm8k:469", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 120, "extracted": "4"}
+{"key": "gsm8k:469", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 124, "extracted": "4"}
+{"key": "gsm8k:472", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 225, "extracted": "6"}
+{"key": "gsm8k:472", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 203, "extracted": "6"}
+{"key": "gsm8k:530", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 266, "extracted": "36"}
+{"key": "gsm8k:530", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 405, "extracted": "36"}
+{"key": "gsm8k:533", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 183, "extracted": "300"}
+{"key": "gsm8k:533", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 199, "extracted": "300"}
+{"key": "gsm8k:578", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 361, "extracted": "48"}
+{"key": "gsm8k:578", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 311, "extracted": "48"}
+{"key": "gsm8k:588", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 164, "extracted": "52"}
+{"key": "gsm8k:588", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 213, "extracted": "52"}
+{"key": "gsm8k:599", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 150, "extracted": "48"}
+{"key": "gsm8k:599", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 139, "extracted": "48"}
+{"key": "gsm8k:621", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 188, "extracted": "3000"}
+{"key": "gsm8k:621", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 213, "extracted": "3000"}
+{"key": "gsm8k:628", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 164, "extracted": "4"}
+{"key": "gsm8k:628", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 135, "extracted": "4"}
+{"key": "gsm8k:632", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 124, "extracted": "45"}
+{"key": "gsm8k:632", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 132, "extracted": "45"}
+{"key": "gsm8k:647", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 276, "extracted": "10"}
+{"key": "gsm8k:647", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 335, "extracted": "10"}
+{"key": "gsm8k:657", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 217, "extracted": "330,000"}
+{"key": "gsm8k:657", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 215, "extracted": "330,000"}
+{"key": "gsm8k:671", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 213, "extracted": "4"}
+{"key": "gsm8k:671", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 233, "extracted": "4"}
+{"key": "gsm8k:673", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 145, "extracted": "9"}
+{"key": "gsm8k:673", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 145, "extracted": "9"}
+{"key": "gsm8k:677", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 136, "extracted": "36"}
+{"key": "gsm8k:677", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 136, "extracted": "36"}
+{"key": "gsm8k:685", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 146, "extracted": "14"}
+{"key": "gsm8k:685", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 146, "extracted": "14"}
+{"key": "gsm8k:697", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 173, "extracted": "27"}
+{"key": "gsm8k:697", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 231, "extracted": "27"}
+{"key": "gsm8k:709", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 257, "extracted": "3000"}
+{"key": "gsm8k:709", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 252, "extracted": "3000"}
+{"key": "gsm8k:713", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 118, "extracted": "576"}
+{"key": "gsm8k:713", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 118, "extracted": "576"}
+{"key": "gsm8k:765", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 110, "extracted": "490"}
+{"key": "gsm8k:765", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 113, "extracted": "490"}
+{"key": "gsm8k:767", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 165, "extracted": "60"}
+{"key": "gsm8k:767", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 179, "extracted": "60"}
+{"key": "gsm8k:783", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 230, "extracted": "4"}
+{"key": "gsm8k:783", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 276, "extracted": "4"}
+{"key": "gsm8k:789", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 233, "extracted": "4"}
+{"key": "gsm8k:789", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 238, "extracted": "4"}
+{"key": "gsm8k:793", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 232, "extracted": "250"}
+{"key": "gsm8k:793", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 193, "extracted": "250"}
+{"key": "gsm8k:816", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 177, "extracted": "4500"}
+{"key": "gsm8k:816", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 177, "extracted": "4500"}
+{"key": "gsm8k:819", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 141, "extracted": "6,250"}
+{"key": "gsm8k:819", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 139, "extracted": "6,250"}
+{"key": "gsm8k:828", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 162, "extracted": "60"}
+{"key": "gsm8k:828", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 220, "extracted": "60"}
+{"key": "gsm8k:838", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 130, "extracted": "15"}
+{"key": "gsm8k:838", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 142, "extracted": "15"}
+{"key": "gsm8k:840", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 432, "extracted": "16"}
+{"key": "gsm8k:840", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 431, "extracted": "16"}
+{"key": "gsm8k:844", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 329, "extracted": "180"}
+{"key": "gsm8k:844", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 351, "extracted": "180"}
+{"key": "gsm8k:857", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 393, "extracted": "14000"}
+{"key": "gsm8k:857", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 609, "extracted": "14000"}
+{"key": "gsm8k:872", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 230, "extracted": "13.00"}
+{"key": "gsm8k:872", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 207, "extracted": "13.00"}
+{"key": "gsm8k:886", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 277, "extracted": "20"}
+{"key": "gsm8k:886", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 232, "extracted": "20"}
+{"key": "gsm8k:895", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 113, "extracted": "74"}
+{"key": "gsm8k:895", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 134, "extracted": "74"}
+{"key": "gsm8k:914", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 178, "extracted": "3"}
+{"key": "gsm8k:914", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 178, "extracted": "3"}
+{"key": "gsm8k:928", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 146, "extracted": "60"}
+{"key": "gsm8k:928", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 146, "extracted": "60"}
+{"key": "gsm8k:933", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 146, "extracted": "15"}
+{"key": "gsm8k:933", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 152, "extracted": "15"}
+{"key": "gsm8k:960", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 456, "extracted": "11"}
+{"key": "gsm8k:960", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 612, "extracted": "11"}
+{"key": "gsm8k:977", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 175, "extracted": "4"}
+{"key": "gsm8k:977", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 157, "extracted": "4"}
+{"key": "gsm8k:988", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 155, "extracted": "6"}
+{"key": "gsm8k:988", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 279, "extracted": "6"}
+{"key": "gsm8k:998", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 150, "extracted": "50"}
+{"key": "gsm8k:998", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 141, "extracted": "50"}
+{"key": "gsm8k:1009", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 226, "extracted": "1875"}
+{"key": "gsm8k:1009", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 202, "extracted": "1875"}
+{"key": "gsm8k:1022", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 228, "extracted": "12"}
+{"key": "gsm8k:1022", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 251, "extracted": "12"}
+{"key": "gsm8k:1034", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 178, "extracted": "66"}
+{"key": "gsm8k:1034", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 214, "extracted": "66"}
+{"key": "gsm8k:1064", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 235, "extracted": "247"}
+{"key": "gsm8k:1064", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 254, "extracted": "247"}
+{"key": "gsm8k:1102", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 322, "extracted": "113.00"}
+{"key": "gsm8k:1102", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 287, "extracted": "113.00"}
+{"key": "gsm8k:1120", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 220, "extracted": "560"}
+{"key": "gsm8k:1120", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 220, "extracted": "560"}
+{"key": "gsm8k:1129", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 242, "extracted": "8"}
+{"key": "gsm8k:1129", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 293, "extracted": "8"}
+{"key": "gsm8k:1138", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 242, "extracted": "700"}
+{"key": "gsm8k:1138", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 171, "extracted": "700"}
+{"key": "gsm8k:1139", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 214, "extracted": "1.00"}
+{"key": "gsm8k:1139", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 200, "extracted": "1.00"}
+{"key": "gsm8k:1144", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 163, "extracted": "34"}
+{"key": "gsm8k:1144", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 158, "extracted": "34"}
+{"key": "gsm8k:1148", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 115, "extracted": "9"}
+{"key": "gsm8k:1148", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 105, "extracted": "9"}
+{"key": "gsm8k:1155", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 497, "extracted": "13"}
+{"key": "gsm8k:1155", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 407, "extracted": "13"}
+{"key": "gsm8k:1158", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 336, "extracted": "7300"}
+{"key": "gsm8k:1158", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 321, "extracted": "7300"}
+{"key": "gsm8k:1159", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 259, "extracted": "50"}
+{"key": "gsm8k:1159", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 260, "extracted": "50"}
+{"key": "gsm8k:1240", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 222, "extracted": "2"}
+{"key": "gsm8k:1240", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 372, "extracted": "2"}
+{"key": "gsm8k:1262", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 294, "extracted": "12"}
+{"key": "gsm8k:1262", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 377, "extracted": "12"}
+{"key": "gsm8k:1263", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 232, "extracted": "500"}
+{"key": "gsm8k:1263", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 243, "extracted": "500"}
+{"key": "gsm8k:1268", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 121, "extracted": "20"}
+{"key": "gsm8k:1268", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 152, "extracted": "20"}
+{"key": "gsm8k:1290", "task": "gsm8k", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 135, "extracted": "90"}
+{"key": "gsm8k:1290", "task": "gsm8k", "arm": "base", "correct": true, "finished": true, "n_tokens": 147, "extracted": "90"}

@@ -1,0 +1,7 @@
+[screen] plan [{'n': 34, 'max_len': 1785}, {'n': 34, 'max_len': 1788}, {'n': 32, 'max_len': 1794}]
+[screen] {'chunk': 0, 'arm': 'adapter', 'n': 34, 'max_len': 1785, 'secs': 472.8, 'finished': 12, 'time_cut': 0, 'since_launch': 520.9}
+[screen] {'chunk': 0, 'arm': 'base', 'n': 34, 'max_len': 1785, 'secs': 457.2, 'finished': 8, 'time_cut': 0, 'since_launch': 980.5}
+[screen] {'chunk': 1, 'arm': 'adapter', 'n': 34, 'max_len': 1788, 'secs': 470.4, 'finished': 21, 'time_cut': 0, 'since_launch': 1452.3}
+[screen] {'chunk': 1, 'arm': 'base', 'n': 34, 'max_len': 1788, 'secs': 454.0, 'finished': 12, 'time_cut': 0, 'since_launch': 1907.8}
+[screen] {'chunk': 2, 'arm': 'adapter', 'n': 32, 'max_len': 1794, 'secs': 450.0, 'finished': 13, 'time_cut': 0, 'since_launch': 2359.4}
+[screen] {'chunk': 2, 'arm': 'base', 'n': 32, 'max_len': 1794, 'secs': 435.5, 'finished': 9, 'time_cut': 0, 'since_launch': 2797.3}

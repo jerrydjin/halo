@@ -1,0 +1,800 @@
+{
+ "threshold": 1024,
+ "arms": {
+  "trained": {
+   "n_episodes": 30,
+   "n_eligible_le_1024": 30,
+   "episodes": {
+    "20060": {
+     "n_tokens": [
+      105,
+      133,
+      159,
+      247,
+      138
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 247,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20061": {
+     "n_tokens": [
+      109,
+      146,
+      141,
+      193
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 193,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20062": {
+     "n_tokens": [
+      73,
+      128,
+      184,
+      300
+     ],
+     "finished": [
+      true,
+      true,
+      false,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 300,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20063": {
+     "n_tokens": [
+      119,
+      143,
+      110,
+      271,
+      265
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 271,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20064": {
+     "n_tokens": [
+      136,
+      176,
+      100,
+      120,
+      205
+     ],
+     "finished": [
+      true,
+      false,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 205,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20065": {
+     "n_tokens": [
+      171,
+      176,
+      184,
+      430
+     ],
+     "finished": [
+      false,
+      false,
+      false,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 430,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20066": {
+     "n_tokens": [
+      125,
+      137,
+      107,
+      142,
+      278
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 278,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20067": {
+     "n_tokens": [
+      164,
+      154,
+      123,
+      145,
+      242
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 242,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20068": {
+     "n_tokens": [
+      126,
+      171,
+      107,
+      489,
+      315
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 489,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20069": {
+     "n_tokens": [
+      134,
+      176,
+      184,
+      237,
+      263
+     ],
+     "finished": [
+      true,
+      false,
+      false,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 263,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20070": {
+     "n_tokens": [
+      171,
+      173,
+      112,
+      182,
+      357
+     ],
+     "finished": [
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 357,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20071": {
+     "n_tokens": [
+      171,
+      91,
+      53,
+      109,
+      219
+     ],
+     "finished": [
+      false,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 219,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20072": {
+     "n_tokens": [
+      142,
+      105,
+      133,
+      291,
+      228
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 291,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20073": {
+     "n_tokens": [
+      130,
+      173,
+      169,
+      241,
+      365
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 365,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20074": {
+     "n_tokens": [
+      130,
+      108,
+      106,
+      205
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 205,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20075": {
+     "n_tokens": [
+      124,
+      102,
+      106,
+      262,
+      441
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 441,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20076": {
+     "n_tokens": [
+      98,
+      105,
+      101,
+      182
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 182,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20077": {
+     "n_tokens": [
+      120,
+      125,
+      176,
+      379,
+      461
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 461,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20078": {
+     "n_tokens": [
+      147,
+      173,
+      184,
+      104,
+      118
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 184,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20079": {
+     "n_tokens": [
+      154,
+      63,
+      150,
+      240,
+      121
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 240,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20080": {
+     "n_tokens": [
+      119,
+      107,
+      107,
+      489,
+      216
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      false,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 489,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20081": {
+     "n_tokens": [
+      127,
+      176,
+      129,
+      103,
+      265
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 265,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20082": {
+     "n_tokens": [
+      121,
+      90,
+      139,
+      290
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 290,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20083": {
+     "n_tokens": [
+      143,
+      147,
+      65,
+      489
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 489,
+     "n_turns": 4,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20084": {
+     "n_tokens": [
+      93,
+      130,
+      100,
+      144,
+      461
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 461,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20085": {
+     "n_tokens": [
+      171,
+      103,
+      128,
+      255,
+      286
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 286,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20086": {
+     "n_tokens": [
+      108,
+      126,
+      71,
+      188,
+      461
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      false
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 461,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20087": {
+     "n_tokens": [
+      75,
+      113,
+      104,
+      95,
+      168
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 168,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20088": {
+     "n_tokens": [
+      169,
+      92,
+      153,
+      132,
+      167
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 169,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    },
+    "20089": {
+     "n_tokens": [
+      150,
+      120,
+      172,
+      186,
+      207
+     ],
+     "finished": [
+      true,
+      true,
+      true,
+      true,
+      true
+     ],
+     "cap": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+     ],
+     "max_turn_tokens": 207,
+     "n_turns": 5,
+     "all_turns_le_1024": true,
+     "zero_token_turns": 0
+    }
+   }
+  }
+ }
+}

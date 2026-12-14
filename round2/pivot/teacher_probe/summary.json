@@ -1,0 +1,171 @@
+{
+  "n": 15,
+  "correct": 2,
+  "finished": 3,
+  "accepted": 1,
+  "solve_rate": 0.1333,
+  "wilson_95": [
+    0.037,
+    0.379
+  ],
+  "buckets": {
+    "truncated": 12,
+    "success": 2,
+    "distractor": 1
+  },
+  "levels": {
+    "FULL": {
+      "n": 15,
+      "correct": 2,
+      "finished": 3,
+      "accepted": 1,
+      "solve": 0.1333,
+      "wilson_lo": 0.037,
+      "wilson_hi": 0.379,
+      "mini_correct": {
+        "n": 2,
+        "median": 4093.0,
+        "p90": 5107.4,
+        "mean": 4093,
+        "min": 2825,
+        "max": 5361
+      },
+      "mini_all": {
+        "n": 3,
+        "median": 4103,
+        "p90": 5109.4,
+        "mean": 4096.3,
+        "min": 2825,
+        "max": 5361
+      },
+      "provider_correct": {
+        "n": 2,
+        "median": 3813.0,
+        "p90": 4809.0,
+        "mean": 3813,
+        "min": 2568,
+        "max": 5058
+      },
+      "provider_all": {
+        "n": 3,
+        "median": 3765,
+        "p90": 4799.4,
+        "mean": 3797,
+        "min": 2568,
+        "max": 5058
+      }
+    }
+  },
+  "mini_correct": {
+    "n": 2,
+    "median": 4093.0,
+    "p90": 5107.4,
+    "mean": 4093,
+    "min": 2825,
+    "max": 5361
+  },
+  "mini_all": {
+    "n": 3,
+    "median": 4103,
+    "p90": 5109.4,
+    "mean": 4096.3,
+    "min": 2825,
+    "max": 5361
+  },
+  "mini_all_total": {
+    "n": 15,
+    "median": 5122,
+    "p90": 7055.6,
+    "mean": 5194.8,
+    "min": 2825,
+    "max": 7126
+  },
+  "provider_correct": {
+    "n": 2,
+    "median": 3813.0,
+    "p90": 4809.0,
+    "mean": 3813,
+    "min": 2568,
+    "max": 5058
+  },
+  "provider_all": {
+    "n": 3,
+    "median": 3765,
+    "p90": 4799.4,
+    "mean": 3797,
+    "min": 2568,
+    "max": 5058
+  },
+  "spend_usd": 0.247365,
+  "guard": 0.25,
+  "stop": "guard: $0.247365 + worst $0.008646 > $0.25",
+  "calls": 73,
+  "http_errors": 0,
+  "rate_limits": 0,
+  "go_solve": false,
+  "go_length": false,
+  "verdict": "NO-GO",
+  "leak": {
+    "n": 20,
+    "seeds": [
+      100700,
+      100701,
+      100702,
+      100703,
+      100704,
+      100705,
+      100706,
+      100707,
+      100708,
+      100709,
+      100710,
+      100711,
+      100712,
+      100713,
+      100714,
+      100715,
+      100716,
+      100717,
+      100718,
+      100719
+    ],
+    "seed_min": 100700,
+    "seed_max": 100719,
+    "blocked_pool_overlap": {
+      "in_frozen": [],
+      "in_heldout": [],
+      "in_r1_train": [],
+      "in_pilot": [],
+      "in_pivot": []
+    },
+    "interp_splits_check": {
+      "n_train": 20,
+      "seed_overlap": 0,
+      "exact_overlap": 0,
+      "struct_overlap": 0,
+      "n_eval_structs": 136,
+      "pass": true
+    },
+    "pass": true
+  },
+  "spend_note": null,
+  "generated_with": {
+    "provider": "openrouter",
+    "model_id": "mistralai/mistral-large-4-0",
+    "canonical_slug": "mistralai/mistral-large-4-0-20261006",
+    "date": "2026-12-05",
+    "params": {
+      "temperature": 0.3,
+      "top_p": 1.0,
+      "max_tokens": 2048,
+      "reasoning": {
+        "effort": "high"
+      },
+      "tool_rounds": 4,
+      "tool_limit": 24,
+      "k": 1,
+      "system_prompt": "You are investigating a small planted-circuit network with the provided tools. Be brief. Do not copy large tables into your thinking. When you have enough evidence, write the final message as exactly the CLAIM block required by the prompt (output, components, function, ablation_effect).",
+      "usage_include": true
+    }
+  }
+}

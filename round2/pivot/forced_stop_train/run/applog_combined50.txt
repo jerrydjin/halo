@@ -1,0 +1,10 @@
+[fs] 0.2 fs_offline_grpo: dataset /workspace/fs_data/combined.jsonl pre-rendered rows=560
+[fs] 24.4 fs_offline_grpo: patches {'render_patched': True, 'close_patched': True} init_adapter=/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50
+[fs] 24.5 fs_offline_grpo: health_gate=GateConfig(check_after_steps=3, max_seconds_per_step=20, max_peak_mem_gib=120, max_loss_increase=1000000.0)
+[fs] 43.8 [fs] init_adapter /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50 mode=peft_model lora_B={'n_lora_B': 120, 'sha16': '280907f7f06ac373', 'abs_sum': 1267.076570034027} trainable_params=7716864
+[fs] 51.2 12/06/2026 14:31:06 - INFO - halo.trainers.grpo.offline.group_rows - drop_degenerate_groups: kept 560/560 training groups (dropped groups scored all-alike or held < 2 completions)
+[fs] 53.0 12/06/2026 14:31:08 - INFO - halo.trainers.grpo.offline.group_rows - drop_degenerate_groups: kept 100/100 evaluation groups (dropped groups scored all-alike or held < 2 completions)
+[fs] 75.2   2%|▏         | 1/50 [00:21<17:22, 21.27s/it][grpo] {"loss": -0.0297, "grad_norm": 0.1611, "learning_rate": 0.0, "negative/logps_mean": -0.1755, "positive/logps_mean": -0.4427, "step": 1, "step_s": 21.23, "peak_gib": 58.93}
+[fs] 84.8   4%|▍         | 2/50 [00:30<11:30, 14.39s/it][grpo] {"loss": 0.049, "grad_norm": 0.0969, "learning_rate": 0.0, "negative/logps_mean": -0.2258, "positive/logps_mean": -0.2241, "step": 2, "step_s": 9.55, "peak_gib": 60.09}
+[fs] 94.7   6%|▌         | 3/50 [00:40<09:39, 12.33s/it][sft_health_gate] health_gate PASS n_steps=3 losses=[-0.029723867774009705, 0.0490410141646862, 0.10457219183444977] s_per_step=9.71 peak_mem_gib=60.09
+[fs] 94.7 [grpo] {"loss": 0.1046, "grad_norm": 0.4212, "learning_rate": 0.0001, "negative/logps_mean": -0.2538, "positive/logps_mean": -0.4072, "step": 3, "step_s": 9.86, "peak_gib": 60.09}

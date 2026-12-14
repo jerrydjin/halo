@@ -1,0 +1,56 @@
+# Interp-agent ROUND-1 SFT: Inkling-2-Mini LoRA r16 (attention), one H200. Copied from halo-staging/sft/interp-round1-mini-lora.yaml (trained at
+# Halo db5cca3f; hyperparameters unchanged). Only `dataset` and `output_dir` differ from the run that produced the round-1 adapter, and both are TODO.
+# Data: interp_round1.jsonl, 14 MB, so NOT committed (files over 10 MB are left out of the App's copy): publish it on HF (per-turn rows from 552 scorer-verified SolverR1 trajectories, train seeds 100000-100559).
+# Thinking is evidence-first and derived only from visible tool outputs (scripts/r1_leak_check.py: 0 violations).
+# EVERY assistant turn is trained, as its own row: history = eval-identical (assistant content only, no thinking), target turn =
+# reasoning_content + content. Not multi-turn rows with train_on_last_assistant_only=false: the Mini template renders history
+# thinking (sft/r1/tpl_probe.py), which eval never shows, and history turns without thinking would train turns that skip thinking.
+# Turns that sent a malformed call are history only (never a target); the following recovery turn is trained.
+# Launch from the private checkout (the 1.3.0 image masks thinking). Rows render at effort 0.1 = the eval setting.
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA ---
+use_peft: true
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- TODO-HF-ORG/TODO-DATASET-NAME  # TODO: HF dataset id. Round 1 read the file /mnt/halo/data/interp_round1.jsonl on a Modal volume. Check this loads a JSONL dataset by id and keeps the `messages`, `reasoning_effort` columns
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+assistant_message_template: "<|message_model|>"
+train_on_completions_only: true
+train_on_last_assistant_only: true
+test_size: 0.02
+dataset_num_proc: 8
+
+# --- Sequence (rows are 912-3,967 tokens; packed into 8,192) ---
+packing: true
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR (~50 optimizer steps per epoch: 6.20M tokens vs 4.80M -> 39 steps in round 0) ---
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 4
+num_train_epochs: 1.0
+seed: 0
+
+# --- Checkpointing & eval ---
+output_dir: /tmp/interp-round1-mini-lora  # TODO: the rerun writes outside the repo tree; round 1 used /mnt/halo/checkpoints/interp-round1-mini-lora
+save_strategy: epoch
+save_only_model: true
+save_total_limit: 1
+eval_strategy: steps
+eval_steps: 12
+logging_steps: 1
+report_to: none

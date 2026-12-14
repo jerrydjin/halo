@@ -1,0 +1,257 @@
+{
+ "tasks": {
+  "ifeval": {
+   "n": 48,
+   "adapter": {
+    "correct": 42,
+    "accuracy": 0.875,
+    "finished": 46,
+    "finish_rate": 0.9583,
+    "correct_when_finished": [
+     42,
+     46
+    ],
+    "cwf_rate": 0.913
+   },
+   "base": {
+    "correct": 43,
+    "accuracy": 0.8958,
+    "finished": 46,
+    "finish_rate": 0.9583,
+    "correct_when_finished": [
+     43,
+     46
+    ],
+    "cwf_rate": 0.9348
+   },
+   "diff_pp": -2.08,
+   "ci95_pp": [
+    -12.5,
+    8.33
+   ],
+   "adapter_only": 3,
+   "base_only": 4,
+   "mcnemar_p": 1.0,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 48,
+   "n_missing": 0,
+   "ifeval_levels": {
+    "adapter": {
+     "prompt_strict": 0.875,
+     "prompt_loose": 0.9167,
+     "inst_strict": 0.9028,
+     "inst_loose": 0.9306
+    },
+    "base": {
+     "prompt_strict": 0.8958,
+     "prompt_loose": 0.8958,
+     "inst_strict": 0.8889,
+     "inst_loose": 0.8889
+    }
+   }
+  },
+  "gsm8k": {
+   "n": 48,
+   "adapter": {
+    "correct": 46,
+    "accuracy": 0.9583,
+    "finished": 48,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     46,
+     48
+    ],
+    "cwf_rate": 0.9583
+   },
+   "base": {
+    "correct": 46,
+    "accuracy": 0.9583,
+    "finished": 48,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     46,
+     48
+    ],
+    "cwf_rate": 0.9583
+   },
+   "diff_pp": 0.0,
+   "ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "adapter_only": 0,
+   "base_only": 0,
+   "mcnemar_p": 1.0,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 48,
+   "n_missing": 0
+  },
+  "mmlu": {
+   "n": 96,
+   "adapter": {
+    "correct": 84,
+    "accuracy": 0.875,
+    "finished": 96,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     84,
+     96
+    ],
+    "cwf_rate": 0.875
+   },
+   "base": {
+    "correct": 80,
+    "accuracy": 0.8333,
+    "finished": 95,
+    "finish_rate": 0.9896,
+    "correct_when_finished": [
+     80,
+     95
+    ],
+    "cwf_rate": 0.8421
+   },
+   "diff_pp": 4.17,
+   "ci95_pp": [
+    1.04,
+    8.33
+   ],
+   "adapter_only": 4,
+   "base_only": 0,
+   "mcnemar_p": 0.125,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 96,
+   "n_missing": 0
+  },
+  "tooluse": {
+   "n": 48,
+   "adapter": {
+    "correct": 44,
+    "accuracy": 0.9167,
+    "finished": 48,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     44,
+     48
+    ],
+    "cwf_rate": 0.9167
+   },
+   "base": {
+    "correct": 42,
+    "accuracy": 0.875,
+    "finished": 48,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     42,
+     48
+    ],
+    "cwf_rate": 0.875
+   },
+   "diff_pp": 4.17,
+   "ci95_pp": [
+    -6.25,
+    14.58
+   ],
+   "adapter_only": 4,
+   "base_only": 2,
+   "mcnemar_p": 0.6875,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 48,
+   "n_missing": 0
+  }
+ },
+ "macro": {
+  "tasks": [
+   "ifeval",
+   "gsm8k",
+   "mmlu",
+   "tooluse"
+  ],
+  "adapter_accuracy": 0.9062,
+  "base_accuracy": 0.8906,
+  "diff_pp": 1.56,
+  "ci95_pp": [
+   -2.34,
+   5.47
+  ],
+  "flagged": false
+ },
+ "flags": {
+  "flagged_tasks": [],
+  "clear_drop_tasks": [],
+  "macro_flagged": false
+ },
+ "rule": "task FLAGGED if diff <= -10.0 pp; CLEAR DROP if flagged and CI upper < 0; macro FLAGGED if <= -5.0 pp",
+ "protocol": {
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "max_new_tokens": 2048,
+   "chat_template_kwargs": {
+    "reasoning_effort": 0.1
+   }
+  },
+  "arms": [
+   "adapter",
+   "base"
+  ],
+  "batch": 48,
+  "seed_rule": "7000 + batch index, both arms",
+  "select_seed": 20261209,
+  "n": {
+   "ifeval": 48,
+   "gsm8k": 48,
+   "mmlu": 96,
+   "tooluse": 48
+  },
+  "tasks": [
+   "ifeval",
+   "gsm8k",
+   "mmlu",
+   "tooluse"
+  ],
+  "datasets": {
+   "ifeval": {
+    "repo": "google/IFEval",
+    "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+    "files": [
+     "ifeval_input_data.jsonl"
+    ]
+   },
+   "gsm8k": {
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "files": [
+     "main/test-00000-of-00001.parquet"
+    ]
+   },
+   "mmlu": {
+    "repo": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "files": [
+     "all/test-00000-of-00001.parquet"
+    ]
+   },
+   "tooluse": {
+    "repo": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+    "revision": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+    "files": [
+     "BFCL_v3_simple.json",
+     "BFCL_v3_multiple.json",
+     "possible_answer/BFCL_v3_simple.json",
+     "possible_answer/BFCL_v3_multiple.json"
+    ]
+   }
+  },
+  "order": "rendered token length, task, id",
+  "base_arm": "PEFT disable_adapter()",
+  "model": "thinkingmachines/Inkling-2-Mini@fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "adapter": "/bucket/adapter/ckpt50"
+ },
+ "items_sha256": "e2bf75453ba2b2c8210fc2a9ac04f9cdacbefe16fa328267434c4ca3b01853dc",
+ "harness_sha256": "d84125e0f7a316e96b0896649eb5941c6108c36d8642fda4622bbbb298da1145",
+ "code_sha": "d1fb384e578ca68db13d4d3f8d48ec3cc32912b5"
+}

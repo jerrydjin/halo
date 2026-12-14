@@ -1,0 +1,123 @@
+{
+ "rule_commit": "1d57a9d6",
+ "rule": "eligible: dev success > ckpt50 dev success AND cwf >= 0.66; pick max success, then cwf, then fewer mean tokens, then grpo50",
+ "table": {
+  "ckpt50": {
+   "finished": 15,
+   "success": 9,
+   "cwf": 0.6,
+   "cwf_counts": [
+    9,
+    15
+   ],
+   "mean_tokens": 1547.3,
+   "median_finished_len": 1004.0,
+   "p90_finished_len": 1430.4,
+   "n": 30
+  },
+  "grpo50": {
+   "finished": 30,
+   "success": 0,
+   "cwf": 0.0,
+   "cwf_counts": [
+    0,
+    30
+   ],
+   "mean_tokens": 37.7,
+   "median_finished_len": 19.5,
+   "p90_finished_len": 52.3,
+   "n": 30
+  },
+  "combined50": {
+   "finished": 12,
+   "success": 9,
+   "cwf": 0.75,
+   "cwf_counts": [
+    9,
+    12
+   ],
+   "mean_tokens": 1783.3,
+   "median_finished_len": 1380.0,
+   "p90_finished_len": 1856.4,
+   "n": 30
+  }
+ },
+ "eligible": [],
+ "pick": null,
+ "adapter_dir": null,
+ "verdict": "STOP_NO_ELIGIBLE_ARM",
+ "paired_vs_ckpt50": {
+  "grpo50": {
+   "success": {
+    "both": 0,
+    "adapter_only_c": 0,
+    "base_only_b": 9,
+    "neither": 21,
+    "mcnemar_exact_p_two_sided": 0.003906,
+    "diff_adapter_minus_base_pp": -30.0,
+    "paired_newcombe95_pp": [
+     -47.88,
+     -12.49
+    ],
+    "unpaired_newcombe95_pp": [
+     -47.88,
+     -12.49
+    ],
+    "one_sided_exact_p_new_better": 1.0
+   },
+   "finish": {
+    "both": 15,
+    "adapter_only_c": 15,
+    "base_only_b": 0,
+    "neither": 0,
+    "mcnemar_exact_p_two_sided": 6.1e-05,
+    "diff_adapter_minus_base_pp": 50.0,
+    "paired_newcombe95_pp": [
+     29.69,
+     66.85
+    ],
+    "unpaired_newcombe95_pp": [
+     29.69,
+     66.85
+    ],
+    "one_sided_exact_p_new_better": 3.1e-05
+   }
+  },
+  "combined50": {
+   "success": {
+    "both": 7,
+    "adapter_only_c": 2,
+    "base_only_b": 2,
+    "neither": 19,
+    "mcnemar_exact_p_two_sided": 1.0,
+    "diff_adapter_minus_base_pp": 0.0,
+    "paired_newcombe95_pp": [
+     -13.11,
+     13.11
+    ],
+    "unpaired_newcombe95_pp": [
+     -22.3,
+     22.3
+    ],
+    "one_sided_exact_p_new_better": 0.6875
+   },
+   "finish": {
+    "both": 10,
+    "adapter_only_c": 2,
+    "base_only_b": 5,
+    "neither": 13,
+    "mcnemar_exact_p_two_sided": 0.453125,
+    "diff_adapter_minus_base_pp": -10.0,
+    "paired_newcombe95_pp": [
+     -25.45,
+     6.5
+    ],
+    "unpaired_newcombe95_pp": [
+     -32.83,
+     14.42
+    ],
+    "one_sided_exact_p_new_better": 0.9375
+   }
+  }
+ }
+}

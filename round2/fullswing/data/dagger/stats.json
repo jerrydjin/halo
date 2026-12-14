@@ -1,0 +1,74 @@
+{
+ "records": 60,
+ "records_file": "round2/fullswing/runs/dagsample_1796747219/block0_610013/trained/repeat0/records.json",
+ "seed_range": [
+  610013,
+  610072
+ ],
+ "leak_report_pass": true,
+ "expert": "PrefixExpert(ResumableSolverR1(4, 24, rng_seed=1)) guarded; loop.run rounds=4 limit=24 cap=2048",
+ "states": 295,
+ "kept": 182,
+ "dropped_by_reason": {
+  "expert_fail_truncated": 111,
+  "expert_turn_rejected": 1,
+  "prefix_unreadable": 1
+ },
+ "replay_mismatch": 0,
+ "expert_continuations": 267,
+ "expert_continuation_success_rate": 0.5843,
+ "expert_continuation_buckets": {
+  "success": 156,
+  "truncated": 111
+ },
+ "rows_by_type": {
+  "expert": 155,
+  "own_claim": 27
+ },
+ "own_claim_rows": 27,
+ "own_claim_rows_fn_ok": 3,
+ "probing_rows": 155,
+ "probing_share": 1.0,
+ "rows": 182,
+ "written": 337,
+ "rows_per_turn_index": {
+  "0": 58,
+  "1": 59,
+  "2": 36,
+  "3": 2,
+  "4": 27
+ },
+ "expert_calls_per_kept_state": {
+  "6": 2,
+  "7": 2,
+  "8": 2,
+  "9": 9,
+  "10": 35,
+  "11": 22,
+  "12": 11,
+  "13": 26,
+  "14": 40,
+  "15": 3,
+  "16": 2,
+  "17": 1
+ },
+ "expert_next_turn_calls_per_kept_state": {
+  "2": 1,
+  "3": 1,
+  "4": 55,
+  "6": 5,
+  "7": 10,
+  "8": 9,
+  "9": 4,
+  "10": 70
+ },
+ "leak_check": {
+  "rows_checked": 155,
+  "rows_with_violations": 0,
+  "violations_by_kind": {},
+  "first": []
+ },
+ "rows_sha256": "ec93ab1d081169d1cff7ca4517f0269fcdee55d4c1c7f7242ecd08b9c1d88ee1",
+ "rows_bytes": 1335077,
+ "states_gz_sha256": "d96bafee3d43cd1a719b45c62386818422a8d35fe0acd57c8524003c6843c80a"
+}

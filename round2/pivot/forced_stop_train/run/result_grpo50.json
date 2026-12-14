@@ -1,0 +1,68 @@
+{
+ "stage": "fs_train",
+ "boot_s_since_launch": 16.6,
+ "init_adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+ "rows": 357,
+ "dataset_sha256": "4b49337e06bcf174dbef8fac8f5de2008e2bb52ae285b4c452d67464484bd33b",
+ "init_adapter_check": {
+  "dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "exists": true,
+  "safetensors": true,
+  "config": true,
+  "r": 16,
+  "lora_alpha": 32,
+  "target_modules": ".*language_model\\.layers\\.\\d+\\.self_attn\\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\\.linear",
+  "ok": true
+ },
+ "rc": 0,
+ "wall_s": 640.9,
+ "tail": [
+  "12/06/2026 14:41:04 - INFO - halo.checkpoint.parallel.adapters - Saved PEFT adapters to /mnt/halo/checkpoints/interp-pivot-fs-grpo50-lora/checkpoint-50",
+  "12/06/2026 14:41:04 - INFO - halo.checkpoint.parallel.sidecars - \u2713 Persisted LR scheduler to /mnt/halo/checkpoints/interp-pivot-fs-grpo50-lora/checkpoint-50",
+  "[INFO|trainer.py:2003] 2026-12-06 14:41:04,257 >>",
+  "",
+  "Training completed. Do not forget to share your model on huggingface.co/models =)",
+  "",
+  "",
+  "",
+  "",
+  "{'train_runtime': '566.1', 'train_samples_per_second': '0.707', 'train_steps_per_second': '0.088', 'train_loss': '-0.3432', 'min_log_prob_restriction': '-3', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 18357, 'epoch': '0.2242'}",
+  "",
+  "100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [09:26<00:00, 10.38s/it]",
+  "100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [09:26<00:00, 11.32s/it]",
+  "12/06/2026 14:41:04 - INFO - halo.trainers.distributed_trainer - \u2713 Released 24 DeepEP layers, freed 0 buffers",
+  "12/06/2026 14:41:04 - INFO - halo.entrypoints.script - Offline GRPO training completed successfully!"
+ ],
+ "summary": [
+  "{'train_runtime': '566.1', 'train_samples_per_second': '0.707', 'train_steps_per_second': '0.088', 'train_loss': '-0.3432', 'min_log_prob_restriction': '-3', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 18357, 'epoch': '0.2242'}"
+ ],
+ "deadline_stop": false,
+ "init_adapter_line": [
+  "[fs] init_adapter /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50 mode=peft_model lora_B={'n_lora_B': 120, 'sha16': '280907f7f06ac373', 'abs_sum': 1267.076570034027} trainable_params=7716864"
+ ],
+ "adapter": "/mnt/halo/checkpoints/interp-pivot-fs-grpo50-lora/checkpoint-50",
+ "metrics_summary": {
+  "n_logged": 50,
+  "peak_mem_gib": 59.62,
+  "train_wall_s": 566.1
+ },
+ "health": {
+  "n_logged_steps": 50,
+  "reasons": [],
+  "loss_finite": true,
+  "mean_s_per_step": 10.39,
+  "peak_mem_gib": 59.62,
+  "trend": {
+   "loss_down": true,
+   "logp_gap_up": true,
+   "loss_first_third": -0.04304,
+   "loss_last_third": -0.69628,
+   "gap_first_third": 0.00429,
+   "gap_last_third": 1.31303
+  },
+  "trend_ok": true,
+  "ok": true
+ },
+ "verdict": "TRAINED_HEALTHY",
+ "since_launch_s": 658.4
+}

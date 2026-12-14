@@ -1,0 +1,80 @@
+{
+ "n": 15000,
+ "min_seed": 342000,
+ "max_seed": 357007,
+ "scanned": 15008,
+ "rejected": {
+  "struct_confirm": 6,
+  "struct_eval": 2
+ },
+ "by_stratum": {
+  "L3-full": 5409,
+  "L1-full": 3753,
+  "L3-mini": 2919,
+  "L3-mid": 2919
+ },
+ "leak_check": {
+  "pass": true,
+  "exact_prompt_collisions": 0,
+  "target_exact_hash_collisions": 0,
+  "target_struct_hash_collisions": 0
+ },
+ "pool_sha256": "9c7efc802366255b906e75027831cd27cf6924d81b5f84b1ae3ab5c97f620e73",
+ "chunks": {
+  "0": {
+   "n": 3600,
+   "sha256": "a46574127da488313815b9e70d4ddbc7cb8b4f5271cf4765e3a2b91265e2318a",
+   "min": 342000,
+   "max": 345602
+  },
+  "1": {
+   "n": 3600,
+   "sha256": "6cdba73c4ce5db25ff36365140ebbb4be4cc2ff3fe07c73a9cf313c4b24bc094",
+   "min": 345603,
+   "max": 349203
+  },
+  "2": {
+   "n": 3600,
+   "sha256": "3c49fbbb490495d436f00f6f9cd27a82ff75b1a259b151379b10e0d92bdf8ab8",
+   "min": 349204,
+   "max": 352805
+  },
+  "3": {
+   "n": 3600,
+   "sha256": "9614ecf3b8ff58b68ffcdc1a0e110608049e625894c4a32f2867f1944f8ca3fe",
+   "min": 352806,
+   "max": 356406
+  }
+ },
+ "smoke": {
+  "n": 24,
+  "sha256": "136a1acd45fb039874a7756d6a98908b4feaac8a0ef8a1e4acc47b5bd7e6efc0",
+  "seeds": [
+   356984,
+   356985,
+   356986,
+   356987,
+   356988,
+   356989,
+   356990,
+   356991,
+   356992,
+   356993,
+   356994,
+   356995,
+   356996,
+   356997,
+   356998,
+   356999,
+   357000,
+   357001,
+   357002,
+   357003,
+   357004,
+   357005,
+   357006,
+   357007
+  ]
+ },
+ "confirm_block": "420000-420299 (integer, FULL exact and struct hash disjoint by construction)"
+}

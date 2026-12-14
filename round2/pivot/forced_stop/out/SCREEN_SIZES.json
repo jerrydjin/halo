@@ -1,0 +1,126 @@
+{
+ "n=30": {
+  "harness_as_is_MAX_BATCH=30": {
+   "chunks": [
+    30
+   ],
+   "expected_s": 1027,
+   "expected_usd": 1.59,
+   "timeout_s(1.15x)": 1181,
+   "cap_usd": 1.81
+  },
+  "memory_rule_chunks(n*L^2<=140e6 -> max 43)": {
+   "chunks": [
+    30
+   ],
+   "expected_s": 1027,
+   "expected_usd": 1.59,
+   "timeout_s(1.15x)": 1181,
+   "cap_usd": 1.81
+  }
+ },
+ "n=50": {
+  "harness_as_is_MAX_BATCH=30": {
+   "chunks": [
+    25,
+    25
+   ],
+   "expected_s": 1918,
+   "expected_usd": 2.85,
+   "timeout_s(1.15x)": 2205,
+   "cap_usd": 3.26
+  },
+  "memory_rule_chunks(n*L^2<=140e6 -> max 43)": {
+   "chunks": [
+    25,
+    25
+   ],
+   "expected_s": 1918,
+   "expected_usd": 2.85,
+   "timeout_s(1.15x)": 2205,
+   "cap_usd": 3.26
+  }
+ },
+ "n=100": {
+  "harness_as_is_MAX_BATCH=30": {
+   "chunks": [
+    25,
+    25,
+    25,
+    25
+   ],
+   "expected_s": 3775,
+   "expected_usd": 5.48,
+   "timeout_s(1.15x)": 4341,
+   "cap_usd": 6.28
+  },
+  "memory_rule_chunks(n*L^2<=140e6 -> max 43)": {
+   "chunks": [
+    34,
+    33,
+    33
+   ],
+   "expected_s": 3035,
+   "expected_usd": 4.43,
+   "timeout_s(1.15x)": 3490,
+   "cap_usd": 5.08
+  }
+ },
+ "n=150": {
+  "harness_as_is_MAX_BATCH=30": {
+   "chunks": [
+    30,
+    30,
+    30,
+    30,
+    30
+   ],
+   "expected_s": 4893,
+   "expected_usd": 7.06,
+   "timeout_s(1.15x)": 5627,
+   "cap_usd": 8.1
+  },
+  "memory_rule_chunks(n*L^2<=140e6 -> max 43)": {
+   "chunks": [
+    38,
+    38,
+    37,
+    37
+   ],
+   "expected_s": 4153,
+   "expected_usd": 6.01,
+   "timeout_s(1.15x)": 4776,
+   "cap_usd": 6.89
+  }
+ },
+ "n=200": {
+  "harness_as_is_MAX_BATCH=30": {
+   "chunks": [
+    29,
+    29,
+    29,
+    29,
+    28,
+    28,
+    28
+   ],
+   "expected_s": 6750,
+   "expected_usd": 9.69,
+   "timeout_s(1.15x)": 7763,
+   "cap_usd": 11.12
+  },
+  "memory_rule_chunks(n*L^2<=140e6 -> max 43)": {
+   "chunks": [
+    40,
+    40,
+    40,
+    40,
+    40
+   ],
+   "expected_s": 5270,
+   "expected_usd": 7.59,
+   "timeout_s(1.15x)": 6061,
+   "cap_usd": 8.71
+  }
+ }
+}

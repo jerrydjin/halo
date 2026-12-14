@@ -1,0 +1,149 @@
+{
+ "kind": "screen_a2",
+ "boot_s_since_launch": 13.1,
+ "arms": [
+  [
+   "base",
+   null
+  ],
+  [
+   "ckpt50",
+   "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+  ],
+  [
+   "a2_s40",
+   "/mnt/halo/checkpoints/interp-pivot-fs-grpo_a2-lora/checkpoint-40"
+  ]
+ ],
+ "temperature": 1.0,
+ "max_b": 34,
+ "seed_base": 100,
+ "n_items": 100,
+ "fingerprints": {
+  "ckpt50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+   "peft_name": "default",
+   "file_lora_B_abs_sum": 1267.0765697396055,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1267.0765690803528,
+   "live_lora_B_tensors": 120
+  },
+  "a2_s40": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-grpo_a2-lora/checkpoint-40",
+   "peft_name": "a2_s40",
+   "file_lora_B_abs_sum": 1286.9145927622794,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1286.9145982265472,
+   "live_lora_B_tensors": 120
+  }
+ },
+ "chunks": [
+  {
+   "chunk": 0,
+   "arm": "base",
+   "n": 34,
+   "max_len": 1785,
+   "secs": 462.1,
+   "finished": 6,
+   "time_cut": 0,
+   "since_launch": 513.4
+  },
+  {
+   "chunk": 0,
+   "arm": "ckpt50",
+   "n": 34,
+   "max_len": 1785,
+   "secs": 477.0,
+   "finished": 18,
+   "time_cut": 0,
+   "since_launch": 991.4
+  },
+  {
+   "chunk": 0,
+   "arm": "a2_s40",
+   "n": 34,
+   "max_len": 1785,
+   "secs": 478.8,
+   "finished": 19,
+   "time_cut": 0,
+   "since_launch": 1471.3
+  },
+  {
+   "chunk": 1,
+   "arm": "base",
+   "n": 34,
+   "max_len": 1788,
+   "secs": 457.7,
+   "finished": 10,
+   "time_cut": 0,
+   "since_launch": 1930.5
+  },
+  {
+   "chunk": 1,
+   "arm": "ckpt50",
+   "n": 34,
+   "max_len": 1788,
+   "secs": 473.3,
+   "finished": 18,
+   "time_cut": 0,
+   "since_launch": 2405.0
+  },
+  {
+   "chunk": 1,
+   "arm": "a2_s40",
+   "n": 34,
+   "max_len": 1788,
+   "secs": 471.5,
+   "finished": 20,
+   "time_cut": 0,
+   "since_launch": 2879.2
+  },
+  {
+   "chunk": 2,
+   "arm": "base",
+   "n": 32,
+   "max_len": 1798,
+   "secs": 438.4,
+   "finished": 8,
+   "time_cut": 0,
+   "since_launch": 3319.1
+  },
+  {
+   "chunk": 2,
+   "arm": "ckpt50",
+   "n": 32,
+   "max_len": 1798,
+   "secs": 452.7,
+   "finished": 14,
+   "time_cut": 0,
+   "since_launch": 3773.8
+  },
+  {
+   "chunk": 2,
+   "arm": "a2_s40",
+   "n": 32,
+   "max_len": 1798,
+   "secs": 451.6,
+   "finished": 14,
+   "time_cut": 0,
+   "since_launch": 4227.1
+  }
+ ],
+ "done": true,
+ "load_done_since_launch": 50.1,
+ "plan": [
+  {
+   "n": 34,
+   "max_len": 1785
+  },
+  {
+   "n": 34,
+   "max_len": 1788
+  },
+  {
+   "n": 32,
+   "max_len": 1798
+  }
+ ],
+ "since_launch_s": 4228.4
+}

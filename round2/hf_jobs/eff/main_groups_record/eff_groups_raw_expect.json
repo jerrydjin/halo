@@ -1,0 +1,8 @@
+{
+ "raw_sha256": "faaa6c5a70effbc41647787f774cca3df3fede6cc39289c3953ea4ffe6f67d29",
+ "meta_sha256": "41db8e8dbe8d5a5a77cb805fcb985fe5b3bf083c1a7825d635ea04d8fdfce67a",
+ "rows": 8480,
+ "steps": 265,
+ "rows_per_step": 32,
+ "stop": false
+}

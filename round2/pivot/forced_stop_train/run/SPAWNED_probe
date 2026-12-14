@@ -1,0 +1,22 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-9ZRKmZ81dHQv05R0MkmyRL
+✓ Created objects.
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/modal_fs_probe.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/eval
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_eval_stage.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_probe.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/probe/probe_inputs.j
+│   son
+├── ✓ Created Function remote_probe.
+└── ✓ Created Function preflight.
+[pivot] spawned fs_probe call_id fc-01M95YGKC16GJ7QZAY4Z4PTE13

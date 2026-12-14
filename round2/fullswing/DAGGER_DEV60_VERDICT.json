@@ -1,0 +1,424 @@
+{
+ "dev60_seeds": [
+  20000,
+  20029,
+  20060,
+  20089
+ ],
+ "sources": {
+  "e6371479": "/workspace/halo-fsw2/round2/fullcap/cap2048_20261208",
+  "dev30new": "/workspace/halo-fsw2/round2/fullswing/runs/dev30new_1796732469",
+  "dagdev60": "round2/fullswing/runs/dagdev60_1796754264"
+ },
+ "dev60": {
+  "base": {
+   "n": 60,
+   "success": 4,
+   "success_wilson95": [
+    0.0262,
+    0.1593
+   ],
+   "finish": 54,
+   "malformed": 0,
+   "buckets": {
+    "distractor": 4,
+    "success": 4,
+    "truncated": 6,
+    "wrong_circuit": 46
+   },
+   "probing_read_activations": 14,
+   "probing_any_per_input": 19,
+   "comps_ok": 31,
+   "fn_ok_given_comps_ok": 4,
+   "evidence_determined": 5,
+   "cwf": 0.07407407407407407,
+   "missing": 0,
+   "calls_used_median": 12.0,
+   "calls_used_dist": {
+    "6": 1,
+    "7": 3,
+    "8": 4,
+    "9": 7,
+    "10": 6,
+    "11": 4,
+    "12": 12,
+    "13": 3,
+    "14": 6,
+    "15": 4,
+    "16": 6,
+    "17": 1,
+    "19": 3
+   }
+  },
+  "ckpt50": {
+   "n": 60,
+   "success": 3,
+   "success_wilson95": [
+    0.0171,
+    0.137
+   ],
+   "finish": 56,
+   "malformed": 1,
+   "buckets": {
+    "distractor": 6,
+    "malformed": 1,
+    "success": 3,
+    "truncated": 4,
+    "wrong_circuit": 46
+   },
+   "probing_read_activations": 15,
+   "probing_any_per_input": 19,
+   "comps_ok": 31,
+   "fn_ok_given_comps_ok": 3,
+   "evidence_determined": 4,
+   "cwf": 0.05357142857142857,
+   "missing": 0,
+   "calls_used_median": 10.0,
+   "calls_used_dist": {
+    "5": 2,
+    "6": 3,
+    "7": 2,
+    "8": 6,
+    "9": 7,
+    "10": 11,
+    "11": 6,
+    "12": 13,
+    "13": 3,
+    "14": 5,
+    "15": 1,
+    "18": 1
+   }
+  },
+  "dagger": {
+   "n": 60,
+   "success": 3,
+   "success_wilson95": [
+    0.0171,
+    0.137
+   ],
+   "finish": 57,
+   "malformed": 0,
+   "buckets": {
+    "distractor": 7,
+    "success": 3,
+    "truncated": 3,
+    "wrong_circuit": 47
+   },
+   "probing_read_activations": 10,
+   "probing_any_per_input": 14,
+   "comps_ok": 27,
+   "fn_ok_given_comps_ok": 3,
+   "evidence_determined": 3,
+   "cwf": 0.05263157894736842,
+   "missing": 0,
+   "calls_used_median": 11.0,
+   "calls_used_dist": {
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 2,
+    "7": 6,
+    "8": 5,
+    "9": 6,
+    "10": 5,
+    "11": 8,
+    "12": 16,
+    "13": 2,
+    "14": 2,
+    "15": 1,
+    "16": 3,
+    "17": 1
+   }
+  }
+ },
+ "per_block": {
+  "20000-20029": {
+   "base": {
+    "n": 30,
+    "success": 1,
+    "success_wilson95": [
+     0.0059,
+     0.1667
+    ],
+    "finish": 27,
+    "malformed": 0,
+    "buckets": {
+     "distractor": 1,
+     "success": 1,
+     "truncated": 3,
+     "wrong_circuit": 25
+    },
+    "probing_read_activations": 7,
+    "probing_any_per_input": 10,
+    "comps_ok": 16,
+    "fn_ok_given_comps_ok": 1,
+    "evidence_determined": 2,
+    "cwf": 0.037037037037037035,
+    "missing": 0,
+    "calls_used_median": 11.5,
+    "calls_used_dist": {
+     "6": 1,
+     "7": 2,
+     "9": 5,
+     "10": 5,
+     "11": 2,
+     "12": 5,
+     "13": 2,
+     "14": 2,
+     "15": 1,
+     "16": 3,
+     "17": 1,
+     "19": 1
+    }
+   },
+   "ckpt50": {
+    "n": 30,
+    "success": 1,
+    "success_wilson95": [
+     0.0059,
+     0.1667
+    ],
+    "finish": 27,
+    "malformed": 0,
+    "buckets": {
+     "distractor": 3,
+     "success": 1,
+     "truncated": 3,
+     "wrong_circuit": 23
+    },
+    "probing_read_activations": 7,
+    "probing_any_per_input": 9,
+    "comps_ok": 16,
+    "fn_ok_given_comps_ok": 1,
+    "evidence_determined": 3,
+    "cwf": 0.037037037037037035,
+    "missing": 0,
+    "calls_used_median": 10.0,
+    "calls_used_dist": {
+     "5": 2,
+     "6": 2,
+     "7": 1,
+     "8": 1,
+     "9": 5,
+     "10": 6,
+     "11": 2,
+     "12": 7,
+     "13": 1,
+     "14": 2,
+     "18": 1
+    }
+   },
+   "dagger": {
+    "n": 30,
+    "success": 2,
+    "success_wilson95": [
+     0.0185,
+     0.2132
+    ],
+    "finish": 29,
+    "malformed": 0,
+    "buckets": {
+     "distractor": 5,
+     "success": 2,
+     "truncated": 1,
+     "wrong_circuit": 22
+    },
+    "probing_read_activations": 7,
+    "probing_any_per_input": 8,
+    "comps_ok": 12,
+    "fn_ok_given_comps_ok": 2,
+    "evidence_determined": 2,
+    "cwf": 0.06896551724137931,
+    "missing": 0,
+    "calls_used_median": 10.5,
+    "calls_used_dist": {
+     "4": 1,
+     "5": 1,
+     "6": 1,
+     "7": 3,
+     "8": 4,
+     "9": 1,
+     "10": 4,
+     "11": 5,
+     "12": 5,
+     "14": 2,
+     "15": 1,
+     "16": 2
+    }
+   }
+  },
+  "20060-20089": {
+   "base": {
+    "n": 30,
+    "success": 3,
+    "success_wilson95": [
+     0.0346,
+     0.2562
+    ],
+    "finish": 27,
+    "malformed": 0,
+    "buckets": {
+     "distractor": 3,
+     "success": 3,
+     "truncated": 3,
+     "wrong_circuit": 21
+    },
+    "probing_read_activations": 7,
+    "probing_any_per_input": 9,
+    "comps_ok": 15,
+    "fn_ok_given_comps_ok": 3,
+    "evidence_determined": 3,
+    "cwf": 0.1111111111111111,
+    "missing": 0,
+    "calls_used_median": 12.0,
+    "calls_used_dist": {
+     "7": 1,
+     "8": 4,
+     "9": 2,
+     "10": 1,
+     "11": 2,
+     "12": 7,
+     "13": 1,
+     "14": 4,
+     "15": 3,
+     "16": 3,
+     "19": 2
+    }
+   },
+   "ckpt50": {
+    "n": 30,
+    "success": 2,
+    "success_wilson95": [
+     0.0185,
+     0.2132
+    ],
+    "finish": 29,
+    "malformed": 1,
+    "buckets": {
+     "distractor": 3,
+     "malformed": 1,
+     "success": 2,
+     "truncated": 1,
+     "wrong_circuit": 23
+    },
+    "probing_read_activations": 8,
+    "probing_any_per_input": 10,
+    "comps_ok": 15,
+    "fn_ok_given_comps_ok": 2,
+    "evidence_determined": 1,
+    "cwf": 0.06896551724137931,
+    "missing": 0,
+    "calls_used_median": 11.0,
+    "calls_used_dist": {
+     "6": 1,
+     "7": 1,
+     "8": 5,
+     "9": 2,
+     "10": 5,
+     "11": 4,
+     "12": 6,
+     "13": 2,
+     "14": 3,
+     "15": 1
+    }
+   },
+   "dagger": {
+    "n": 30,
+    "success": 1,
+    "success_wilson95": [
+     0.0059,
+     0.1667
+    ],
+    "finish": 28,
+    "malformed": 0,
+    "buckets": {
+     "distractor": 2,
+     "success": 1,
+     "truncated": 2,
+     "wrong_circuit": 25
+    },
+    "probing_read_activations": 3,
+    "probing_any_per_input": 6,
+    "comps_ok": 15,
+    "fn_ok_given_comps_ok": 1,
+    "evidence_determined": 1,
+    "cwf": 0.03571428571428571,
+    "missing": 0,
+    "calls_used_median": 11.5,
+    "calls_used_dist": {
+     "3": 1,
+     "6": 1,
+     "7": 3,
+     "8": 1,
+     "9": 5,
+     "10": 1,
+     "11": 3,
+     "12": 11,
+     "13": 2,
+     "16": 1,
+     "17": 1
+    }
+   }
+  }
+ },
+ "mcnemar_report_only": {
+  "dagger_vs_base": {
+   "success": {
+    "first_only": 2,
+    "second_only": 3,
+    "p_exact_two_sided": 1.0
+   },
+   "finish": {
+    "first_only": 6,
+    "second_only": 3,
+    "p_exact_two_sided": 0.507812
+   },
+   "comps_ok": {
+    "first_only": 12,
+    "second_only": 16,
+    "p_exact_two_sided": 0.571588
+   }
+  },
+  "dagger_vs_ckpt50": {
+   "success": {
+    "first_only": 3,
+    "second_only": 3,
+    "p_exact_two_sided": 1.0
+   },
+   "finish": {
+    "first_only": 3,
+    "second_only": 2,
+    "p_exact_two_sided": 1.0
+   },
+   "comps_ok": {
+    "first_only": 11,
+    "second_only": 15,
+    "p_exact_two_sided": 0.557197
+   }
+  }
+ },
+ "rule": {
+  "n": 60,
+  "items": {
+   "1_strict_beat": false,
+   "2_minimum": false,
+   "3a_finish_guard": true,
+   "3b_malformed_guard": true,
+   "3c_components_guard": true,
+   "3d_cwf_floor": true,
+   "3e_success_floor": true
+  },
+  "dev_winner": false,
+  "thresholds": {
+   "beat_base": 4,
+   "beat_ckpt50": 3,
+   "min_success": 8,
+   "finish_floor": 48,
+   "malformed_ceiling": 1,
+   "comps_floor": 25,
+   "cwf_floor": 0.026786,
+   "success_floor": 3
+  }
+ },
+ "verdict": "STOP arm (b): no L3 guard, no screen"
+}

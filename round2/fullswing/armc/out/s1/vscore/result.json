@@ -1,0 +1,22 @@
+{
+ "stage": 1,
+ "kind": "vscore",
+ "merged": "/mnt/halo/fullswing/armc/merged_s1",
+ "merged_report": {
+  "path": "/mnt/halo/fullswing/armc/merged_s1",
+  "adapter_sha256_expected": "2ffaa3b5b6923e0301c5fc41e3b1db44ecf0953da13791698c25ad4fde30b0f1",
+  "adapter_sha256": "2ffaa3b5b6923e0301c5fc41e3b1db44ecf0953da13791698c25ad4fde30b0f1",
+  "n_targets": 120,
+  "scale": 2.0,
+  "verified": true,
+  "frac_changed": 0.5099405043028942,
+  "files": {
+   "config.json": true,
+   "model-00001-of-00001.safetensors": true
+  },
+  "state": "done",
+  "ok": true
+ },
+ "verdict": "DONE",
+ "n_score": 1024
+}

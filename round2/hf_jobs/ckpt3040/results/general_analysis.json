@@ -1,0 +1,337 @@
+{
+ "n_items": 624,
+ "n_missing_ckpt40": 0,
+ "ckpt40_vs_base": {
+  "tasks": {
+   "ifeval": {
+    "n": 240,
+    "adapter": {
+     "correct": 214,
+     "accuracy": 0.8917,
+     "finished": 233,
+     "finish_rate": 0.9708,
+     "correct_when_finished": [
+      210,
+      233
+     ],
+     "cwf_rate": 0.9013
+    },
+    "base": {
+     "correct": 221,
+     "accuracy": 0.9208,
+     "finished": 229,
+     "finish_rate": 0.9542,
+     "correct_when_finished": [
+      219,
+      229
+     ],
+     "cwf_rate": 0.9563
+    },
+    "diff_pp": -2.92,
+    "ci95_pp": [
+     -6.25,
+     0.42
+    ],
+    "adapter_only": 5,
+    "base_only": 12,
+    "mcnemar_p": 0.143463,
+    "flagged": false,
+    "clear_drop": false
+   },
+   "gsm8k": {
+    "n": 96,
+    "adapter": {
+     "correct": 95,
+     "accuracy": 0.9896,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      95,
+      96
+     ],
+     "cwf_rate": 0.9896
+    },
+    "base": {
+     "correct": 95,
+     "accuracy": 0.9896,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      95,
+      96
+     ],
+     "cwf_rate": 0.9896
+    },
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "adapter_only": 0,
+    "base_only": 0,
+    "mcnemar_p": 1.0,
+    "flagged": false,
+    "clear_drop": false
+   },
+   "mmlu": {
+    "n": 192,
+    "adapter": {
+     "correct": 170,
+     "accuracy": 0.8854,
+     "finished": 192,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      170,
+      192
+     ],
+     "cwf_rate": 0.8854
+    },
+    "base": {
+     "correct": 171,
+     "accuracy": 0.8906,
+     "finished": 191,
+     "finish_rate": 0.9948,
+     "correct_when_finished": [
+      171,
+      191
+     ],
+     "cwf_rate": 0.8953
+    },
+    "diff_pp": -0.52,
+    "ci95_pp": [
+     -3.12,
+     2.08
+    ],
+    "adapter_only": 3,
+    "base_only": 4,
+    "mcnemar_p": 1.0,
+    "flagged": false,
+    "clear_drop": false
+   },
+   "tooluse": {
+    "n": 96,
+    "adapter": {
+     "correct": 82,
+     "accuracy": 0.8542,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      82,
+      96
+     ],
+     "cwf_rate": 0.8542
+    },
+    "base": {
+     "correct": 89,
+     "accuracy": 0.9271,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      89,
+      96
+     ],
+     "cwf_rate": 0.9271
+    },
+    "diff_pp": -7.29,
+    "ci95_pp": [
+     -12.5,
+     -3.12
+    ],
+    "adapter_only": 0,
+    "base_only": 7,
+    "mcnemar_p": 0.015625,
+    "flagged": false,
+    "clear_drop": false
+   }
+  },
+  "macro": {
+   "tasks": [
+    "ifeval",
+    "gsm8k",
+    "mmlu",
+    "tooluse"
+   ],
+   "adapter_accuracy": 0.9052,
+   "base_accuracy": 0.932,
+   "diff_pp": -2.68,
+   "ci95_pp": [
+    -4.45,
+    -1.09
+   ],
+   "flagged": false
+  }
+ },
+ "ckpt40_vs_ckpt50": {
+  "tasks": {
+   "ifeval": {
+    "n": 240,
+    "adapter": {
+     "correct": 214,
+     "accuracy": 0.8917,
+     "finished": 233,
+     "finish_rate": 0.9708,
+     "correct_when_finished": [
+      210,
+      233
+     ],
+     "cwf_rate": 0.9013
+    },
+    "base": {
+     "correct": 213,
+     "accuracy": 0.8875,
+     "finished": 233,
+     "finish_rate": 0.9708,
+     "correct_when_finished": [
+      211,
+      233
+     ],
+     "cwf_rate": 0.9056
+    },
+    "diff_pp": 0.42,
+    "ci95_pp": [
+     -3.33,
+     4.17
+    ],
+    "adapter_only": 10,
+    "base_only": 9,
+    "mcnemar_p": 1.0,
+    "flagged": false,
+    "clear_drop": false
+   },
+   "gsm8k": {
+    "n": 96,
+    "adapter": {
+     "correct": 95,
+     "accuracy": 0.9896,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      95,
+      96
+     ],
+     "cwf_rate": 0.9896
+    },
+    "base": {
+     "correct": 95,
+     "accuracy": 0.9896,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      95,
+      96
+     ],
+     "cwf_rate": 0.9896
+    },
+    "diff_pp": 0.0,
+    "ci95_pp": [
+     0.0,
+     0.0
+    ],
+    "adapter_only": 0,
+    "base_only": 0,
+    "mcnemar_p": 1.0,
+    "flagged": false,
+    "clear_drop": false
+   },
+   "mmlu": {
+    "n": 192,
+    "adapter": {
+     "correct": 170,
+     "accuracy": 0.8854,
+     "finished": 192,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      170,
+      192
+     ],
+     "cwf_rate": 0.8854
+    },
+    "base": {
+     "correct": 165,
+     "accuracy": 0.8594,
+     "finished": 191,
+     "finish_rate": 0.9948,
+     "correct_when_finished": [
+      165,
+      191
+     ],
+     "cwf_rate": 0.8639
+    },
+    "diff_pp": 2.6,
+    "ci95_pp": [
+     -0.52,
+     5.73
+    ],
+    "adapter_only": 7,
+    "base_only": 2,
+    "mcnemar_p": 0.179688,
+    "flagged": false,
+    "clear_drop": false
+   },
+   "tooluse": {
+    "n": 96,
+    "adapter": {
+     "correct": 82,
+     "accuracy": 0.8542,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      82,
+      96
+     ],
+     "cwf_rate": 0.8542
+    },
+    "base": {
+     "correct": 80,
+     "accuracy": 0.8333,
+     "finished": 96,
+     "finish_rate": 1.0,
+     "correct_when_finished": [
+      80,
+      96
+     ],
+     "cwf_rate": 0.8333
+    },
+    "diff_pp": 2.08,
+    "ci95_pp": [
+     -3.12,
+     7.29
+    ],
+    "adapter_only": 4,
+    "base_only": 2,
+    "mcnemar_p": 0.6875,
+    "flagged": false,
+    "clear_drop": false
+   }
+  },
+  "macro": {
+   "tasks": [
+    "ifeval",
+    "gsm8k",
+    "mmlu",
+    "tooluse"
+   ],
+   "adapter_accuracy": 0.9052,
+   "base_accuracy": 0.8924,
+   "diff_pp": 1.28,
+   "ci95_pp": [
+    -0.39,
+    3.02
+   ],
+   "flagged": false
+  }
+ },
+ "decision": {
+  "general_ok": false,
+  "flags": [],
+  "macro_vs_ckpt50_ci_lower_pp": -0.39,
+  "target_ok": true,
+  "ship": "ckpt50",
+  "reason": "general macro CI vs ckpt-50 not entirely above 0 or a flagged task: ckpt-50 stays"
+ },
+ "rule": {
+  "task_flag_pp": -10.0,
+  "macro_flag_pp": -5.0,
+  "flag_scope": "a task at or below -10 pp versus base OR versus ckpt-50, or the macro at or below -5 pp versus base"
+ }
+}

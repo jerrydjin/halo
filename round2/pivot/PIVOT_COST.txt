@@ -1,0 +1,97 @@
+PIVOT PRICING  (concise self-distillation of base Inkling-2-Mini). ZERO spend; nothing launched.  Written 5 Dec 2026.
+Rate $0.001414/s (H200 worst case). All token/second figures below come from the measured ladder 2048 run, R1 SFT/eval, or are flagged UNMEASURED.
+
+====================================================================================================
+1. YIELD MODEL from the greedy ladder rows (n=30 per cell; accepted-candidate = ok ∧ finished ∧ no second pass)
+====================================================================================================
+cell      finish  ok∧fin  accepted  p (A)       Wilson95  B=1-(1-p)^4  C=mid  mean tok/row  mean accepted len
+L3-full    36.7%    8/30      3/30  0.100 [0.035,0.256]        0.344  0.222          1897               1651
+L3-mid     26.7%    6/30      4/30  0.133 [0.053,0.297]        0.436  0.285          1916               1662
+L3-mini    26.7%    8/30      5/30  0.167 [0.073,0.336]        0.518  0.342          1980               1789
+L1-full    46.7%   14/30      4/30  0.133 [0.053,0.297]        0.436  0.285          1845               1592
+L2-full    93.3%   27/30     27/30  0.900 [0.744,0.965]        1.000  0.950           773                679
+L2-mid    100.0%   30/30     30/30  1.000 [0.886,1.000]        1.000  1.000           522                522
+A = item-level acceptance equals the greedy per-sample rate (the 4 samples of an item are fully correlated); B = the 4 samples are independent;
+C = midpoint. The truth is between A and B and is UNMEASURED at T=0.7: the probe's candidates-per-item histogram measures it directly.
+Item mix (period-40 schedule): L3-full 13/40, L3-mid 7/40, L3-mini 7/40, L1-full 9/40, L2-full 2/40, L2-mid 2/40  -> informative 36/40, L2 4/40 (capped at 60 counted)
+
+====================================================================================================
+2. ITEMS NEEDED for 300 counted accepted traces (informative + min(L2,60)); pool cap is 2,400 items
+====================================================================================================
+scenario                                     items  rows(k=4)  informative  L2 counted  informative item yield
+B  independent                                 638       2552          240          60                   0.419
+C  midpoint                                    977       3908          240          60                   0.273
+A  correlated (greedy rate)                   2087       8348          240          60                   0.128
+A_lo greedy rate at Wilson LOWER bounds       5296      21184          240          60                   0.050   EXCEEDS 2,400-item pool
+300 fits inside the 2,400-item pool in A, B and C (A needs 2,087 items, ~87% of the pool, so there is little slack); it does NOT in A_lo. Whether it is affordable is section 4.
+
+====================================================================================================
+3. STAGE 0 - FIRST-GATE PROBE  (vLLM on one H200; 40 items x k=4 ladder + 4 FULL targets x k=4 trajectories)
+====================================================================================================
+tokens to generate: ladder 284,463 (measured greedy mean tokens/row x 160 rows) + FULL 54,208 (upper bound) = 338,671
+hard caps: server must answer by launch+330 s (gate P0) else exit; function timeout 720 s; worst-case billed = (720+25) s -> $1.05
+P0-fail cost (server never ready, e.g. missing sm_90 kernels, #69046): <= (330+25) s -> $0.50
+  R=  500 tok/s -> sampling   677 s; expected billed   745 s = $1.05  (sampling cut by deadline)
+  R= 1000 tok/s -> sampling   339 s; expected billed   745 s = $1.05  (sampling cut by deadline)
+  R= 1500 tok/s -> sampling   226 s; expected billed   651 s = $0.92
+  R= 2500 tok/s -> sampling   135 s; expected billed   561 s = $0.79
+  R= 4000 tok/s -> sampling    85 s; expected billed   510 s = $0.72
+The probe is the only stage that can reach 'start-up' unknowns; it prices every later stage by MEASURING R, candidates/item and accepted length.
+
+====================================================================================================
+4. STAGE 1 - SAMPLING (vLLM, adaptive stop at 300 counted; cost = (start + tokens/R + drain + overhead) x rate)
+====================================================================================================
+Transformers path, MEASURED (ladder 2048): per-row $ = chunk secs/30 x rate -> L3-full $0.0198, L3-mid $0.0193, L3-mini $0.0187, L1-full $0.0183, L2-full $0.0188, L2-mid $0.0084
+  [B  independent] 638 items, 2552 rows, 4.54M tokens -> Transformers (measured) $47  => NOT viable; vLLM required
+  [C  midpoint] 977 items, 3908 rows, 6.95M tokens -> Transformers (measured) $73  => NOT viable; vLLM required
+  [A  correlated (greedy rate)] 2087 items, 8348 rows, 14.84M tokens -> Transformers (measured) $155  => NOT viable; vLLM required
+vLLM (UNMEASURED R; sensitivity):
+scenario                          items   tokens | R=500   R=1000  R=1500  R=2500  R=4000 
+B  independent                      638    4.54M | $ 13.43 $  7.02 $  4.88 $  3.17 $  2.20
+C  midpoint                         977    6.95M | $ 20.25 $ 10.43 $  7.15 $  4.53 $  3.06
+A  correlated (greedy rate)        2087   14.84M | $ 42.57 $ 21.59 $ 14.59 $  9.00 $  5.85
+hard cap for the stage: function timeout 8400 s -> worst-case $11.91; the stage also stops when counted accepted >= 300 (adaptive) or the 2,400-item pool is exhausted.
+Plausibility anchor (vendor, NOT ours, B200 not H200): 5,328 tok/s at 64 concurrent; H200 HBM3e is ~0.6x B200 bandwidth -> R of ~2,000-3,500 would be plausible; the probe gate requires R >= 1,000.
+
+====================================================================================================
+5. STAGE 2 - SFT (R1 measured: 47.6 s/step, 119.2k tokens/step -> 3.99e-4 s/token; billed $3.538 incl. 28 s fixed)
+====================================================================================================
+  [B  independent] counted 300 rows, 725k tokens/epoch x 3 epochs = 2.17M tokens -> 895 s = $1.27; gate worst (72 s/step x 18.2 steps + 28 s) = $1.90
+  [C  midpoint] counted 300 rows, 723k tokens/epoch x 3 epochs = 2.17M tokens -> 893 s = $1.26; gate worst (72 s/step x 18.2 steps + 28 s) = $1.89
+  [A  correlated (greedy rate)] counted 300 rows, 719k tokens/epoch x 3 epochs = 2.16M tokens -> 889 s = $1.26; gate worst (72 s/step x 18.1 steps + 28 s) = $1.88
+hard cap: function timeout 2400 s -> worst-case $3.43 (R1 needed 2,502 s for 52 steps; this run is ~5x fewer tokens). Fail-fast gate: after 3 steps, <=72 s/step, <=64 GiB, loss falling, else exit 2 + `modal app stop --yes`.
+(prompt tokens used: L3-full 1787, L3-mid 1089, L3-mini 622, L1-full 339, L2-full 1036, L2-mid 611; completion = mean measured accepted-candidate length per cell — conservative, shortest-of-4 will be shorter)
+
+====================================================================================================
+6. STAGE 3 - STAGED EVAL (Transformers+PEFT, 2048 cap; chunk seconds MEASURED in the ladder 2048 run)
+====================================================================================================
+E0  adapter-only greedy L3-full, 30 items, 2048 cap vs the EXISTING greedy base ladder row (11/30 finished): chunk 419.9 s (measured) + load 51 + 25 -> 496 s = $0.70
+E1  L3-full, 3 seeds x {base, adapter} at T=1.0, 30 items, 2048 cap, stop_frac OFF: 6 chunks x 419.9 s + load + overhead -> 2596 s = $3.67  (function timeout 3,000 s -> worst $4.28)
+E2  FULL task, 30 targets, 2048 cap/turn, one (arm, seed) pass: rounds 0-3 from R1 logs (stop_frac-bound; base 238.5 s, trained 585.9 s) + round 4 priced at the worst-case fit (868 s)
+      expected pass: base 1182 s = $1.67; adapter 1527 s = $2.16;  absolute worst (every round runs 2048 steps): 3133 s = $4.43
+      seed 0 (both arms) $3.83; seeds 1-2 (4 passes) $7.66  (hard cap per pass: function timeout 3,300 s = $4.70; all 6 passes at the cap $28.21)
+E3  regression check (R1 measured 167 s billed $0.4115): $0.41
+E4  optional judged-condition (512/turn, T=1.0, official eval_interp.py), 3 repeats x (base $0.7461 + adapter $0.9989, R1 measured): $5.24
+
+====================================================================================================
+7. TOTALS (headline: scenario C + R=2,500; other cells in brackets)
+====================================================================================================
+stage                                         expected  worst-case (hard cap)  go / stop rule
+S0 probe (vLLM, 40 items x k=4 + 4 FULL x 4) $    0.79 $                 1.05  gates P0-P5 (preregistration)
+S1 sampling to 300 counted (C, R=2,500)      $    4.53 $                11.91  >=300 counted or no training
+S2 SFT 3 epochs on ~300 rows (C)             $    1.26 $                 3.43  health gate; finish +15pp
+E0 adapter L3-full greedy screen             $    0.70 $                 0.94  finish >= 16/30 (+15pp over 11/30)
+E1 L3-full 3 seeds x 2 arms (T=1.0)          $    3.67 $                 4.28  finish +15pp, paired
+E2a FULL task seed 0, both arms              $    3.83 $                 9.40  success rate under 2048 budget
+E2b FULL task seeds 1-2, both arms           $    7.66 $                18.81  only if E1 passes
+E3 regression check                          $    0.41 $                 0.41  no drop > prereg margin
+cumulative to first learning signal (S0..E0) $    7.29 $                17.34
+ALL STAGES                                   $   22.86 $                50.24   (optional E4 judged-condition +$5.24)
+
+Sampling sensitivity of the total (expected, all stages, R x scenario):
+scenario                         R=500   R=1000  R=1500  R=2500  R=4000 
+B  independent                   $ 31.76 $ 25.35 $ 23.21 $ 21.50 $ 20.54
+C  midpoint                      $ 38.58 $ 28.76 $ 25.48 $ 22.86 $ 21.39
+A  correlated (greedy rate)      $ 60.90 $ 39.92 $ 32.92 $ 27.33 $ 24.18
+
+NOTE: the 3 pivot-specific stages (S0, S1, S2) are cheap compared with the staged eval, which is where the money goes; E1/E2b are conditional and can be skipped when E0 or E1 fails.

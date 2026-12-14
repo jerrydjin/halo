@@ -1,0 +1,33 @@
+launch_utc 2026-12-06T14:30:02Z combined50 deadline 878 watchdog 890 cap 1.40 worst 1.3999 cum_before 6.12
+launch_utc 2026-12-06T14:30:09Z grpo50 deadline 968 watchdog 980 cap 1.53 worst 1.5271 cum_before 4.59
+app-combined50 ap-qwZJpmKv8pygBKLiwsCy80 2026-12-06T14:30:10Z spawned=1
+app-grpo50 ap-oNAhzYSNmXdAELdj1ieH4F 2026-12-06T14:30:18Z spawned=1
+launch_utc 2026-12-06T14:45:27Z dev deadline 1798 watchdog 1810 cap 2.71 worst 2.7007 cum_before 6.37
+app-dev ap-tjRM97e6IQi7DEbtDPXSZ8 2026-12-06T14:45:32Z spawned=1
+launch_utc 2026-12-06T15:10:42Z probe deadline 158 watchdog 170 cap 0.30 worst 0.2962 cum_before 7.95
+app-probe ap-9ZRKmZ81dHQv05R0MkmyRL 2026-12-06T15:10:46Z spawned=1
+watchdog stop issued for ap-9ZRKmZ81dHQv05R0MkmyRL at 2026-12-06T15:13:37Z
+launch_utc 2026-12-06T15:26:05Z fix50 deadline 968 watchdog 980 cap 1.53 worst 1.5271 cum_before 8.11
+app-fix50 ap-a1UYmIhy4iHuuKRpnlaUEt 2026-12-06T15:26:14Z spawned=1
+launch_utc 2026-12-06T15:38:02Z dev60 deadline 2178 watchdog 2190 cap 3.24 worst 3.2381 cum_before 8.98
+app-dev60 ap-mga55Tggk7JCAZIQrVvLof 2026-12-06T15:38:07Z spawned=1
+launch_utc 2026-12-06T16:20:03Z ansstop50 deadline 968 watchdog 980 cap 1.53 worst 1.5271 cum_before 11.43
+app-ansstop50 ap-OwoYfFIVysWp5ejbEV676M 2026-12-06T16:20:13Z spawned=1
+launch_utc 2026-12-08T11:57:04Z r2smoke deadline 158 watchdog 170 cap 0.30 worst 0.2962 cum_before 13.77
+app-r2smoke ap-YPxJHDCDvZTtVE6xY4cvtR 2026-12-08T11:57:17Z spawned=1
+launch_utc 2026-12-08T12:04:16Z r2hfscore deadline 158 watchdog 170 cap 0.30 worst 0.2962 cum_before 13.91
+app-r2hfscore ap-8V6kCowSkVlf0dXMbLcnCE 2026-12-08T12:04:20Z spawned=1
+launch_utc 2026-12-08T12:12:24Z r2smoke deadline 318 watchdog 330 cap 0.30 worst 0.2984 cum_before 14.10
+app-r2smoke ap-1qHDdQgkDUzSiGzIanRBdR 2026-12-08T12:12:36Z spawned=1
+launch_utc 2026-12-08T12:45:22Z r2smoke deadline 318 watchdog 330 cap 0.30 worst 0.2984 cum_before 19.64
+app-r2smoke ap-5ZCO7z2WrkEY9UxOteYM5x 2026-12-08T12:45:34Z spawned=1
+launch_utc 2026-12-08T13:19:54Z r2merge deadline 1488 watchdog 1500 cap 0.30 worst 0.1975 cum_before 20.28
+app-r2merge ap-D2jpCVMU0O0UCTUBjB898w 2026-12-08T13:20:06Z spawned=1
+launch_utc 2026-12-08T13:26:47Z r2smoke deadline 318 watchdog 330 cap 0.30 worst 0.2984 cum_before 20.30
+app-r2smoke ap-XuZFxgVyGKawGSpHoCe85B 2026-12-08T13:26:59Z spawned=1
+launch_utc 2026-12-08T13:43:30Z r2hfscore deadline 158 watchdog 170 cap 0.30 worst 0.2962 cum_before 22.2
+app-r2hfscore ap-6AvJ2a74ALiGGFZmWFtBiE 2026-12-08T13:43:34Z spawned=1
+launch_utc 2026-12-08T13:49:46Z r2smoke deadline 318 watchdog 330 cap 0.30 worst 0.2984 cum_before 22.3
+app-r2smoke ap-jxVMOMktQ4Jqam3Rzm8iZh 2026-12-08T13:49:58Z spawned=1
+launch_utc 2026-12-08T13:57:56Z r2smoke deadline 318 watchdog 330 cap 0.30 worst 0.2984 cum_before 22.6
+app-r2smoke ap-lylkn0AYv9lzGZXsOmgYSY 2026-12-08T13:58:09Z spawned=1

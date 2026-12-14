@@ -1,0 +1,246 @@
+{
+ "python": "3.12.3",
+ "executable": "/usr/bin/python",
+ "which_python": "/usr/bin/python",
+ "which_python3": "/usr/bin/python3",
+ "which_vllm": null,
+ "imports": {
+  "numpy": "2.4.6",
+  "yaml": "6.0.3",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "trl": "1.14.2",
+  "datasets": "5.0.1",
+  "safetensors": "0.8.0",
+  "halo": "ok",
+  "pivot_modal_lib": "ok",
+  "pivot_tiny_model": "ok",
+  "grpo_callbacks": "ok",
+  "sft_health_gate": "ok",
+  "fs_common": "ok",
+  "fs_offline_grpo": "ok",
+  "fs_stage": "ok",
+  "run_tiny_fs_grpo": "ok",
+  "halo.trainers.grpo.offline.trainer": "ok",
+  "halo.configs.grpo_offline": "ok",
+  "halo.data.pipeline.prompt_completion": "ok"
+ },
+ "paths": {
+  "/code/adapter_keycheck.py": true,
+  "/code/fs_common.py": true,
+  "/code/fs_offline_grpo.py": true,
+  "/code/fs_stage.py": true,
+  "/code/build_groups.py": true,
+  "/code/run_tiny_fs_grpo.py": true,
+  "/code/tiny_fs_body.py": true,
+  "/code/configs/fs-reinforce-from-base.yaml": true,
+  "/code/configs/fs-reinforce-from-grpo50.yaml": true,
+  "/code/configs/fs-combined-grpo-plus-forced.yaml": true,
+  "/code/configs/fs-combined-from-grpo50.yaml": true,
+  "/code/configs/fs-fix-from-ckpt50.yaml": true,
+  "/code/tok/tokenizer.json": true,
+  "/code/tok/tokenizer_config.json": true,
+  "/code/tok/chat_template.jinja": true,
+  "/code/tok/config.json": true,
+  "/workspace/fs_data/groups.jsonl": true,
+  "/workspace/fs_data/combined.jsonl": true,
+  "/workspace/fs_data/fix.jsonl": true,
+  "/workspace/competition/configs/fs_health_gate.yaml": true,
+  "/workspace/scripts/training/grpo/offline.py": true,
+  "/workspace/competition/interp_env/sft_health_gate.py": true,
+  "/workspace/competition/configs/grpo_health_gate_pivot.yaml": true
+ },
+ "volume_mounted": true,
+ "volume_top": [
+  "checkpoints",
+  "data",
+  "harder",
+  "hcr",
+  "hcr_v2",
+  "hf",
+  "interp4_targets_real",
+  "interp_r0",
+  "interp_r1",
+  "interp_targets_real",
+  "kill_a",
+  "kill_b"
+ ],
+ "hf_hub_models": [
+  "models--thinkingmachines--Inkling-2-Mini"
+ ],
+ "cuda_available": false,
+ "ok": true,
+ "sha": {
+  "/code/adapter_keycheck.py": true,
+  "/code/fs_common.py": true,
+  "/code/fs_offline_grpo.py": true,
+  "/code/fs_stage.py": true,
+  "/code/build_groups.py": true,
+  "/code/run_tiny_fs_grpo.py": true,
+  "/code/tiny_fs_body.py": true,
+  "/code/configs/fs-reinforce-from-base.yaml": true,
+  "/code/configs/fs-reinforce-from-grpo50.yaml": true,
+  "/code/configs/fs-combined-grpo-plus-forced.yaml": true,
+  "/code/configs/fs-combined-from-grpo50.yaml": true,
+  "/code/configs/fs-fix-from-ckpt50.yaml": true,
+  "/code/tok/tokenizer.json": true,
+  "/code/tok/tokenizer_config.json": true,
+  "/code/tok/chat_template.jinja": true,
+  "/code/tok/config.json": true,
+  "/workspace/fs_data/groups.jsonl": true,
+  "/workspace/fs_data/combined.jsonl": true,
+  "/workspace/fs_data/fix.jsonl": true
+ },
+ "sha_ok": true,
+ "dataset": {
+  "path": "/workspace/fs_data/fix.jsonl",
+  "present": true,
+  "in_expect": true,
+  "rows": 777,
+  "leak_guard": true,
+  "ok": true
+ },
+ "patches": {
+  "render_patched": true,
+  "close_patched": true,
+  "close_is_fs": true,
+  "passthrough": true,
+  "forced_template_exact": true,
+  "natural_no_eos": true,
+  "ok": true
+ },
+ "config_parse": {
+  "base": {
+   "ok": true,
+   "popped": {},
+   "max_completion_length": 64
+  },
+  "grpo50": {
+   "ok": true,
+   "popped": {
+    "init_adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+   },
+   "max_completion_length": 64
+  },
+  "combined": {
+   "ok": true,
+   "popped": {},
+   "max_completion_length": 2048
+  },
+  "combined50": {
+   "ok": true,
+   "popped": {
+    "init_adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+   },
+   "max_completion_length": 2048
+  },
+  "fix50": {
+   "ok": true,
+   "popped": {
+    "init_adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+   },
+   "max_completion_length": 2048
+  }
+ },
+ "grpo50_adapter": {
+  "dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "exists": true,
+  "safetensors": true,
+  "config": true,
+  "r": 16,
+  "lora_alpha": 32,
+  "target_modules": ".*language_model\\.layers\\.\\d+\\.self_attn\\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\\.linear",
+  "ok": true
+ },
+ "adapter_keycheck": {
+  "model_class": "Inkling2LoopForConditionalGeneration",
+  "auto_class": "AutoModelForImageTextToText",
+  "n_modules": 1498,
+  "n_selected_by_regex": 120,
+  "n_file_modules": 120,
+  "n_file_tensors": 240,
+  "r": 16,
+  "alpha": 32,
+  "selected_minus_file": [],
+  "file_minus_selected": [],
+  "file_modules_not_in_model": [],
+  "shape_mismatch": [],
+  "peft_load": {
+   "unexpected_keys": 0,
+   "unexpected_head": [],
+   "missing_lora_keys": 0,
+   "missing_head": [],
+   "lora_params_in_peft_model": 240,
+   "ok": true
+  },
+  "ok": true,
+  "config_source": "hf cache rev fcd43a4241eb71e9f56f5f4d4bb125438cc613d9"
+ },
+ "stage_twin": {
+  "missing": true,
+  "bad_sha": true,
+  "bad_rows": true,
+  "bad_init_adapter": true,
+  "healthy": true,
+  "config_rewritten": true,
+  "init_adapter_healthy": true,
+  "init_adapter_not_logged": true,
+  "unhealthy": true,
+  "gate_abort": true,
+  "crash": true,
+  "ok": true
+ },
+ "tiny_trainer": {
+  "arm": "fix50",
+  "rc": 0,
+  "secs": 34.3,
+  "n_logs": 1,
+  "first_log": {
+   "loss": 15.67764663696289,
+   "grad_norm": 2.3627445697784424,
+   "learning_rate": 5e-05,
+   "positive/logps_mean": -12.233331680297852,
+   "positive/logps_std": 0.0,
+   "positive/logps_min": -12.233331680297852,
+   "positive/logps_max": -12.233331680297852,
+   "positive/logps_range": 0.0,
+   "positive/pg_objective_mean": -15.67764663696289,
+   "positive/pg_objective_std": 0.0,
+   "positive/pg_objective_min": -15.67764663696289,
+   "positive/pg_objective_max": -15.67764663696289,
+   "positive/pg_objective_range": 0.0,
+   "min_log_prob_restriction": -3.0,
+   "parallelism/dp_size": 1.0,
+   "num_unmasked_output_tokens_seen": 41.0,
+   "epoch": 0.125,
+   "step": 1,
+   "step_s": 0.67,
+   "peak_gib": null
+  },
+  "adapters": [
+   "/mnt/halo/tmp/pf_fs_47eha0tz/tiny/out/checkpoint-1"
+  ],
+  "adapter_reloaded": true,
+  "tokstats": {
+   "rows": 16,
+   "forced_rows": 12,
+   "forced_template_exact": 12,
+   "natural_rows": 4,
+   "natural_with_eos_or_end": 0,
+   "max_prompt": 256,
+   "max_completion": 64
+  },
+  "work": "/mnt/halo/tmp/pf_fs_47eha0tz/tiny",
+  "patch_line": [
+   "fs_offline_grpo: patches {'render_patched': True, 'close_patched': True} init_adapter=/mnt/halo/tmp/pf_fs_47eha0tz/tiny/init_adapter"
+  ],
+  "init_adapter_line": [
+   "[fs] init_adapter /mnt/halo/tmp/pf_fs_47eha0tz/tiny/init_adapter mode=peft_model lora_B={'n_lora_B': 40, 'sha16': 'a1d707d0d416c355', 'abs_sum': 3183.220018386841} trainable_params=33280"
+  ],
+  "degenerate_line": [
+   "12/06/2026 15:25:45 - INFO - halo.trainers.grpo.offline.group_rows - drop_degenerate_groups: kept 2/2 training groups (dropped groups scored all-alike or held < 2 completions)"
+  ],
+  "ok": true
+ }
+}

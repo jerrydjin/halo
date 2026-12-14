@@ -1,0 +1,119 @@
+{
+ "run": "20261208T114104Z",
+ "run_dir": "/mnt/halo/l3smoke/20261208T114104Z",
+ "rc": -15,
+ "elapsed": 2641.8,
+ "tripped": true,
+ "sha256_before": "75383e4d523c6d91dee707cfbb3e36b60c4caad0cd7c05cf352a3ad84a871945",
+ "sha256_after": "487f08762a3f6748ee880e188d2ecaa85ec430f5aefb7e1788a35dab77c9f575",
+ "substitution_count": 1,
+ "seeds_3": true,
+ "adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+ "log_json": {
+  "protocol": {
+   "base_model": "thinkingmachines/Inkling-2-Mini",
+   "base_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+   "adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+   "items": "L3-full",
+   "item_seeds": "400000-400099",
+   "seed_list_sha256": "ac676ead666953a15085e8413789419b1738b421cca3672175912df51c262b29",
+   "n_items": 100,
+   "passes": 3,
+   "arms_per_chunk": [
+    "adapter",
+    "base"
+   ],
+   "base_arm": "PEFT disable_adapter()",
+   "load": "run_eval.load_generate(base, adapter, sampling, 'eager'), once",
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "max_new_tokens": 2048,
+    "chat_template_kwargs": {
+     "reasoning_effort": 0.1
+    }
+   },
+   "stop_frac": null,
+   "max_b": 34,
+   "chunk_sizes": [
+    34,
+    34,
+    32
+   ],
+   "sampling_seeds": {
+    "pass0": [
+     100,
+     101,
+     102
+    ],
+    "pass1": [
+     1100,
+     1101,
+     1102
+    ],
+    "pass2": [
+     2100,
+     2101,
+     2102
+    ]
+   },
+   "scorer": "frozen ladder score_text + second_pass; stats: analyze_screen.analyze"
+  },
+  "base_snapshot": "/__modal/volumes/vo-TJpUb3xH0uA9hAVhz2wWdR/hf/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "load_s": 33.8,
+  "chunks": [
+   {
+    "pass": 0,
+    "chunk": 0,
+    "arm": "adapter",
+    "seed": 100,
+    "n": 34,
+    "secs": 483.8,
+    "finished": 12,
+    "max_len": 1785
+   },
+   {
+    "pass": 0,
+    "chunk": 0,
+    "arm": "base",
+    "seed": 100,
+    "n": 34,
+    "secs": 475.2,
+    "finished": 8,
+    "max_len": 1785
+   },
+   {
+    "pass": 0,
+    "chunk": 1,
+    "arm": "adapter",
+    "seed": 101,
+    "n": 34,
+    "secs": 487.1,
+    "finished": 21,
+    "max_len": 1788
+   },
+   {
+    "pass": 0,
+    "chunk": 1,
+    "arm": "base",
+    "seed": 101,
+    "n": 34,
+    "secs": 465.6,
+    "finished": 12,
+    "max_len": 1788
+   },
+   {
+    "pass": 0,
+    "chunk": 2,
+    "arm": "adapter",
+    "seed": 102,
+    "n": 32,
+    "secs": 482.6,
+    "finished": 13,
+    "max_len": 1794
+   }
+  ]
+ },
+ "summary_json": null,
+ "usd_est": 3.877
+}

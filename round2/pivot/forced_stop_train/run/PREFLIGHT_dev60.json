@@ -1,0 +1,170 @@
+{
+ "python": "3.12.3",
+ "executable": "/usr/bin/python",
+ "which_python": "/usr/bin/python",
+ "which_python3": "/usr/bin/python3",
+ "which_vllm": null,
+ "imports": {
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "safetensors": "0.8.0",
+  "toy": "ok",
+  "scorer": "ok",
+  "build_ladder": "ok",
+  "ladder_score": "ok",
+  "second_pass": "ok",
+  "run_eval": "ok",
+  "pivot_stage_eval": "ok",
+  "fs_eval_stage": "ok",
+  "screen_gate": "ok",
+  "pivot_modal_lib": "ok",
+  "import_closure": "ok"
+ },
+ "paths": {
+  "/code/fs_eval_stage.py": true,
+  "/code/screen_gate.py": true,
+  "/code/fs_seeds.json": true,
+  "/code/tok/tokenizer.json": true
+ },
+ "volume_mounted": true,
+ "volume_top": [
+  "checkpoints",
+  "data",
+  "harder",
+  "hcr",
+  "hcr_v2",
+  "hf",
+  "interp4_targets_real",
+  "interp_r0",
+  "interp_r1",
+  "interp_targets_real",
+  "kill_a",
+  "kill_b"
+ ],
+ "hf_hub_models": [
+  "models--thinkingmachines--Inkling-2-Mini"
+ ],
+ "cuda_available": false,
+ "ok": true,
+ "kind": "dev60",
+ "args": {
+  "dl": 2178,
+  "match": true
+ },
+ "items": {
+  "n": 60,
+  "first": "L3-full-20000",
+  "last": "L3-full-20059",
+  "seed_checks": false,
+  "ok": true
+ },
+ "plan": {
+  "sizes": [
+   34,
+   26
+  ],
+  "max_len": 1800,
+  "max_n_L2": 108574546,
+  "ok": true
+ },
+ "arms": {
+  "ckpt50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+   "ok": true,
+   "r": 16,
+   "alpha": 32,
+   "safetensors": true,
+   "base": "thinkingmachines/Inkling-2-Mini",
+   "lora_B_tensors": 120,
+   "lora_B_abs_sum": 1267.0765697396055
+  },
+  "fix50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-fix50-lora/checkpoint-50",
+   "ok": true,
+   "r": 16,
+   "alpha": 32,
+   "safetensors": true,
+   "base": "thinkingmachines/Inkling-2-Mini",
+   "lora_B_tensors": 120,
+   "lora_B_abs_sum": 1518.2649884506145
+  }
+ },
+ "arms_ok": true,
+ "import_closure": {
+  "ok": true,
+  "missing": [],
+  "resolved": [
+   "build_ladder",
+   "fs_eval_stage",
+   "iprotocol",
+   "ladder_score",
+   "loop",
+   "pivot_modal_lib",
+   "pivot_real_eval_preflight",
+   "pivot_stage_eval",
+   "pivot_tiny_model",
+   "r2_second_pass",
+   "regress",
+   "report",
+   "run_eval",
+   "scorer",
+   "screen_gate",
+   "second_pass",
+   "solver_r1",
+   "thinking",
+   "tools",
+   "toy",
+   "toy_scaled",
+   "verifiers"
+  ]
+ },
+ "multi_twin": {
+  "interleaved_3x2_chunks": true,
+  "one_load_two_adapters": true,
+  "records_complete_every_arm": true,
+  "arm_text_matches_arm": true,
+  "same_seed_per_chunk": true,
+  "T1_no_stop_frac": true,
+  "set_adapter_before_each_pass": true,
+  "base_inside_disable_adapter": true,
+  "fingerprints_recorded": true,
+  "three_adapters": true,
+  "identical_fingerprint_refused": true,
+  "file_live_mismatch_refused": true,
+  "missing_adapter_refused": true,
+  "no_adapter_arm_refused": true,
+  "deadline_skip": true,
+  "ok": true
+ },
+ "stage_twin": {
+  "ok": true,
+  "adapter_ok": 30,
+  "base_finished": 0,
+  "finish_gain_pp": 100.0,
+  "verdict_finish_plus_15pp": true
+ },
+ "real_scorer": {
+  "ok": true,
+  "n_items": 2,
+  "rows": [
+   {
+    "id": "L3-full-20000",
+    "n_tokens": 16,
+    "finished": false,
+    "bucket": "unparsed",
+    "ok": false
+   },
+   {
+    "id": "L3-full-20001",
+    "n_tokens": 16,
+    "finished": false,
+    "bucket": "unparsed",
+    "ok": false
+   }
+  ],
+  "adapter_dir": "/tmp/pf_fs_eval_sbh5rvek/adapter",
+  "secs": 7.0
+ }
+}

@@ -1,0 +1,4 @@
+# Cloud spec: second A2 sample kind `a2sample2` — CPU-only, no secrets, no Modal calls, no spend
+Per grpo_a2/PREREG_GRPO_A2.md amendment 2. Edit only grpo_r2/modal_r2_sample.py (and tests in grpo_a2/test_a2_sample.py); no behaviour change for existing kinds.
+- Kind `a2sample2`: identical to `a2sample` (H200, k=4, max_tokens 4096, max_model_len 8192, timeout 2200 / deadline 2188, periodic volume commits) except seeds from `grpo_a2/out/a2_seeds2.json` (mounted at `/code/a2_seeds2.json`; the caller writes it = pool items 600-1199, same JSON shape as a2_seeds.json) and output dir `/mnt/halo/pivot/r2_a2sample2` (must never write into r2_a2sample). Remote function + dispatch + preflight coverage as for a2sample.
+- Tests: kind table, seeds path, out dir distinct from r2_a2sample, max_tokens 4096. Run grpo_r2 and grpo_a2 test suites; report counts. Commit on your session branch.

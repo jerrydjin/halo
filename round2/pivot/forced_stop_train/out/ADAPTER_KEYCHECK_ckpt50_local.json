@@ -1,0 +1,23 @@
+{
+ "model_class": "Inkling2LoopForConditionalGeneration",
+ "auto_class": "AutoModelForImageTextToText",
+ "n_modules": 1498,
+ "n_selected_by_regex": 120,
+ "n_file_modules": 120,
+ "n_file_tensors": 240,
+ "r": 16,
+ "alpha": 32,
+ "selected_minus_file": [],
+ "file_minus_selected": [],
+ "file_modules_not_in_model": [],
+ "shape_mismatch": [],
+ "peft_load": {
+  "unexpected_keys": 0,
+  "unexpected_head": [],
+  "missing_lora_keys": 0,
+  "missing_head": [],
+  "lora_params_in_peft_model": 240,
+  "ok": true
+ },
+ "ok": true
+}

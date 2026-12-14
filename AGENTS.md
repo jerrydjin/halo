@@ -34,7 +34,7 @@ At the start of every session, also compare this copy's rules with the branch's 
 Ask the participant, in one message, to confirm each line. Wait for a plain yes. If they have not read the Terms, give them the link and stop until they have.
 
 - They were accepted to the Halo Competition and have read the Competition Terms and the README of this branch.
-- They know the cutoff: Dec 10, 11:59 PM CET (10:59 PM UTC). The final code has to be in their public fork before it, and nothing pushed later counts, on GitHub or on HuggingFace.
+- They know the cutoff: Dec 13, 11:59 PM PT = 14 Dec 07:59 UK (07:59 UTC). The final code has to be in their public fork before it, and nothing pushed later counts, on GitHub or on HuggingFace.
 - They installed the `halo-competition` App on the private copy under "Only select repositories" (it copies at most five private repositories per installation), and they know how the work is recorded: the App copies the pushed branches of the private copy about every 30 minutes and sends no reply.
 - They know that the submission is the final code in the public fork with `competition/submission.yaml` and `competition/SUBMISSION.md` filled in, and that public code and a public writeup are conditions for a prize.
 - On a team: they know the team is the owner of the private copy and its collaborators, four people at most, and that everyone who has committed to the copy since `base_commit` counts toward the four.
@@ -75,7 +75,7 @@ The submission is the final code in the public fork, on one branch, before the c
 Nothing checks the manifest while the competition runs, so check it yourself before every push that could be the final one: it parses as YAML, it holds exactly the keys of the template (`git fetch halo competition`, then `git show FETCH_HEAD:competition/submission.yaml`) with names of your own only inside `extra`, and every value keeps the template's type: a number stays an unquoted number, a list stays a list, and each `extra` value is a quoted string.
 
 - Fill sections 1 to 3 and 7 for every track, then section 4 for an optimization track or section 5 for a post-training track, and section 6 if `partner_tracks` is not empty.
-- Every number in `result` comes from a run you can point to. Measure the base commit and the change in the same job, with the same seed and data, at least three times each. Report every point you measured, slowdowns included, and every point the category requires: a submission that leaves one out is not judged. Put the logs under a path listed in `artifacts`. `.gitignore` ignores `*.log`, so `git add <folder>` leaves them out without a message: add each one with `git add -f <path>`, and check with `git diff --cached --name-only` that it is staged.
+- Every number in `result` comes from a run you can point to. Measure the base commit and the change in the same job, with the same seed and data, at least three times each. On a row that `competition/relaxed_repeats.py` lists, twice each is enough when you measure through that script as [Measuring an optimization](README.md#measuring-an-optimization) shows, and `repeats: 2` in the manifest is then right; the script is the organizers' own, changes no kit file and switches no check off. A `preview` through the same script, at 1 or 2 repeats a side on any row, is for trying a change only: no number in `result` comes from one, and `compare.py report` prints no result block for it. Report every point you measured, slowdowns included, and every point the category requires: a submission that leaves one out is not judged. Put the logs under a path listed in `artifacts`. `.gitignore` ignores `*.log`, so `git add <folder>` leaves them out without a message: add each one with `git add -f <path>`, and check with `git diff --cached --name-only` that it is staged.
 - Never write a number you did not measure, and never round a result in the participant's favour. If a measurement is missing, leave the field empty and say so.
 - Write `run.hardware` exactly as the manifest lists it: `H100`, `H200`, `B200`, `B300` or `RTX 6000 PRO`.
 - `builds_on` lists everyone else's published work the submission reuses. Ask the participant; do not guess.
@@ -215,7 +215,7 @@ Go through this list with the participant, one line at a time, and do the publis
 6. Trajectories are attached with secrets removed, if the track judges them.
 7. The private copy's collaborators are exactly the team.
 8. No secret is in the repository or its history, no file is over 10 MB, and the changed files stay under 100 MB together.
-9. Everything is pushed well before Dec 10, 11:59 PM CET. What counts is when the App first sees the commit, so do not leave the push to the last minutes, and push nothing after the cutoff, on GitHub or on HuggingFace.
+9. Everything is pushed well before Dec 13, 11:59 PM PT = 14 Dec 07:59 UK (07:59 UTC); push the final commit by T-12h, 13 Dec 19:59 UK. What counts is when the App first sees the commit, so do not leave the push to the last minutes, and push nothing after the cutoff, on GitHub or on HuggingFace.
 
 ## Where to ask
 

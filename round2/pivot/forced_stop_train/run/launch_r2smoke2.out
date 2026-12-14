@@ -1,0 +1,24 @@
+stage r2smoke file ../grpo_r2/modal_r2_sample.py timeout 330 deadline 318 watchdog 330 worst_usd 0.2984 stage_cap 0.30 cumulative_spent 14.10
+preflight OK r2smoke code_hash cd17e0c777319c0c
+launch_utc 2026-12-08T12:12:24Z r2smoke deadline 318 watchdog 330 cap 0.30 worst 0.2984 cum_before 14.10
+watchdog pid 1230420
+│   /workspace/halo-pkg/repo/round2/pivot/modal/pivot_real_preflight.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_grpo.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_screen.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_train.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_vllm.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_tiny_model.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/build_r2_groups.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/compare_lp.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/fresh_seeds_r2.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/hf_score_stage.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/modal_r2_hfscore.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/modal_r2_sample.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/r2_sample_stage.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/test_r2_sample.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/grpo_r2/out/hf_ref.json
+├── ✓ Created Function remote_smoke.
+├── ✓ Created Function remote_sample.
+└── ✓ Created Function preflight.
+[pivot] spawned r2 kind=smoke call_id fc-01M9AS3TAQEKXDQ64TRJSF5QGZ

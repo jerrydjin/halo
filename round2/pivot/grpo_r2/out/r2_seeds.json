@@ -1,0 +1,4007 @@
+{
+ "items": [
+  {
+   "seed": 330000,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330001,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330002,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330003,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330004,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330005,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330006,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330007,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330008,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330009,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330010,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330011,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330012,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330013,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330014,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330015,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330016,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330017,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330018,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330019,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330020,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330021,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330022,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330023,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330024,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330025,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330026,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330027,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330028,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330029,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330030,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330031,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330032,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330033,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330034,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330035,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330036,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330037,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330038,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330039,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330040,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330041,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330042,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330043,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330044,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330045,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330046,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330047,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330048,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330049,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330050,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330051,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330052,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330053,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330054,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330055,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330056,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330057,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330058,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330059,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330060,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330061,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330062,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330063,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330064,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330065,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330066,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330067,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330068,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330069,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330070,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330071,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330072,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330073,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330074,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330075,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330076,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330077,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330078,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330079,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330080,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330081,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330082,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330083,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330084,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330085,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330086,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330087,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330088,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330089,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330090,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330091,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330092,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330093,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330094,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330095,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330096,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330097,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330098,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330099,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330100,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330101,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330102,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330103,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330104,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330105,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330106,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330107,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330108,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330109,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330110,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330111,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330112,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330113,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330114,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330115,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330116,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330117,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330118,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330119,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330120,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330121,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330122,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330123,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330124,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330125,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330126,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330127,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330128,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330129,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330130,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330131,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330132,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330133,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330134,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330135,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330136,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330137,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330138,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330139,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330140,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330141,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330142,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330143,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330144,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330145,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330146,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330147,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330148,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330149,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330150,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330151,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330152,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330153,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330154,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330155,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330156,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330157,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330158,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330159,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330160,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330161,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330162,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330163,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330164,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330165,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330166,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330167,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330168,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330169,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330170,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330171,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330172,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330173,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330174,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330175,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330176,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330177,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330178,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330179,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330180,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330181,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330182,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330183,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330184,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330185,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330186,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330188,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330189,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330190,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330191,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330192,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330194,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330195,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330196,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330197,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330198,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330199,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330200,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330201,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330202,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330203,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330204,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330205,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330206,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330207,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330208,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330209,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330210,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330211,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330212,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330213,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330214,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330215,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330216,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330217,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330218,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330219,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330220,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330221,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330222,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330223,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330224,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330225,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330226,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330227,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330228,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330229,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330230,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330231,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330232,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330233,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330234,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330235,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330236,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330237,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330238,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330239,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330240,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330241,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330242,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330243,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330244,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330245,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330246,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330247,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330248,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330249,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330250,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330251,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330252,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330253,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330254,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330255,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330256,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330257,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330258,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330259,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330260,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330261,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330262,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330263,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330264,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330265,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330266,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330267,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330268,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330269,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330270,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330271,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330272,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330273,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330274,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330275,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330276,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330277,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330278,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330279,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330280,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330281,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330282,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330283,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330284,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330285,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330286,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330287,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330288,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330289,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330290,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330291,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330292,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330293,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330294,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330295,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330296,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330297,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330298,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330299,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330300,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330301,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330302,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330303,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330304,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330305,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330306,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330307,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330308,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330309,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330310,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330311,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330312,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330313,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330314,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330315,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330316,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330317,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330318,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330319,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330320,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330321,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330322,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330323,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330324,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330325,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330326,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330327,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330328,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330329,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330330,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330331,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330332,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330333,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330334,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330335,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330336,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330337,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330338,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330339,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330340,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330341,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330342,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330343,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330344,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330345,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330346,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330347,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330348,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330349,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330350,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330351,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330352,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330353,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330354,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330355,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330356,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330357,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330358,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330359,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330360,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330361,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330362,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330363,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330364,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330365,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330366,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330367,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330368,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330369,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330370,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330371,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330372,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330373,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330374,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330375,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330376,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330377,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330378,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330379,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330380,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330381,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330382,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330383,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330384,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330385,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330386,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330387,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330388,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330389,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330390,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330391,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330392,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330393,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330394,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330395,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330396,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330397,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330398,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330399,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330400,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330401,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330402,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330403,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330404,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330405,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330406,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330407,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330408,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330409,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330410,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330411,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330412,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330413,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330414,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330415,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330416,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330417,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330418,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330419,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330420,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330421,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330422,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330423,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330424,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330425,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330426,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330427,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330428,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330429,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330430,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330431,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330432,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330433,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330434,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330435,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330436,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330437,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330438,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330439,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330440,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330441,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330442,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330443,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330444,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330445,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330446,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330447,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330448,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330449,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330450,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330451,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330452,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330453,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330454,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330455,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330456,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330457,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330458,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330459,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330460,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330461,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330462,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330463,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330464,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330465,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330466,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330467,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330468,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330469,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330470,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330471,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330472,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330473,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330474,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330475,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330476,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330477,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330478,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330479,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330480,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330481,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330482,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330483,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330484,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330485,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330486,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330487,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330488,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330489,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330490,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330491,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330492,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330493,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330494,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330495,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330496,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330497,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330498,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330499,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330500,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330501,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330502,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330503,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330504,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330505,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330506,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330507,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330508,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330509,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330510,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330511,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330512,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330513,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330514,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330515,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330516,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330517,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330518,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330519,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330520,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330521,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330522,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330523,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330524,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330525,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330526,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330527,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330528,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330529,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330530,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330531,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330532,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330533,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330534,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330535,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330536,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330537,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330538,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330539,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330540,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330541,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330542,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330543,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330544,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330545,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330546,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330547,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330548,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330549,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330550,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330551,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330552,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330553,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330554,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330555,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330556,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330557,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330558,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330559,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330560,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330561,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330562,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330563,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330564,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330565,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330566,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330567,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330568,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330569,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330570,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330571,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330572,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330573,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330574,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330575,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330576,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330577,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330578,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330579,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330580,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330581,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330582,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330583,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330584,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330585,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330586,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330587,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330588,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330589,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330590,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330591,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330592,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330593,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330594,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330595,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330596,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330597,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330598,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330599,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330600,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330601,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330602,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330603,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330604,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330605,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330606,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330607,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330608,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330609,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330610,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330611,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330612,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330613,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330614,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330615,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330616,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330617,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330618,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330619,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330620,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330621,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330622,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330623,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330624,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330625,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330626,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330627,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330628,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330629,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330630,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330631,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330632,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330633,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330634,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330635,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330636,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330637,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330638,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330639,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330640,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330641,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330642,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330643,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330644,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330645,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330646,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330647,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330648,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330649,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330650,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330651,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330652,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330653,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330654,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330655,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330656,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330657,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330658,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330659,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330660,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330661,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330662,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330663,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330664,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330665,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330666,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330667,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330668,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330669,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330670,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330671,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330672,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330673,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330674,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330675,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330676,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330677,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330678,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330679,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330680,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330681,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330682,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330683,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330684,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330685,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330686,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330687,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330688,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330689,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330690,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330691,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330692,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330693,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330694,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330695,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330696,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330697,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330698,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330699,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330700,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330701,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330702,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330703,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330704,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330705,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330706,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330707,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330708,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330709,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330710,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330711,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330712,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330713,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330714,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330715,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330716,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330717,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330718,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330719,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330720,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330721,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330722,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330723,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330724,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330725,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330726,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330727,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330728,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330729,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330730,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330731,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330732,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330733,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330734,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330735,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330736,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330737,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330738,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330739,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330740,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330741,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330742,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330743,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330744,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330745,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330746,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330747,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330748,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330749,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330750,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330751,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330752,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330753,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330754,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330755,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330756,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330757,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330758,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330759,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330760,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330761,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330762,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330763,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330764,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330765,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330766,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330767,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330768,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330769,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330770,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330771,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330772,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330773,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330774,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330775,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330776,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330777,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330778,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330779,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330780,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330781,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330782,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330783,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330784,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330785,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330786,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330787,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330788,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330789,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330790,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330791,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330792,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330793,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330794,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330795,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330796,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330797,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330798,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330799,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330800,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330801,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330802,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330803,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330804,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330805,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330806,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330807,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330808,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330809,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330810,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330811,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330812,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330813,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330814,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330815,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330816,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330817,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330818,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330819,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330820,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330821,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330822,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330823,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330824,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330825,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330826,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330827,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330828,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330829,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330830,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330831,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330832,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330833,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330834,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330835,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330836,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330837,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330838,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330839,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330840,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330841,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330842,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330843,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330844,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330845,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330846,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330847,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330848,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330849,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330850,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330851,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330852,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330853,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330854,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330855,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330856,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330857,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330858,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330859,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330860,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330861,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330862,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330863,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330864,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330865,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330866,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330867,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330868,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330869,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330870,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330871,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330872,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330873,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330874,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330875,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330876,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330877,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330878,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330879,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330880,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330881,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330882,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330883,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330884,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330885,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330886,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330887,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330888,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330889,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330890,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330891,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330892,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330893,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330894,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330895,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330896,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330897,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330898,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330899,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330900,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330901,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330902,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330903,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330904,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330905,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330906,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330907,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330908,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330909,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330910,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330911,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330912,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330913,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330914,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330915,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330916,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330917,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330918,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330919,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330920,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330921,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330922,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330923,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330924,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330925,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330926,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330927,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330928,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330929,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330930,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330931,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330932,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330933,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330934,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330935,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330936,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330937,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330938,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330939,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330940,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330941,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330942,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330943,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330944,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330945,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330946,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330947,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330948,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330949,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330950,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330951,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330952,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330953,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330954,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330955,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330956,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330957,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330958,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330959,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330960,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330961,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330962,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330963,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330964,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330965,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330966,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330967,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330968,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330969,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330970,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330971,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330972,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330973,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330974,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330975,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330976,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330977,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330978,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330979,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330980,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330981,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330982,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330983,
+   "stratum": "L1-full"
+  },
+  {
+   "seed": 330984,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330985,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330986,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330987,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330988,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330989,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330990,
+   "stratum": "L3-mini"
+  },
+  {
+   "seed": 330991,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330992,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330993,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330994,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330995,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330996,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330997,
+   "stratum": "L3-mid"
+  },
+  {
+   "seed": 330998,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 330999,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 331000,
+   "stratum": "L3-full"
+  },
+  {
+   "seed": 331001,
+   "stratum": "L3-full"
+  }
+ ],
+ "sha256": "7d62788e91cd51ef14a634f4b1002dfbd93ede1b42ebe422f4d87c4757ad9467",
+ "from_pool_sha256": "514e3c57cb0d518814a75db61e5350cdfdab2964cdc6e0a6bb39ec5421bcbc37",
+ "n": 1000
+}

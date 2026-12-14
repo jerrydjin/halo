@@ -1,0 +1,151 @@
+{
+ "tasks": {
+  "mmlu": {
+   "n": 192,
+   "adapter": {
+    "correct": 165,
+    "accuracy": 0.8594,
+    "finished": 191,
+    "finish_rate": 0.9948,
+    "correct_when_finished": [
+     165,
+     191
+    ],
+    "cwf_rate": 0.8639
+   },
+   "base": {
+    "correct": 171,
+    "accuracy": 0.8906,
+    "finished": 191,
+    "finish_rate": 0.9948,
+    "correct_when_finished": [
+     171,
+     191
+    ],
+    "cwf_rate": 0.8953
+   },
+   "diff_pp": -3.12,
+   "ci95_pp": [
+    -6.25,
+    -0.52
+   ],
+   "adapter_only": 1,
+   "base_only": 7,
+   "mcnemar_p": 0.070312,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 192,
+   "n_missing": 0
+  },
+  "tooluse": {
+   "n": 96,
+   "adapter": {
+    "correct": 80,
+    "accuracy": 0.8333,
+    "finished": 96,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     80,
+     96
+    ],
+    "cwf_rate": 0.8333
+   },
+   "base": {
+    "correct": 89,
+    "accuracy": 0.9271,
+    "finished": 96,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     89,
+     96
+    ],
+    "cwf_rate": 0.9271
+   },
+   "diff_pp": -9.38,
+   "ci95_pp": [
+    -15.62,
+    -4.17
+   ],
+   "adapter_only": 0,
+   "base_only": 9,
+   "mcnemar_p": 0.003906,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 96,
+   "n_missing": 0
+  }
+ },
+ "macro": {
+  "tasks": [
+   "mmlu",
+   "tooluse"
+  ],
+  "adapter_accuracy": 0.8464,
+  "base_accuracy": 0.9089,
+  "diff_pp": -6.25,
+  "ci95_pp": [
+   -9.64,
+   -3.12
+  ],
+  "flagged": true
+ },
+ "flags": {
+  "flagged_tasks": [],
+  "clear_drop_tasks": [],
+  "macro_flagged": true
+ },
+ "rule": "task FLAGGED if diff <= -10.0 pp; CLEAR DROP if flagged and CI upper < 0; macro FLAGGED if <= -5.0 pp",
+ "protocol": {
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "max_new_tokens": 2048,
+   "chat_template_kwargs": {
+    "reasoning_effort": 0.1
+   }
+  },
+  "arms": [
+   "adapter",
+   "base"
+  ],
+  "batch": 48,
+  "seed_rule": "7000 + batch index, both arms",
+  "select_seed": 20261210,
+  "n": {
+   "ifeval": 48,
+   "gsm8k": 48,
+   "mmlu": 192,
+   "tooluse": 96
+  },
+  "tasks": [
+   "mmlu",
+   "tooluse"
+  ],
+  "datasets": {
+   "mmlu": {
+    "repo": "cais/mmlu",
+    "revision": "c30699e8356da336a370243923dbaf21066bb9fe",
+    "files": [
+     "all/test-00000-of-00001.parquet"
+    ]
+   },
+   "tooluse": {
+    "repo": "gorilla-llm/Berkeley-Function-Calling-Leaderboard",
+    "revision": "61fc0608cfd831fcfbbaa676ebdfef0ed963eeda",
+    "files": [
+     "BFCL_v3_simple.json",
+     "BFCL_v3_multiple.json",
+     "possible_answer/BFCL_v3_simple.json",
+     "possible_answer/BFCL_v3_multiple.json"
+    ]
+   }
+  },
+  "order": "rendered token length, task, id",
+  "base_arm": "PEFT disable_adapter()",
+  "model": "thinkingmachines/Inkling-2-Mini@fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "adapter": "/bucket/adapter/ckpt50"
+ },
+ "items_sha256": "60425b60b3730d22ca7ba683bdfd7fe0530c4061374885322b0f614dbd9cd2c6",
+ "harness_sha256": "d84125e0f7a316e96b0896649eb5941c6108c36d8642fda4622bbbb298da1145",
+ "code_sha": "d7c422fb17784e8e56f445c71bce63993b90d379"
+}

@@ -1,0 +1,3 @@
+# Research and reproduction scripts for the competition submission, kept byte-for-byte as the round-1 work area wrote them
+# (provenance hashes in competition/interp_env/README.md). The repository's strict style gate is not applied to this folder.
+exclude = ["*.py"]

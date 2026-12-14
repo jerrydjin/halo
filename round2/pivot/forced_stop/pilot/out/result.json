@@ -1,0 +1,111 @@
+{
+ "stage": "forced_pilot",
+ "boot_s_since_launch": 5.3,
+ "cfg": {
+  "fn_timeout": 570,
+  "dl": 558,
+  "p0_s": 330,
+  "parallel": 24,
+  "metrics_every_s": 3.0
+ },
+ "deadline_end_since_launch": 546.0,
+ "data_meta": {
+  "built_from": "S1 merged_samples.jsonl (truncated L3, finish_reason length)",
+  "design_traces": 327,
+  "ext_traces": {
+   "L3-mid": 60,
+   "L3-mini": 60
+  },
+  "required_cuts": [
+   1800,
+   1600
+  ],
+  "optional_cuts": [
+   1400,
+   1200,
+   1000
+  ],
+  "end_triple_ids": [
+   200010,
+   200001,
+   200004
+  ],
+  "header_ids": [
+   200001,
+   200008
+  ],
+  "design_cuts_regenerated": 481,
+  "design_p2_true_cuts": 181,
+  "distinct_seeds": 291,
+  "seed_min": 300000,
+  "seed_max": 300937,
+  "leak_pass": true,
+  "split_pass": true,
+  "reserved_400000_400119_present": false
+ },
+ "n_traces": 447,
+ "P0_server_ready": true,
+ "server_ready_since_launch": 128.6,
+ "first_completion": {
+  "finish_reason": "length",
+  "n_tokens": 64,
+  "error": null
+ },
+ "sampling_start_since_launch": 129.1,
+ "sampling_wall_s": 302.6,
+ "samples_written": 8208,
+ "state": {
+  "started": 447,
+  "done": 447,
+  "skipped_ext": 0,
+  "optional_off_from": 31
+ },
+ "final_metrics": {
+  "vllm:num_requests_running{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:num_requests_waiting{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",reason=\"capacity\"}": 0.0,
+  "vllm:num_requests_waiting_by_reason{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",reason=\"deferred\"}": 0.0,
+  "vllm:kv_cache_usage_perc{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:prefix_cache_queries_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 24000356.0,
+  "vllm:prefix_cache_queries_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2883985,
+  "vllm:prefix_cache_hits_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 18708736.0,
+  "vllm:prefix_cache_hits_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.288412,
+  "vllm:num_preemptions_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:num_preemptions_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2884707,
+  "vllm:prompt_tokens_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 24000356.0,
+  "vllm:prompt_tokens_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2884848,
+  "vllm:prompt_tokens_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"local_compute\"}": 5291620.0,
+  "vllm:prompt_tokens_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"local_cache_hit\"}": 18708736.0,
+  "vllm:prompt_tokens_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"external_kv_transfer\"}": 0.0,
+  "vllm:prompt_tokens_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"local_compute\"}": 1796562945.2885015,
+  "vllm:prompt_tokens_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"local_cache_hit\"}": 1796562945.2885065,
+  "vllm:prompt_tokens_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"external_kv_transfer\"}": 1796562945.288511,
+  "vllm:prompt_tokens_cached_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 18708736.0,
+  "vllm:prompt_tokens_cached_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2885215,
+  "vllm:prompt_tokens_cached_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"device\"}": 18708736.0,
+  "vllm:prompt_tokens_cached_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"host\"}": 0.0,
+  "vllm:prompt_tokens_cached_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"p2p\"}": 0.0,
+  "vllm:prompt_tokens_cached_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"disk\"}": 0.0,
+  "vllm:prompt_tokens_cached_by_source_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"external_unspecified\"}": 0.0,
+  "vllm:prompt_tokens_cached_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"device\"}": 1796562945.288544,
+  "vllm:prompt_tokens_cached_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"host\"}": 1796562945.2885501,
+  "vllm:prompt_tokens_cached_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"p2p\"}": 1796562945.2885556,
+  "vllm:prompt_tokens_cached_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"disk\"}": 1796562945.2885604,
+  "vllm:prompt_tokens_cached_by_source_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\",source=\"external_unspecified\"}": 1796562945.288565,
+  "vllm:generation_tokens_total{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 317318.0,
+  "vllm:generation_tokens_created{engine=\"0\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.288578,
+  "vllm:request_success_total{engine=\"0\",finished_reason=\"stop\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 8203.0,
+  "vllm:request_success_total{engine=\"0\",finished_reason=\"length\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 6.0,
+  "vllm:request_success_total{engine=\"0\",finished_reason=\"abort\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:request_success_total{engine=\"0\",finished_reason=\"error\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:request_success_total{engine=\"0\",finished_reason=\"repetition\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 0.0,
+  "vllm:request_success_created{engine=\"0\",finished_reason=\"stop\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2885985,
+  "vllm:request_success_created{engine=\"0\",finished_reason=\"length\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.288606,
+  "vllm:request_success_created{engine=\"0\",finished_reason=\"abort\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2886117,
+  "vllm:request_success_created{engine=\"0\",finished_reason=\"error\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.288617,
+  "vllm:request_success_created{engine=\"0\",finished_reason=\"repetition\",model_name=\"thinkingmachines/Inkling-2-Mini\"}": 1796562945.2886229
+ },
+ "since_launch_s": 431.7,
+ "deadline_hit": false,
+ "verdict": "DONE"
+}

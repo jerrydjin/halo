@@ -1,0 +1,89 @@
+{
+ "kind": "dev",
+ "boot_s_since_launch": 17.0,
+ "arms": [
+  [
+   "ckpt50",
+   "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+  ],
+  [
+   "grpo50",
+   "/mnt/halo/checkpoints/interp-pivot-fs-grpo50-lora/checkpoint-50"
+  ],
+  [
+   "combined50",
+   "/mnt/halo/checkpoints/interp-pivot-fs-combined50-lora/checkpoint-50"
+  ]
+ ],
+ "temperature": 1.0,
+ "max_b": 34,
+ "seed_base": 100,
+ "n_items": 30,
+ "fingerprints": {
+  "ckpt50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+   "peft_name": "default",
+   "file_lora_B_abs_sum": 1267.0765697396055,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1267.0765690803528,
+   "live_lora_B_tensors": 120
+  },
+  "grpo50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-grpo50-lora/checkpoint-50",
+   "peft_name": "grpo50",
+   "file_lora_B_abs_sum": 2318.5613483790057,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 2318.5613253116608,
+   "live_lora_B_tensors": 120
+  },
+  "combined50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-combined50-lora/checkpoint-50",
+   "peft_name": "combined50",
+   "file_lora_B_abs_sum": 1727.5954253619566,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1727.5954382419586,
+   "live_lora_B_tensors": 120
+  }
+ },
+ "chunks": [
+  {
+   "chunk": 0,
+   "arm": "ckpt50",
+   "n": 30,
+   "max_len": 1800,
+   "secs": 458.1,
+   "finished": 15,
+   "time_cut": 0,
+   "since_launch": 515.1
+  },
+  {
+   "chunk": 0,
+   "arm": "grpo50",
+   "n": 30,
+   "max_len": 1800,
+   "secs": 116.4,
+   "finished": 30,
+   "time_cut": 0,
+   "since_launch": 632.4
+  },
+  {
+   "chunk": 0,
+   "arm": "combined50",
+   "n": 30,
+   "max_len": 1800,
+   "secs": 460.2,
+   "finished": 12,
+   "time_cut": 0,
+   "since_launch": 1093.5
+  }
+ ],
+ "done": true,
+ "load_done_since_launch": 56.1,
+ "plan": [
+  {
+   "n": 30,
+   "max_len": 1800
+  }
+ ],
+ "since_launch_s": 1094.5
+}

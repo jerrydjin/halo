@@ -1,0 +1,72 @@
+{
+ "base": {
+  "n": 30,
+  "success": [
+   1,
+   30,
+   0.0059,
+   0.1667
+  ],
+  "finish": [
+   27,
+   30,
+   0.7438,
+   0.9654
+  ],
+  "cwf": [
+   1,
+   27,
+   0.0066,
+   0.1828
+  ],
+  "buckets": {
+   "wrong_circuit": 25,
+   "distractor": 1,
+   "truncated": 3,
+   "success": 1
+  },
+  "max_turn_tokens_max": 762,
+  "episodes_all_turns_le_1024": 30,
+  "episodes_all_turns_le_512": 22
+ },
+ "trained": {
+  "n": 30,
+  "success": [
+   1,
+   30,
+   0.0059,
+   0.1667
+  ],
+  "finish": [
+   27,
+   30,
+   0.7438,
+   0.9654
+  ],
+  "cwf": [
+   1,
+   27,
+   0.0066,
+   0.1828
+  ],
+  "buckets": {
+   "wrong_circuit": 23,
+   "distractor": 3,
+   "truncated": 3,
+   "success": 1
+  },
+  "max_turn_tokens_max": 505,
+  "episodes_all_turns_le_1024": 30,
+  "episodes_all_turns_le_512": 30
+ },
+ "mcnemar_success": {
+  "trained_only": 1,
+  "base_only": 1,
+  "p_exact_two_sided": 1.0
+ },
+ "mcnemar_finish": {
+  "trained_only": 2,
+  "base_only": 2,
+  "p_exact_two_sided": 1.0
+ }
+}

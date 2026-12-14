@@ -1,0 +1,18 @@
+{
+ "sha256": "4bf4836ac43e8766bfd79ba50a3a623f74bb7dd2844061cb55ceb60f27a6469d",
+ "meta_sha256": "ee20132d988a3c8eebc4637de3b551a6e3036cb42dada85be78b390580ee9b37",
+ "rows": 480,
+ "steps": 60,
+ "rows_per_step": 8,
+ "reward": {
+  "formula": "c * (1 - 0.1 * min(floor(L/512), 8) / 8)",
+  "lambda": 0.1,
+  "bin": 512,
+  "cap": 4096
+ },
+ "source": {
+  "rendered_sha256": "c5f968f88fe4e739ddea6e77aa1230e02bf05c49fb24e1bf10770a647e849420",
+  "meta_sha256": "41db8e8dbe8d5a5a77cb805fcb985fe5b3bf083c1a7825d635ea04d8fdfce67a"
+ },
+ "stop": false
+}

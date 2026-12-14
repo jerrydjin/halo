@@ -1,0 +1,154 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-PUSWFte5MYIUQOrnsrN2df
+Building image im-rAy0QQTNOyjQEJCjm6HwYM
+
+=> Step 0: FROM vllm/vllm-openai:nightly-f8d35134050854e7f3fabae9d16a070d98132e05
+Getting image source signatures
+Copying blob sha256:803b6b4570284b0958718f36426a5249583bf3f7c30580a808d37c926c4e001a
+Copying blob sha256:52a3782a2183fd7cbf18e61e4378a3b3f56961296bc8c8c9c465fae7e00a0cc0
+Copying blob sha256:79ef1842466c6feea9ce4b4cf32c00579a8213a188dc1453f3744365d8f86a2f
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:04e172183bdebcc3312348fde320a336ab7063e95d0707a945855c42f42d8143
+Copying blob sha256:90a4717e6b72db8b7471f29c305b5e0ace64aa9f344ae35ce24eb8508d4ecdb2
+Copying blob sha256:58822d06ab875523475b23937cf2fd6a91f4070409f1c65228c7608c725ff390
+Copying blob sha256:ef795446529d597069a002653ae02c9550f82046c1d56b556ce499f0880e2a3b
+Copying blob sha256:8deaf8cc3748f5fb771d95601d78120c3c314bfcba65657b915877b6bcaf9947
+Copying blob sha256:2f7571f14c6ff1d57c690bd1924fd1e125936eb144dc51eb20b4172776a5c743
+Copying blob sha256:e34a8e5de5eb1d01fceae979706f09b8058440a77fca54b4ef95e92aba057e45
+Copying blob sha256:e52d6f012e323914f868a29862906bf2b9de6c8ff000c44221535923f1b4450f
+Copying blob sha256:3fa9af3cb7ca0338185cda8dc9ccdea184a60d97f5d7654b635bd9c41174dd70
+Copying blob sha256:de8ea642bb5c186a565c7923ecfa2c4df99b5f5862eb04949ee6f7eb53109167
+Copying blob sha256:4a8abf8e5e0818f7c6defd37d8d85da48afb57d86a6c00055f132731d928f93e
+Copying blob sha256:8fdde4a6fa296589eb9f619e615711d50cb32d66f604ab685b6fbc39ae3c680e
+Copying blob sha256:6f20c967b032e925eba086cd31779db82960da3b0d08d5c2d40eb126ed3c9035
+Copying blob sha256:39ebac5aabe5402d1cdf4c99b15d0d8c120c8ce0f46f7e1bcbca3785f63218d0
+Copying blob sha256:39ebac5aabe5402d1cdf4c99b15d0d8c120c8ce0f46f7e1bcbca3785f63218d0
+Copying blob sha256:85fa4a99cebc58bc65e3e0e51bfb6bf65eba158f15961406ea6ce4e1df11c70e
+Copying blob sha256:5d28deeea3d6e2bfb6c45c382b5bacc21e8d5e26a2f0b712a1d61caa8b4a3784
+Copying blob sha256:71e64fb98806da31efc7a7e2ef15e518d4e2a8da46fad110c24bae89d63408a6
+Copying blob sha256:f9e1462605ea0be17e4f97ceeb27f3383287ddd3d0ad6a9b6e5207e2825fc561
+Copying blob sha256:b6900605376fe4c21ec1eaaaea29296edbd68b307d9e49466ed94c553f9229b4
+Copying blob sha256:049dc6993a1d656f97f9abca74fa968201212f7cf834804644afcd650e8c3a5b
+Copying blob sha256:d272154ba3552d822ce1acebede67221114bcdfd0aeef49d93b55991a70e0b40
+Copying blob sha256:6e3d513b360529f83000e2acc6c837dfbbfaa879face75045bc3264912ef0abe
+Copying blob sha256:7235b14f88d52ab0ae523d46aa53a3ddf2ae49ecdf5afd04a3204a1115acb468
+Copying blob sha256:fd0c25e81b93e480501fb507c2081fc7be0ca5a445ee683db3f3d2967110f978
+Copying blob sha256:df1e457b61faec5b87c17a7e92add510cb435c513f2f4fb49b97e70cb91fccaa
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:7b7340e9f07388632592fd54546a17875ce829c585d505737c98368c0f6bf4cb
+Copying blob sha256:7608e9af9ae45e9d87b9414c041e5f3c122786057d9e0ede61fb4fb597b57a1f
+Copying blob sha256:37d2c1dc3f9eeb0d7c6875b572627f647f3c04ef037d24b3cf3f0158b762b0a9
+Copying blob sha256:8a65d4e1f01674af5af64c332be73efd03e213fd0608ee0ed413face6996f258
+Copying blob sha256:71f762147b1ea787464300e88abb01f8e203437bd1b7453b76819c2624a23c79
+Copying blob sha256:bbfa61395d608cd1e53721a3c11a58bf8624f2bc560cb942c94108dd7addc9e8
+Copying blob sha256:31e4a5a6de3ed099645ee3a5afa5ea6203c9284bc32b98aef7d165e7eaf04eaa
+Copying blob sha256:dd03e23f50d8ea17222d0834b279f53d24b014784d36012ea5fbe65e06e30168
+Copying config sha256:68bc8167088da6655a3c542530a67515ae8a6bf2c1532f39f732fae94585f9d5
+Writing manifest to image destination
+Unpacking OCI image
+   • unpacking rootfs ...     
+   • ... done                 
+   • unpacked image rootfs: /tmp/task-data/ta-01M93S9KG27AD019FHDGV7AGGB/registry-unpackZdaliv
+Copied image in 22.54s
+Saving image...
+Image saved, took 55.51s
+
+Built image im-rAy0QQTNOyjQEJCjm6HwYM in 238.57s
+
+
+Building image im-JBYYWbAI40pudERxa6JEUc
+
+=> Step 0: FROM base
+
+=> Step 1: ENTRYPOINT []
+Saving image...
+Image saved, took 5.60s
+
+Built image im-JBYYWbAI40pudERxa6JEUc in 9.79s
+
+
+Building image im-dqyfcWDkUtWZnUAb7DhVk4
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/mnt/halo/hf
+
+=> Step 2: ENV HF_HUB_CACHE=/mnt/halo/hf/hub
+
+=> Step 3: ENV TOKENIZERS_PARALLELISM=false
+
+=> Step 4: ENV VLLM_LOGGING_LEVEL=INFO
+Saving image...
+Image saved, took 3.23s
+
+Built image im-dqyfcWDkUtWZnUAb7DhVk4 in 4.98s
+
+
+Building image im-n8WtDihydZKmqSBY1I6oc3
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.26s
+
+Built image im-n8WtDihydZKmqSBY1I6oc3 in 3.68s
+
+
+Building image im-PT9tPzOf7FrY3KOEpuEBjO
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.21s
+
+Built image im-PT9tPzOf7FrY3KOEpuEBjO in 6.44s
+
+
+Building image im-OI2S3opSTkJNislISnpwj5
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 6.59s
+
+Built image im-OI2S3opSTkJNislISnpwj5 in 8.69s
+
+
+Building image im-54dzbOtculSPEf9zBqM3Or
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 7.05s
+
+Built image im-54dzbOtculSPEf9zBqM3Or in 9.33s
+
+
+Building image im-CaikmKJWiPQixGTXcSVNWj
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.55s
+
+Built image im-CaikmKJWiPQixGTXcSVNWj in 4.59s
+
+
+Building image im-DWJfe9O0fmiU0GF57i0De3
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.67s
+
+Built image im-DWJfe9O0fmiU0GF57i0De3 in 7.71s
+
+
+Error: We were unable to determine the version of Python installed in the Image provided for the `remote_probe` Function (im-DWJfe9O0fmiU0GF57i0De3). Please contact Modal support for more assistance.

@@ -1,0 +1,118 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-PUSWFte5MYIUQOrnsrN2df
+Building image im-rAy0QQTNOyjQEJCjm6HwYM
+
+=> Step 0: FROM vllm/vllm-openai:nightly-f8d35134050854e7f3fabae9d16a070d98132e05
+Getting image source signatures
+Copying config sha256:68bc8167088da6655a3c542530a67515ae8a6bf2c1532f39f732fae94585f9d5
+Writing manifest to image destination
+Unpacking OCI image
+   • unpacking rootfs ...     
+   • ... done                 
+   • unpacked image rootfs: /tmp/task-data/ta-01M93S9KG27AD019FHDGV7AGGB/registry-unpackZdaliv
+Copied image in 22.54s
+Saving image...
+Image saved, took 55.51s
+
+Built image im-rAy0QQTNOyjQEJCjm6HwYM in 238.57s
+
+
+Building image im-JBYYWbAI40pudERxa6JEUc
+
+=> Step 0: FROM base
+
+=> Step 1: ENTRYPOINT []
+Saving image...
+Image saved, took 5.60s
+
+Built image im-JBYYWbAI40pudERxa6JEUc in 9.79s
+
+
+Building image im-dqyfcWDkUtWZnUAb7DhVk4
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/mnt/halo/hf
+
+=> Step 2: ENV HF_HUB_CACHE=/mnt/halo/hf/hub
+
+=> Step 3: ENV TOKENIZERS_PARALLELISM=false
+
+=> Step 4: ENV VLLM_LOGGING_LEVEL=INFO
+Saving image...
+Image saved, took 3.23s
+
+Built image im-dqyfcWDkUtWZnUAb7DhVk4 in 4.98s
+
+
+Building image im-n8WtDihydZKmqSBY1I6oc3
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.26s
+
+Built image im-n8WtDihydZKmqSBY1I6oc3 in 3.68s
+
+
+Building image im-PT9tPzOf7FrY3KOEpuEBjO
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.21s
+
+Built image im-PT9tPzOf7FrY3KOEpuEBjO in 6.44s
+
+
+Building image im-OI2S3opSTkJNislISnpwj5
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 6.59s
+
+Built image im-OI2S3opSTkJNislISnpwj5 in 8.69s
+
+
+Building image im-54dzbOtculSPEf9zBqM3Or
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 7.05s
+
+Built image im-54dzbOtculSPEf9zBqM3Or in 9.33s
+
+
+Building image im-CaikmKJWiPQixGTXcSVNWj
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.55s
+
+Built image im-CaikmKJWiPQixGTXcSVNWj in 4.59s
+
+
+Building image im-DWJfe9O0fmiU0GF57i0De3
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.67s
+
+Built image im-DWJfe9O0fmiU0GF57i0De3 in 7.71s
+
+
+Error: We were unable to determine the version of Python installed in the Image provided for the `remote_probe` Function (im-DWJfe9O0fmiU0GF57i0De3). Please contact Modal support for more assistance.
+launch_utc 2026-12-05T19:01:02Z probe deadline_s 700 watchdog_s 712 cap 1.05
+app-probe ap-PUSWFte5MYIUQOrnsrN2df 2026-12-05T19:06:25Z spawned=0
+no-spawn

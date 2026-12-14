@@ -1,0 +1,26 @@
+{
+  "purpose": "Pins for the backup 3-seed eval platform. Zero spend: this file is documentation, not a launch.",
+  "platform": "baseten_training_jobs",
+  "why": "Halo partner compute credits are listed for Baseten; Nebius partner credits are Token Factory (synthetic data), not AI Cloud GPU VMs/Jobs.",
+  "halo_image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+  "halo_base_commit": "12fac07e14228bdd873c2dd06283f4f0325bb36f",
+  "model_id": "thinkingmachines/Inkling-2-Mini",
+  "model_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "gpu": "H200",
+  "baseten_h200_usd_per_min": 0.125,
+  "baseten_h200_usd_per_hour": 7.50,
+  "modal_h200_usd_per_sec": 0.001414,
+  "nebius_h200_usd_per_hour": 5.40,
+  "nebius_h100_usd_per_hour": 4.50,
+  "baseten_h100_usd_per_min": 0.10833,
+  "checkpoint_relpath": "checkpoints/interp-pivot-mini-lora",
+  "hf_home_relpath": "hf",
+  "eval_out_relpath": "pivot/eval",
+  "stages": {
+    "e0": {"fn_timeout_s": 640, "deadline_s": 620},
+    "e1": {"fn_timeout_s": 3000, "deadline_s": 2980},
+    "e2": {"fn_timeout_s": 3300, "deadline_s": 3280},
+    "e3": {"fn_timeout_s": 300, "deadline_s": 280}
+  },
+  "image_stack_note": "hopper-1.3.0 is the same base Modal uses for pivot eval (transformers 5.24.1, peft 0.22.0, torch 2.11 per eval/run_eval.py)."
+}

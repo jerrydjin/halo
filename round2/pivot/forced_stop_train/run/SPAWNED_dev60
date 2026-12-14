@@ -1,0 +1,34 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-mga55Tggk7JCAZIQrVvLof
+✓ Created objects.
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/modal_fs_eval.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/eval
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-staging/round2/r2_second_pass.py
+├── ✓ Uploaded /workspace/halo-staging/scripts/regress.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/import_closure.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_tiny_model.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/modal/pivot_real_eval_preflight.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_eval_stage.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/screen_gate.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/out/fresh_screen_see
+│   ds_400120_n200.json
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/out/DEV_PICK.json
+├── ✓ Created Function remote_dev.
+├── ✓ Created Function remote_dev60.
+├── ✓ Created Function remote_screen1.
+├── ✓ Created Function remote_screen2.
+└── ✓ Created Function preflight.
+[pivot] spawned fs_eval kind=dev60 call_id fc-01M9602PCTYGQSBBW6GSXP2GZJ

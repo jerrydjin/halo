@@ -1,0 +1,63 @@
+{
+ "A": {
+  "tasks": "ifeval,gsm8k",
+  "n_items": 336,
+  "n_batches": 7,
+  "batch_sizes": [
+   48,
+   48,
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "items_sha256": "bd071713854ee9b8",
+  "ref_items_sha256": "bd071713854ee9b8",
+  "plan_seeds": [
+   7000,
+   7001,
+   7002,
+   7003,
+   7004,
+   7005,
+   7006
+  ],
+  "identical_to_addon": {
+   "items_sha256": true,
+   "batches": true,
+   "seeds": true
+  },
+  "ref_dir": "general_6b1a101d27757469b9713e9e"
+ },
+ "B": {
+  "tasks": "mmlu,tooluse",
+  "n_items": 288,
+  "n_batches": 6,
+  "batch_sizes": [
+   48,
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "items_sha256": "60425b60b3730d22",
+  "ref_items_sha256": "60425b60b3730d22",
+  "plan_seeds": [
+   7000,
+   7001,
+   7002,
+   7003,
+   7004,
+   7005
+  ],
+  "identical_to_addon": {
+   "items_sha256": true,
+   "batches": true,
+   "seeds": true
+  },
+  "ref_dir": "general_6b19f70627757469b970f91a"
+ },
+ "pass": true
+}

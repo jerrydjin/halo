@@ -1,0 +1,35 @@
+[transformers] Unknown quantization type, got modelopt - supported types are: ['awq', 'bitsandbytes_4bit', 'bitsandbytes_8bit', 'gptq', 'aqlm', 'quanto', 'quark', 'fouroversix', 'fp_quant', 'eetq', 'higgs', 'hqq', 'compressed-tensors', 'fbgemm_fp8', 'torchao', 'bitnet', 'vptq', 'spqr', 'fp8', 'gguf', 'nvfp4', 'mxfp8', 'auto-round', 'mxfp4', 'metal', 'sinq', 'gemma']. Hence, we will skip the quantization. To remove the warning, you can delete the quantization_config attribute in config.json
+
+[1ALoading weights:   0%|          | 0/1115 [00:00<?, ?it/s]
+[1ALoading weights:   5%|▌         | 57/1115 [00:00<00:03, 306.54it/s]
+[1ALoading weights:   8%|▊         | 88/1115 [00:00<00:12, 82.43it/s] 
+[1ALoading weights:   9%|▉         | 105/1115 [00:01<00:14, 71.57it/s]
+[1ALoading weights:  11%|█         | 125/1115 [00:01<00:14, 66.49it/s]
+[1ALoading weights:  13%|█▎        | 145/1115 [00:01<00:14, 68.63it/s]
+[1ALoading weights:  15%|█▍        | 167/1115 [00:02<00:13, 70.35it/s]
+[1ALoading weights:  18%|█▊        | 201/1115 [00:02<00:11, 76.88it/s]
+[1ALoading weights:  21%|██        | 233/1115 [00:02<00:09, 89.68it/s]
+[1ALoading weights:  24%|██▍       | 265/1115 [00:03<00:08, 95.57it/s]
+[1ALoading weights:  27%|██▋       | 297/1115 [00:03<00:08, 101.12it/s]
+[1ALoading weights:  30%|██▉       | 329/1115 [00:03<00:08, 95.63it/s] 
+[1ALoading weights:  33%|███▎      | 363/1115 [00:03<00:06, 108.45it/s]
+[1ALoading weights:  36%|███▌      | 397/1115 [00:04<00:06, 116.75it/s]
+[1ALoading weights:  38%|███▊      | 429/1115 [00:04<00:06, 107.14it/s]
+[1ALoading weights:  41%|████▏     | 461/1115 [00:04<00:06, 100.19it/s]
+[1ALoading weights:  44%|████▍     | 493/1115 [00:05<00:05, 105.42it/s]
+[1ALoading weights:  47%|████▋     | 525/1115 [00:05<00:05, 101.66it/s]
+[1ALoading weights:  50%|█████     | 559/1115 [00:05<00:05, 106.47it/s]
+[1ALoading weights:  52%|█████▏    | 581/1115 [00:06<00:05, 104.90it/s]
+[1ALoading weights:  54%|█████▍    | 601/1115 [00:06<00:05, 96.62it/s] 
+[1ALoading weights:  56%|█████▌    | 621/1115 [00:10<00:27, 18.11it/s]
+[1ALoading weights:  59%|█████▉    | 661/1115 [00:11<00:22, 20.25it/s]
+[1ALoading weights:  61%|██████▏   | 683/1115 [00:13<00:25, 16.90it/s]
+[1ALoading weights: 100%|██████████| 1115/1115 [00:13<00:00, 80.68it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[screen] plan [{'n': 34, 'max_len': 1785}, {'n': 34, 'max_len': 1788}, {'n': 32, 'max_len': 1794}]
+[screen] {'chunk': 0, 'arm': 'adapter', 'n': 34, 'max_len': 1785, 'secs': 472.8, 'finished': 12, 'time_cut': 0, 'since_launch': 520.9}
+[screen] {'chunk': 0, 'arm': 'base', 'n': 34, 'max_len': 1785, 'secs': 457.2, 'finished': 8, 'time_cut': 0, 'since_launch': 980.5}
+[screen] {'chunk': 1, 'arm': 'adapter', 'n': 34, 'max_len': 1788, 'secs': 470.4, 'finished': 21, 'time_cut': 0, 'since_launch': 1452.3}
+[screen] {'chunk': 1, 'arm': 'base', 'n': 34, 'max_len': 1788, 'secs': 454.0, 'finished': 12, 'time_cut': 0, 'since_launch': 1907.8}
+[screen] {'chunk': 2, 'arm': 'adapter', 'n': 32, 'max_len': 1794, 'secs': 450.0, 'finished': 13, 'time_cut': 0, 'since_launch': 2359.4}
+[screen] {'chunk': 2, 'arm': 'base', 'n': 32, 'max_len': 1794, 'secs': 435.5, 'finished': 9, 'time_cut': 0, 'since_launch': 2797.3}

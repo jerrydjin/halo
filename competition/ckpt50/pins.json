@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "role": "alternative_candidate_to_r1_lock",
+  "r1_lock_commit": "c064aa9ce5ccb911ace95c5b6c60ce6a0a4fb513",
+  "r1_lock_files_untouched": [
+    "competition/LOCK.md",
+    "competition/repro/r1_pins.json",
+    "competition/submission.r1.lock.yaml",
+    "competition/SUBMISSION.r1.lock.md"
+  ],
+  "timezone_note": "Times below that carry +00:00 or Z are UTC. User zone is Europe/London (UTC+0 on this date).",
+  "adapter": {
+    "name": "interp-pivot-grpo-lora/checkpoint-50",
+    "volume": "halo-runs",
+    "modal_workspace": "jerrydjin",
+    "volume_path": "checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+    "runtime_path": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+    "trained_by_app": "ap-SxnXAV5D34gaskEeFlxUGR",
+    "hf_id": "TODO(Jerry): publish adapter, then replace this field",
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "peft_type": "LORA",
+      "peft_version": "0.22.0",
+      "bias": "none",
+      "base_model_name_or_path": "thinkingmachines/Inkling-2-Mini",
+      "revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+      "target_modules": ".*language_model\\.layers\\.\\d+\\.self_attn\\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\\.linear"
+    },
+    "trainer_state": {
+      "global_step": 50,
+      "max_steps": 50,
+      "epoch": 0.3215434083601286
+    },
+    "hashed_from_local_copy": "/workspace/halo-staging/proof/real/ckpt50/checkpoint-50",
+    "in_git": false,
+    "get_method": "modal volume get halo-runs checkpoints/interp-pivot-grpo-lora/checkpoint-50 (CPU, no GPU)",
+    "listing_source": "modal volume ls --json halo-runs checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+    "files": [
+      {
+        "name": "README.md",
+        "bytes": 5244,
+        "sha256": "8fd19fef9d0e4e118a3ce0b1f8ad815f27ca8d712ff39f1ddf14ef49fbf30016",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "adapter_config.json",
+        "bytes": 1249,
+        "sha256": "878cb94d95aedad04868047feb2cb860f87d60421d9f028c4b997a220bc653b0",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "adapter_model.safetensors",
+        "bytes": 15471984,
+        "sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "chat_template.jinja",
+        "bytes": 6868,
+        "sha256": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "processor_config.json",
+        "bytes": 461,
+        "sha256": "d7350adce18c8be4b607f261c8f0f7eabbf720bb7aaf648a43d4f8372bbacc2d",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "scheduler.pt",
+        "bytes": 1465,
+        "sha256": "6c183a536171711b370089428c364b2fc139ad1b39e0a15abf47a1eb168d1f00",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "tokenizer.json",
+        "bytes": 26178777,
+        "sha256": "6edf6f215d9131870a6de9928bd7a5557b6ea51b9304e257096b938e5d0c85c1",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "bytes": 2924,
+        "sha256": "c2a7653fb067d2e6c09611bf43a4018d4e5e89f81a19e234204cd9bda0e4684f",
+        "mtime_utc": "2026-12-06 00:20:58+00:00"
+      },
+      {
+        "name": "trainer_state.json",
+        "bytes": 86950,
+        "sha256": "ca26605b662cb315f0f5db8f2a484e0297a72281224050935c60bb3a0224c7f1",
+        "mtime_utc": "2026-12-06 00:20:59+00:00"
+      }
+    ]
+  },
+  "training": {
+    "halo_entrypoint": "Halo 1.3.0 scripts/training/grpo/offline.py",
+    "halo_base_commit": "12fac07e14228bdd873c2dd06283f4f0325bb36f",
+    "image": "public.ecr.aws/whitecircle/halo:hopper-1.3.0",
+    "config_path": "round2/pivot/configs/grpo-pivot-mini-lora.yaml",
+    "config_sha256": "a56487d4346350baf8f58898e93994024a274cc6c1599f5b9ff28ba106274a9c",
+    "config_commit": "97443e821036b76286849fe772d48ff9db1a0b9f",
+    "dataset_path": "round2/pivot/grpo/data/grpo_offline_dataset.jsonl",
+    "dataset_sha256": "161305c08fec7fdedef945b8325e22ef525259da325294afd9e56625d6935e8a",
+    "dataset_bytes": 5461978,
+    "dataset_rows": 1244,
+    "dataset_groups": 311,
+    "dataset_commit": "97443e821036b76286849fe772d48ff9db1a0b9f",
+    "knobs": {
+      "loss_type": "dapo",
+      "advantage_method": "quantile_norm",
+      "kl_beta": 0,
+      "min_log_prob": -3.0,
+      "drop_degenerate_groups": true,
+      "max_steps": 50,
+      "seed": 42,
+      "batch_size": 1,
+      "grad_accum": 8,
+      "lr": "1e-4 cosine",
+      "warmup": 3,
+      "max_prompt_length": 2048,
+      "max_completion_length": 2048,
+      "effort_field": "minimal (=0.1)"
+    },
+    "metrics_as_reported": {
+      "verdict": "TRAINED_HEALTHY",
+      "train_runtime_s": 514.5,
+      "train_loss": 0.06653,
+      "peak_mem_gib": 60.15,
+      "mean_s_per_step_first_excluded": 9.6,
+      "wall_since_launch_s": 613.2,
+      "unmasked_completion_tokens": 743160,
+      "epoch": 0.3215,
+      "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    "commits": {
+      "training_code_and_prereg_before_launch": "97443e821036b76286849fe772d48ff9db1a0b9f",
+      "plan_and_cpu_preflight_before_launch": "b9df7c01bcecd7e2d3935ab7eefa4f49b5bce5fa",
+      "results_report": "9fde8c23ddfe1fbe87a30b7a07218e8523252126",
+      "prereg_amendment_path": "round2/pivot/PIVOT_PREREG_AMENDMENT_GRPO_20261205T235700Z.md",
+      "prereg_amendment_sha256": "801770ec1b543dc1d8af894b7a8e3bea741e7bb5cf4211434bdf8b1da89839c1",
+      "prereg_amendment_commit": "97443e821036b76286849fe772d48ff9db1a0b9f"
+    }
+  },
+  "screen100": {
+    "report_path": "round2/pivot/SCREEN100_REPORT.md",
+    "report_sha256": "8315000f9ca7a8b5e22fe26da60b28cf7378e7ecf46aac1d0f1c36400f36edb0",
+    "report_commit": "6238e931857e6920086209c5370b7e601d0f9d33",
+    "seeds_path": "round2/pivot/screen100/screen_seeds.json",
+    "seeds_file_sha256": "45fcf0ae40ddb76db6e9f950f5969a14eb9015839cee8b43381fddb6698b31c3",
+    "seed_list_sha256": "ac676ead666953a15085e8413789419b1738b421cca3672175912df51c262b29",
+    "seed_list_sha256_method": "sha256(json.dumps(seeds)) with the default json.dumps separators (comma-space)",
+    "seeds": "400000-400099 inclusive, n=100, no spares used",
+    "records_path": "round2/pivot/screen100/out/records.json",
+    "records_sha256": "06518e98edb3b87d7ca5f7826c1d74e8af4e6606caaa4c4f8fcd55d14596194f",
+    "scored_path": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+    "scored_sha256": "bfedb9e14b275dffe96d992490dacb3d6f8d03a4cfa6889d655685cabc37f0e5",
+    "result_path": "round2/pivot/screen100/out/result.json",
+    "result_sha256": "9619845ee7a0d653bd93622abd126f1aa199d2da4b8f41b4d3b4c8d93c254059",
+    "analyzer_path": "round2/pivot/screen100/analyze_screen.py",
+    "analyzer_sha256": "6d93302f5dd4c6cfe494f67bbeb1745e32d815bd182bd7fb8a47988a4a491777",
+    "stage_path": "round2/pivot/modal/pivot_stage_screen.py",
+    "stage_sha256": "7128ce6cb0af6f712cc41c7041a27fbbbfd39e13c5fab3c4f11e23832cef1251",
+    "eval_stage_path": "round2/pivot/modal/pivot_stage_eval.py",
+    "eval_stage_sha256": "d7a54e623c1a941248db4355fce35d40121228877b293e25856c8d9e3a5d8e6c",
+    "eval_stage_commit": "97443e821036b76286849fe772d48ff9db1a0b9f",
+    "harness": {
+      "items": "L3-full",
+      "max_new_tokens": 2048,
+      "reasoning_effort": 0.1,
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "samples_per_seed_per_arm": 1,
+      "stop_frac": null,
+      "scorer": "frozen ladder score_text + second_pass (same path as E0)",
+      "base_arm": "PEFT disable_adapter() per chunk after the adapter arm of that chunk",
+      "generation_seed": "100 + chunk_index, shared by both arms of a chunk",
+      "chunks": [
+        34,
+        34,
+        32
+      ],
+      "apps": {
+        "cpu_preflight": "ap-BSpmZk36zQMyefCczDir7T",
+        "gpu": "ap-vznc7hj7cRXPQv5IhKQraJ"
+      },
+      "wall_since_launch_s": 2799.8
+    },
+    "frozen_scorer_deps_not_in_this_git_repo": [
+      {
+        "path": "ladder/ladder_score.py",
+        "sha256": "6d80e7aaab0072abc991ef3ad44624e7bbea97697b8971bcd062a95fc04bf897",
+        "local": "/workspace/halo-staging/ladder/ladder_score.py"
+      },
+      {
+        "path": "ladder/second_pass.py",
+        "sha256": "3a550ab7ee89e16a41b4dce3585a3f294909108c9f28eaf22e13be9b4f01c89b",
+        "local": "/workspace/halo-staging/ladder/second_pass.py"
+      },
+      {
+        "path": "ladder/build_ladder.py",
+        "sha256": "cb9465cd8a3b2550228ba2899b8a837c96311aa6e7895c602ef533590d96478e",
+        "local": "/workspace/halo-staging/ladder/build_ladder.py"
+      }
+    ],
+    "reproduce_command": "python3 competition/ckpt50/reproduce_screen.py",
+    "do_not_launch_modal": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+ "finished_correct_L3_full": {
+  "n": 265,
+  "first_P2_token(median,p10,p90)": [
+   901,
+   580,
+   1475
+  ],
+  "total_thinking(median)": 1476,
+  "tokens_after_first_P2_until_stop(median,p10,p90,max)": [
+   442,
+   202,
+   849,
+   1316
+  ],
+  "share_with_>=200_tokens_after_P2": 0.902
+ },
+ "truncated_L3_full": {
+  "n": 694,
+  "P2_formed_before_cap": 227,
+  "first_P2_token(median)": 1566,
+  "tokens_after_first_P2_until_cap(median,p10,p90)": [
+   480,
+   64,
+   1279
+  ],
+  "share_with_>=200_tokens_after_P2": 0.775
+ }
+}

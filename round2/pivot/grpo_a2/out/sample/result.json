@@ -1,0 +1,420 @@
+{
+ "kind": "a2sample",
+ "model": "ckpt50",
+ "n_items": 600,
+ "k": 4,
+ "sampling_params": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 4096,
+  "reasoning_effort": 0.1
+ },
+ "boot_s_since_launch": 21.2,
+ "deadline_end": 1796751900.3511906,
+ "mode": "merged",
+ "merged_path": "/mnt/halo/pivot/r2_merged/ckpt50",
+ "adapter_conversion": {
+  "ok": true,
+  "src": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "dst": "/tmp/ckpt50_release",
+  "n_keys": 240,
+  "per_module": {
+   "wq_du": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wk_dv": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wv_dv": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wr_du": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wo_ud": {
+    "lora_A": 24,
+    "lora_B": 24
+   }
+  },
+  "dtypes": {
+   "BF16": 240
+  },
+  "r": 16,
+  "lora_alpha": 32,
+  "target_modules": [
+   "wq_du",
+   "wk_dv",
+   "wv_dv",
+   "wr_du",
+   "wo_ud"
+  ],
+  "lora_B_abs_sum_before": 1267.0765697396055,
+  "lora_B_abs_sum_after": 1267.0765697396055,
+  "bytes_identical": true,
+  "sha256": "493f037c91176c76aa4c92fc8584c9452f5f43fba10be2153f46c1620bf2b10a",
+  "src_key_sample": [
+   "base_model.model.model.language_model.layers.0.self_attn.k_proj.linear.lora_A.weight",
+   "base_model.model.model.language_model.layers.0.self_attn.k_proj.linear.lora_B.weight",
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.linear.lora_A.weight"
+  ],
+  "dst_key_sample": [
+   "base_model.model.model.llm.layers.0.attn.wk_dv.lora_A.weight",
+   "base_model.model.model.llm.layers.0.attn.wk_dv.lora_B.weight",
+   "base_model.model.model.llm.layers.0.attn.wo_ud.lora_A.weight"
+  ]
+ },
+ "context_fit": {
+  "n_prompts": 600,
+  "max_prompt_tokens": 1795,
+  "max_tokens": 4096,
+  "max_model_len": 8192,
+  "headroom": 2301,
+  "ok": true
+ },
+ "server_ready_since_launch": 143.1,
+ "checkpoint_writes": 17,
+ "requests": 2400,
+ "errors": 0,
+ "completion_tokens": 5328418,
+ "wall_s": 1080.8,
+ "throughput": {
+  "tok_per_s": 5021.4,
+  "basis": "steady_20_80"
+ },
+ "deadline_hit": false,
+ "progress": [
+  [
+   15.0,
+   0
+  ],
+  [
+   30.0,
+   20012
+  ],
+  [
+   45.0,
+   58937
+  ],
+  [
+   60.0,
+   110042
+  ],
+  [
+   75.0,
+   159693
+  ],
+  [
+   90.0,
+   211813
+  ],
+  [
+   105.0,
+   316438
+  ],
+  [
+   120.0,
+   420295
+  ],
+  [
+   135.0,
+   507437
+  ],
+  [
+   150.0,
+   580686
+  ],
+  [
+   165.0,
+   662709
+  ],
+  [
+   180.0,
+   716394
+  ],
+  [
+   195.0,
+   781560
+  ],
+  [
+   210.0,
+   892878
+  ],
+  [
+   225.0,
+   940629
+  ],
+  [
+   240.0,
+   1032562
+  ],
+  [
+   255.0,
+   1121531
+  ],
+  [
+   270.0,
+   1195114
+  ],
+  [
+   285.0,
+   1272052
+  ],
+  [
+   300.0,
+   1323083
+  ],
+  [
+   315.0,
+   1420610
+  ],
+  [
+   330.0,
+   1482797
+  ],
+  [
+   345.0,
+   1562754
+  ],
+  [
+   360.0,
+   1649474
+  ],
+  [
+   375.0,
+   1712487
+  ],
+  [
+   390.0,
+   1783698
+  ],
+  [
+   405.0,
+   1855639
+  ],
+  [
+   420.0,
+   1937577
+  ],
+  [
+   435.0,
+   2009884
+  ],
+  [
+   450.0,
+   2110691
+  ],
+  [
+   465.0,
+   2182500
+  ],
+  [
+   480.0,
+   2251566
+  ],
+  [
+   495.0,
+   2313471
+  ],
+  [
+   510.0,
+   2389169
+  ],
+  [
+   525.0,
+   2461204
+  ],
+  [
+   540.0,
+   2542640
+  ],
+  [
+   555.0,
+   2632339
+  ],
+  [
+   570.0,
+   2712983
+  ],
+  [
+   585.0,
+   2761453
+  ],
+  [
+   600.0,
+   2844120
+  ],
+  [
+   615.0,
+   2912667
+  ],
+  [
+   630.0,
+   2997141
+  ],
+  [
+   645.0,
+   3069500
+  ],
+  [
+   660.0,
+   3152929
+  ],
+  [
+   675.0,
+   3216539
+  ],
+  [
+   690.0,
+   3302777
+  ],
+  [
+   705.0,
+   3386647
+  ],
+  [
+   720.0,
+   3452682
+  ],
+  [
+   735.0,
+   3520269
+  ],
+  [
+   750.0,
+   3600274
+  ],
+  [
+   765.0,
+   3699319
+  ],
+  [
+   780.0,
+   3738741
+  ],
+  [
+   795.0,
+   3836400
+  ],
+  [
+   810.0,
+   3921797
+  ],
+  [
+   825.0,
+   3977012
+  ],
+  [
+   840.0,
+   4064289
+  ],
+  [
+   855.0,
+   4138102
+  ],
+  [
+   870.0,
+   4209663
+  ],
+  [
+   885.0,
+   4283454
+  ],
+  [
+   900.0,
+   4364605
+  ],
+  [
+   915.0,
+   4429138
+  ],
+  [
+   930.0,
+   4514604
+  ],
+  [
+   945.0,
+   4591930
+  ],
+  [
+   960.0,
+   4661057
+  ],
+  [
+   975.0,
+   4750934
+  ],
+  [
+   990.0,
+   4830897
+  ],
+  [
+   1005.0,
+   4919834
+  ],
+  [
+   1020.0,
+   4975805
+  ],
+  [
+   1035.0,
+   5069872
+  ],
+  [
+   1050.0,
+   5152357
+  ],
+  [
+   1065.0,
+   5262871
+  ],
+  [
+   1080.0,
+   5324322
+  ]
+ ],
+ "records": 2400,
+ "finished": 2146,
+ "finish_reason_counts": {
+  "stop": 2146,
+  "length": 254
+ },
+ "mean_n_tokens": 2220.2,
+ "complete_items": 600,
+ "per_stratum": {
+  "L3-full": {
+   "items": 209,
+   "records": 836,
+   "finished": 723,
+   "errors": 0,
+   "complete_items": 209
+  },
+  "L1-full": {
+   "items": 153,
+   "records": 612,
+   "finished": 566,
+   "errors": 0,
+   "complete_items": 153
+  },
+  "L3-mini": {
+   "items": 119,
+   "records": 476,
+   "finished": 435,
+   "errors": 0,
+   "complete_items": 119
+  },
+  "L3-mid": {
+   "items": 119,
+   "records": 476,
+   "finished": 422,
+   "errors": 0,
+   "complete_items": 119
+  }
+ },
+ "schema_ok": true,
+ "verdict": "DONE",
+ "since_launch_s": 1224.0
+}

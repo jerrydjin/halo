@@ -1,0 +1,2 @@
+stage combined50 file modal_preflight_train.py timeout 890 deadline 878 watchdog 890 worst_usd 1.3999 stage_cap 1.40 cumulative_spent unset
+preflight OK combined50 code_hash 28bb5cf971d221de

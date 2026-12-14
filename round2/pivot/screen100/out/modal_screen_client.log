@@ -1,0 +1,26 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-vznc7hj7cRXPQv5IhKQraJ
+✓ Created objects.
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/modal_pivot_screen.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/eval
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-staging/round2/r2_second_pass.py
+├── ✓ Uploaded /workspace/halo-staging/scripts/regress.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/pivot_stage_screen.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/screen100/screen_seeds.json
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/import_closure.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/pivot_tiny_model.py
+├── ✓ Uploaded 
+│   /workspace/halo-staging/round2/pivot/modal/pivot_real_eval_preflight.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok
+├── ✓ Created Function remote_screen.
+└── ✓ Created Function preflight.
+[pivot] spawned screen call_id fc-01M95QA02QFKR3QTYE54T0PG6F
+[modal-client] 2026-12-06T13:04:58+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/jerrydjin/main/ap-vznc7hj7cRXPQv5IhKQraJ

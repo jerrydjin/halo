@@ -1,0 +1,38 @@
+{
+ "n": 60,
+ "seeds": [
+  610013,
+  610072
+ ],
+ "sampling_block": [
+  610013,
+  610072
+ ],
+ "reserved_ranges": [
+  [
+   7700,
+   7735
+  ],
+  [
+   20000,
+   20099
+  ],
+  [
+   400000,
+   400319
+  ],
+  [
+   500000,
+   510099
+  ],
+  [
+   600000,
+   600242
+  ]
+ ],
+ "reserved_targets": 10799,
+ "reserved_exact_hashes": 10799,
+ "reserved_struct_hashes": 10740,
+ "violations": {},
+ "pass": true
+}

@@ -1,0 +1,54 @@
+{
+ "stage": "grpo",
+ "boot_s_since_launch": 19.6,
+ "rows": 311,
+ "dataset_sha256": "161305c08fec7fdedef945b8325e22ef525259da325294afd9e56625d6935e8a",
+ "grpo_rc": 0,
+ "grpo_wall_s": 593.2,
+ "tail": [
+  "12/06/2026 00:20:59 - INFO - halo.checkpoint.parallel.adapters - Saved PEFT adapters to /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "12/06/2026 00:20:59 - INFO - halo.checkpoint.parallel.sidecars - \u2713 Persisted LR scheduler to /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "[INFO|trainer.py:2003] 2026-12-06 00:20:59,781 >>",
+  "",
+  "Training completed. Do not forget to share your model on huggingface.co/models =)",
+  "",
+  "",
+  "",
+  "",
+  "{'train_runtime': '514.5', 'train_samples_per_second': '0.777', 'train_steps_per_second': '0.097', 'train_loss': '0.06653', 'min_log_prob_restriction': '-3', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 743160, 'epoch': '0.3215'}",
+  "",
+  "100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [08:34<00:00,  9.62s/it]",
+  "100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [08:34<00:00, 10.29s/it]",
+  "12/06/2026 00:20:59 - INFO - halo.trainers.distributed_trainer - \u2713 Released 24 DeepEP layers, freed 0 buffers",
+  "12/06/2026 00:20:59 - INFO - halo.entrypoints.script - Offline GRPO training completed successfully!"
+ ],
+ "summary": [
+  "{'train_runtime': '514.5', 'train_samples_per_second': '0.777', 'train_steps_per_second': '0.097', 'train_loss': '0.06653', 'min_log_prob_restriction': '-3', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 743160, 'epoch': '0.3215'}"
+ ],
+ "deadline_stop": false,
+ "adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+ "metrics_summary": {
+  "n_logged": 50,
+  "peak_mem_gib": 60.15,
+  "train_wall_s": 514.5
+ },
+ "health": {
+  "n_logged_steps": 50,
+  "reasons": [],
+  "loss_finite": true,
+  "mean_s_per_step": 9.6,
+  "peak_mem_gib": 60.15,
+  "trend": {
+   "loss_down": true,
+   "logp_gap_up": false,
+   "loss_first_third": 0.10826,
+   "loss_last_third": 0.06374,
+   "gap_first_third": 0.00422,
+   "gap_last_third": 0.00383
+  },
+  "trend_ok": true,
+  "ok": true
+ },
+ "verdict": "TRAINED_HEALTHY",
+ "since_launch_s": 613.2
+}

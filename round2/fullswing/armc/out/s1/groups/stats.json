@@ -1,0 +1,96 @@
+{
+ "stage": 1,
+ "k": 4,
+ "n_branch_records": 1488,
+ "groups_seen": 372,
+ "groups_complete": 372,
+ "groups_mixed": 282,
+ "groups_all_equal": 90,
+ "mixed_fraction": 0.7581,
+ "min_mixed_fraction": 0.3,
+ "stop_stage": false,
+ "groups_per_turn": {
+  "0": {
+   "groups": 60,
+   "mixed": 49,
+   "all_equal": 11
+  },
+  "1": {
+   "groups": 60,
+   "all_equal": 7,
+   "mixed": 53
+  },
+  "2": {
+   "groups": 60,
+   "mixed": 54,
+   "all_equal": 6
+  },
+  "3": {
+   "groups": 60,
+   "mixed": 51,
+   "all_equal": 9
+  },
+  "4": {
+   "groups": 60,
+   "mixed": 44,
+   "all_equal": 16
+  },
+  "5": {
+   "groups": 50,
+   "mixed": 23,
+   "all_equal": 27
+  },
+  "6": {
+   "groups": 22,
+   "mixed": 8,
+   "all_equal": 14
+  }
+ },
+ "reward_hist_all": {
+  "0": 4,
+  "1/3": 156,
+  "2/3": 674,
+  "1": 654
+ },
+ "reward_hist_kept": {
+  "0": 4,
+  "1/3": 124,
+  "2/3": 522,
+  "1": 478
+ },
+ "zero_and_bucket_reasons": {
+  "success": 654,
+  "wrong_circuit": 634,
+  "distractor": 196,
+  "no_claim": 3,
+  "truncated": 1
+ },
+ "train_steps": 30,
+ "trunk": {
+  "n": 60,
+  "incomplete": 0,
+  "success": 26,
+  "finished": 60,
+  "rate": 0.4333,
+  "success_by_gate": {
+   "OR": {
+    "success": 26,
+    "n": 60
+   }
+  },
+  "protocol": {
+   "rounds": 6,
+   "limit": 36
+  },
+  "c0_easy_switch": false
+ },
+ "inputs": {
+  "round2/fullswing/armc/out/s1/trunk/records.json": "8c0fe0f0e381d1421b3d401a93fec3bbe1c7a297818bf2c7ce6d2c62bc0a7cf3",
+  "round2/fullswing/armc/out/s1/branch/records.json": "a2ffd81d15ec1f5a8d7160b42fcaab3fbbc39cb4c2670e59964afd4c6aa901d4"
+ },
+ "rows": {
+  "path": "round2/fullswing/armc/out/s1/groups/armc_groups.jsonl",
+  "n": 282,
+  "sha256": "fccf74798a144f66473efa89947833fc215c461fc01c992b8a1198f321c92d8f"
+ }
+}

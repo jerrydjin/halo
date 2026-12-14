@@ -1,0 +1,83 @@
+{
+ "cap": 2048,
+ "launch": 1796727718.5129783,
+ "run_dir": "/mnt/halo/fullcap/cap2048_1796727718",
+ "adapter": {
+  "dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "errors": [],
+  "r": 16,
+  "lora_alpha": 32,
+  "sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+  "ok": true
+ },
+ "adapter_sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+ "eval_interp_sha256": "be070f743729671c08222d2e36ab938ff6e5c92d72a5b73adb56eb33d68ab789",
+ "argv": [
+  "/usr/bin/python",
+  "/code/competition/interp_env/eval_interp.py",
+  "--adapter",
+  "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "--arms",
+  "base,trained",
+  "--repeats",
+  "1",
+  "--seed",
+  "0",
+  "--target-seed-start",
+  "20000",
+  "--n-targets",
+  "30",
+  "--rounds",
+  "4",
+  "--limit",
+  "24",
+  "--cap",
+  "2048",
+  "--temperature",
+  "1.0",
+  "--top-p",
+  "1.0",
+  "--effort",
+  "0.1",
+  "--stop-frac",
+  "0.9",
+  "--attn",
+  "eager",
+  "--loader",
+  "multimodal",
+  "--deadline-s",
+  "0",
+  "--backend",
+  "hf",
+  "--out",
+  "/tmp/fullcap_eval_out"
+ ],
+ "rc": 0,
+ "tripped": false,
+ "elapsed_s": 966.2,
+ "est_spend_usd": 1.4262,
+ "outputs_missing": [],
+ "arms": {
+  "base": [
+   {
+    "repeat": 0,
+    "seconds": 512.2,
+    "solved": 1,
+    "n": 30,
+    "oom": null,
+    "skipped_deadline_turns": 0
+   }
+  ],
+  "trained": [
+   {
+    "repeat": 0,
+    "seconds": 414.1,
+    "solved": 1,
+    "n": 30,
+    "oom": null,
+    "skipped_deadline_turns": 0
+   }
+  ]
+ },
+ "metrics_complete": true
+}

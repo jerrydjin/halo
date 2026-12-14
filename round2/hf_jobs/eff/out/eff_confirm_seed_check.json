@@ -1,0 +1,23 @@
+{
+ "confirm": "420000-420299",
+ "n": 300,
+ "repo_json_files_scanned": 414,
+ "repo_seed_ints": 19944,
+ "integer_hits_in_repo": [],
+ "known_block_overlaps": {
+  "screen 400000-400099": 0,
+  "a2 fresh screen 400120-400219 (+ spare to 400319)": 0,
+  "ship300 360000-360299": 0,
+  "dev/heldout 20000-20099": 0,
+  "FULL dev60 20060+": 0,
+  "train >=300000 below 360000": 0,
+  "FULL arms 500000-510099": 0,
+  "600000+": 0,
+  "frozen 7700-7735": 0
+ },
+ "integer_known_project": 0,
+ "exact_hash_hits_eval_or_other_pools": 0,
+ "exact_hash_hits_train_pool": 0,
+ "duplicate_exact_targets_within_confirm": 0,
+ "pass": true
+}

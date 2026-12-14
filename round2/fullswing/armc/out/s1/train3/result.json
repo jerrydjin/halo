@@ -1,0 +1,87 @@
+{
+ "stage": 1,
+ "app": "interp-armc-train",
+ "boot_s_since_launch": 13.9,
+ "rows_img": "/workspace/round2/fullswing/armc/data/s1/armc_groups.jsonl",
+ "init_adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+ "init_sha_expected": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+ "init_sha": {
+  "path": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50/adapter_model.safetensors",
+  "sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+  "want": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+  "ok": true
+ },
+ "rows_sha256": "fccf74798a144f66473efa89947833fc215c461fc01c992b8a1198f321c92d8f",
+ "rows": 282,
+ "max_steps": 141,
+ "prompt_lengths": {
+  "max": 3501,
+  "mean": 1490.7,
+  "limit": 14336,
+  "over": 0,
+  "ok": true
+ },
+ "config": {
+  "init_adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "loss_type": "dapo",
+  "max_prompt_length": 14336,
+  "learning_rate": 5e-05,
+  "max_steps": 141,
+  "output_dir": "/mnt/halo/checkpoints/interp-armc-s1-lora",
+  "save_steps": 71
+ },
+ "train": {
+  "verdict": "TRAINED_UNHEALTHY",
+  "rc": 0,
+  "wall_s": 1176.8,
+  "adapter": "/mnt/halo/checkpoints/interp-armc-s1-lora/checkpoint-141",
+  "health": {
+   "n_logged_steps": 141,
+   "reasons": [
+    "no loss-down and no logp-gap-up trend"
+   ],
+   "loss_finite": true,
+   "mean_s_per_step": 7.72,
+   "peak_mem_gib": 62.56,
+   "trend": {
+    "loss_down": false,
+    "logp_gap_up": false,
+    "loss_first_third": -0.04534,
+    "loss_last_third": 0.03002,
+    "gap_first_third": -0.00941,
+    "gap_last_third": -0.08364
+   },
+   "trend_ok": false,
+   "ok": false
+  },
+  "metrics_summary": {
+   "n_logged": 141,
+   "peak_mem_gib": 62.56,
+   "train_wall_s": 1120.8
+  },
+  "deadline_stop": false,
+  "init_adapter_line": [
+   "[fs] init_adapter /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50 mode=peft_model lora_B={'n_lora_B': 120, 'sha16': '280907f7f06ac373', 'abs_sum': 1267.076570034027} trainable_params=7716864"
+  ],
+  "tail": [
+   "12/08/2026 20:19:16 - INFO - halo.checkpoint.parallel.adapters - Saved PEFT adapters to /mnt/halo/checkpoints/interp-armc-s1-lora/checkpoint-141",
+   "12/08/2026 20:19:16 - INFO - halo.checkpoint.parallel.sidecars - \u2713 Persisted LR scheduler to /mnt/halo/checkpoints/interp-armc-s1-lora/checkpoint-141",
+   "[INFO|trainer.py:2003] 2026-12-08 20:19:16,497 >>",
+   "",
+   "Training completed. Do not forget to share your model on huggingface.co/models =)",
+   "",
+   "",
+   "",
+   "",
+   "{'train_runtime': '1121', 'train_samples_per_second': '1.006', 'train_steps_per_second': '0.126', 'train_loss': '-0.01826', 'min_log_prob_restriction': '-3', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 218099, 'epoch': '1'}",
+   "",
+   "100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 141/141 [18:40<00:00,  7.67s/it]",
+   "100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 141/141 [18:40<00:00,  7.95s/it]",
+   "12/08/2026 20:19:16 - INFO - halo.trainers.distributed_trainer - \u2713 Released 24 DeepEP layers, freed 0 buffers",
+   "12/08/2026 20:19:16 - INFO - halo.entrypoints.script - Offline GRPO training completed successfully!"
+  ]
+ },
+ "train_verdict": "TRAINED_UNHEALTHY",
+ "verdict": "TRAINED_UNHEALTHY",
+ "since_launch_s": 1194.4
+}

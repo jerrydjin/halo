@@ -1,0 +1,375 @@
+{
+ "A_pool": {
+  "S1_pool_samples": 3122,
+  "L3_samples": 2082,
+  "L3_by_tier": {
+   "L3-mini": 558,
+   "L3-mid": 532,
+   "L3-full": 992
+  },
+  "L3_truncated": 1504,
+  "L3_truncated_by_tier": {
+   "L3-full": 694,
+   "L3-mini": 416,
+   "L3-mid": 394
+  },
+  "L3_items_with_truncated": 482,
+  "L3_items": 521,
+  "finish_reasons_L3": {
+   "stop": 578,
+   "length": 1504
+  },
+  "L3_finished_correct_by_tier": {
+   "L3-full": 265,
+   "L3-mid": 120,
+   "L3-mini": 134
+  },
+  "truncated_traces_whose_item_has_a_finished_correct_sibling": 439
+ },
+ "B_split": {
+  "distinct_seeds": 482,
+  "min_seed": 300000,
+  "max_seed": 300940,
+  "dev_E0_20000_20029_overlap": 0,
+  "heldout_20000_20099_overlap": 0,
+  "frozen_7700_7735_overlap": 0,
+  "exact_prompt_collisions_with_eval_corpus": 0,
+  "target_exact_hash_collisions": 0,
+  "target_struct_hash_collisions": 0,
+  "rows_with_any_8gram_overlap": 482,
+  "max_best_single_eval_prompt_overlap": 0.4082,
+  "known_project_seed_sets_checked": 15,
+  "intersections": {},
+  "leak_pass": true,
+  "split_pass": true
+ },
+ "C_token_ids": {
+  "<|message_model|>": 200001,
+  "<|content_thinking|>": 200008,
+  "<|end_message|>": 200010,
+  "<|content_text|>": 200004,
+  "<|content_model_end_sampling|>": 200006,
+  "end_of_thinking_sequence": [
+   200010,
+   200001,
+   200004
+  ],
+  "end_of_thinking_text": "<|end_message|><|message_model|><|content_text|>",
+  "assistant_turn_render": "<|message_model|><|content_thinking|>think<|end_message|><|message_model|><|content_text|>ans<|end_message|><|content_model_end_sampling|>",
+  "effort_minimal_equals_0.1": true,
+  "all_single_special_tokens": true
+ },
+ "D_cuts": {
+  "traces": 1504,
+  "prompt_token_count_matches_S1_prompt_tokens": "1504/1504",
+  "retokenized_len_minus_n_tokens(min,median,max)": [
+   -1,
+   0.0,
+   0
+  ],
+  "stats": {
+   "trace_left_thinking_before_cap": 20,
+   "cut1000_nominal_roundtrip_ok": 1389,
+   "nominal_cuts": 4512,
+   "cuts_sentence_snapped": 3826,
+   "cut1200_nominal_roundtrip_ok": 1380,
+   "cut1400_nominal_roundtrip_ok": 1410,
+   "cuts_tokenboundary_fallback": 686
+  },
+  "nominal_cuts": 4512,
+  "midword_nominal_cuts": 726,
+  "kept_cuts": 4512,
+  "kept_cuts_by_nominal": {
+   "1000": 1504,
+   "1200": 1504,
+   "1400": 1504
+  },
+  "kept_by_tier": {
+   "L3-full": 2082,
+   "L3-mini": 1248,
+   "L3-mid": 1182
+  },
+  "sentence_snap_offset_tokens(median,p90,max)": [
+   12.0,
+   34,
+   48
+  ],
+  "special_tokens_inside_any_kept_prefix": 0
+ },
+ "E_requests": {
+  "requests(n=4 each)": 4512,
+  "samples": 18048,
+  "request_prompt_len(min,median,p90,max)": [
+   1579,
+   2487.0,
+   3176,
+   3201
+  ],
+  "sampling_params": {
+   "n": 4,
+   "temperature": 0.7,
+   "top_p": 1.0,
+   "max_tokens": 128,
+   "stop_token_ids": [
+    200010,
+    200006
+   ],
+   "skip_special_tokens": false,
+   "seed": "per-request, same scheme as S1"
+  },
+  "request_shape": "prompt_token_ids = render(user turn, effort 0.1) + [200001,200008] + thinking_prefix_ids + [200010,200001,200004]",
+  "example_request_tail_decoded": " f7=1?<|end_message|><|message_model|><|content_text|>",
+  "example_ids_head": [
+   200002,
+   200004,
+   34182
+  ],
+  "example_ids_tail": [
+   16,
+   30,
+   200010,
+   200001,
+   200004
+  ],
+  "finished_L3_answer_tokens(median,p99,max)": [
+   36.0,
+   37,
+   37
+  ],
+  "unique_prefill_tokens_with_prefix_cache(per trace: prompt once per item + longest prefix)": 2720841,
+  "total_prompt_tokens_without_any_cache": 11161315,
+  "by_tier": {
+   "L3-full": {
+    "requests": 2082,
+    "traces": 694,
+    "items": 223,
+    "prompt_tokens_no_cache": 6201282,
+    "prompt_len_median": 1786.5
+   },
+   "L3-mid": {
+    "requests": 1182,
+    "traces": 394,
+    "items": 125,
+    "prompt_tokens_no_cache": 2695663,
+    "prompt_len_median": 1089.0
+   },
+   "L3-mini": {
+    "requests": 1248,
+    "traces": 416,
+    "items": 134,
+    "prompt_tokens_no_cache": 2264370,
+    "prompt_len_median": 622.0
+   }
+  }
+ },
+ "F_yield_proxy": {
+  "definition": {
+   "P1": "both gold components named in the thinking prefix",
+   "P2": "P1 and a function expression equal (truth table) to the planted gate appears in the prefix",
+   "P3": "P2 and the gold ablation effect value appears as a number in the prefix (weak: prompt tables contain the same numbers)"
+  },
+  "truncated_prefix_fraction_with_proxy": {
+   "1000": {
+    "P1": 0.8557,
+    "P2": 0.0452,
+    "P3": 0.0432,
+    "n_cuts": 1504
+   },
+   "1200": {
+    "P1": 0.8883,
+    "P2": 0.0718,
+    "P3": 0.0698,
+    "n_cuts": 1504
+   },
+   "1400": {
+    "P1": 0.9189,
+    "P2": 0.1104,
+    "P3": 0.1084,
+    "n_cuts": 1504
+   }
+  },
+  "calibration_on_finished_L3_traces_with_thinking>cut+40 (finished-correct rate per proxy value; selection-biased UPWARD)": {
+   "1000": {
+    "P1=True": {
+     "correct": 416,
+     "n": 456,
+     "rate": 0.912
+    },
+    "P1=False": {
+     "correct": 50,
+     "n": 54,
+     "rate": 0.926
+    },
+    "P2=True": {
+     "correct": 215,
+     "n": 216,
+     "rate": 0.995
+    },
+    "P2=False": {
+     "correct": 251,
+     "n": 294,
+     "rate": 0.854
+    },
+    "P3=True": {
+     "correct": 209,
+     "n": 210,
+     "rate": 0.995
+    },
+    "P3=False": {
+     "correct": 257,
+     "n": 300,
+     "rate": 0.857
+    }
+   },
+   "1200": {
+    "P1=True": {
+     "correct": 366,
+     "n": 393,
+     "rate": 0.931
+    },
+    "P1=False": {
+     "correct": 30,
+     "n": 34,
+     "rate": 0.882
+    },
+    "P2=True": {
+     "correct": 243,
+     "n": 244,
+     "rate": 0.996
+    },
+    "P2=False": {
+     "correct": 153,
+     "n": 183,
+     "rate": 0.836
+    },
+    "P3=True": {
+     "correct": 239,
+     "n": 240,
+     "rate": 0.996
+    },
+    "P3=False": {
+     "correct": 157,
+     "n": 187,
+     "rate": 0.84
+    }
+   },
+   "1400": {
+    "P1=True": {
+     "correct": 303,
+     "n": 325,
+     "rate": 0.932
+    },
+    "P1=False": {
+     "correct": 11,
+     "n": 13,
+     "rate": 0.846
+    },
+    "P2=True": {
+     "correct": 232,
+     "n": 233,
+     "rate": 0.996
+    },
+    "P2=False": {
+     "correct": 82,
+     "n": 105,
+     "rate": 0.781
+    },
+    "P3=True": {
+     "correct": 231,
+     "n": 232,
+     "rate": 0.996
+    },
+    "P3=False": {
+     "correct": 83,
+     "n": 106,
+     "rate": 0.783
+    }
+   }
+  },
+  "cuts_on_items_with_finished_correct_sibling": 1317
+ },
+ "G_mock": {
+  "cuts_exercised": 600,
+  "mock_samples": 2400,
+  "scorer_agrees_with_mock_labels": true,
+  "ok": 1189,
+  "second_pass_flagged": 534,
+  "sft_candidate_rows_(first correct per cut)": 317,
+  "note": "mock correctness is a coin flip (p=0.5): these counts exercise the code path and say NOTHING about real yield",
+  "prefix_second_pass_rate_over_all_kept_cuts_(the S1 SFT filter would reject these regardless of the answer)": 0.4109,
+  "prefix_second_pass_rate_by_nominal_cut": {
+   "1000": 0.2919,
+   "1200": 0.4116,
+   "1400": 0.5293
+  }
+ },
+ "H_halo_tokenization": {
+  "A_four_forced|max_completion_length=1600": {
+   "rows": 128,
+   "prompt_len(max)": 1800,
+   "prompt_rows_at_2048_(left-truncated)": 0,
+   "completion_len(min,median,max)": [
+    1015,
+    1237.5,
+    1444
+   ],
+   "rows_containing_end_triple": 128,
+   "advantage(min,max)": [
+    -1.15,
+    1.15
+   ],
+   "groups_kept_non_degenerate": 32
+  },
+  "A_four_forced|max_completion_length=2048": {
+   "rows": 128,
+   "prompt_len(max)": 1800,
+   "prompt_rows_at_2048_(left-truncated)": 0,
+   "completion_len(min,median,max)": [
+    1015,
+    1237.5,
+    1444
+   ],
+   "rows_containing_end_triple": 128,
+   "advantage(min,max)": [
+    -1.15,
+    1.15
+   ],
+   "groups_kept_non_degenerate": 32
+  },
+  "B_four_forced_plus_natural_tail|max_completion_length=1600": {
+   "rows": 170,
+   "prompt_len(max)": 1800,
+   "prompt_rows_at_2048_(left-truncated)": 0,
+   "completion_len(min,median,max)": [
+    1015,
+    1241.0,
+    1600
+   ],
+   "rows_containing_end_triple": 136,
+   "advantage(min,max)": [
+    -1.282,
+    1.282
+   ],
+   "groups_kept_non_degenerate": 34
+  },
+  "B_four_forced_plus_natural_tail|max_completion_length=2048": {
+   "rows": 170,
+   "prompt_len(max)": 1800,
+   "prompt_rows_at_2048_(left-truncated)": 0,
+   "completion_len(min,median,max)": [
+    1015,
+    1241.0,
+    2048
+   ],
+   "rows_containing_end_triple": 136,
+   "advantage(min,max)": [
+    -1.282,
+    1.282
+   ],
+   "groups_kept_non_degenerate": 34
+  },
+  "forced_rows_share_first_(2+cut)_completion_tokens_with_natural_tail_row": "60/60",
+  "template_render_equals_piecewise_ids_(prompt+[MM,CT]+prefix+END_TRIPLE+answer+[END,EOS])": "80/80"
+ },
+ "runtime_s": 162.5
+}

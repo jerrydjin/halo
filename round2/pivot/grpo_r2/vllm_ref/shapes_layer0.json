@@ -1,0 +1,104 @@
+{
+ "adapter_layer0": {
+  "base_model.model.model.language_model.layers.0.self_attn.k_proj.linear.lora_A.weight": [
+   16,
+   2304
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.k_proj.linear.lora_B.weight": [
+   1024,
+   16
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.o_proj.linear.lora_A.weight": [
+   16,
+   3072
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.o_proj.linear.lora_B.weight": [
+   2304,
+   16
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.q_proj.linear.lora_A.weight": [
+   16,
+   2304
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.q_proj.linear.lora_B.weight": [
+   3072,
+   16
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.relative_position_bias.linear.lora_A.weight": [
+   16,
+   2304
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.relative_position_bias.linear.lora_B.weight": [
+   384,
+   16
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.v_proj.linear.lora_A.weight": [
+   16,
+   2304
+  ],
+  "base_model.model.model.language_model.layers.0.self_attn.v_proj.linear.lora_B.weight": [
+   1024,
+   16
+  ]
+ },
+ "base_layer0_attn": {
+  "model.llm.layers.0.attn.attn_sink_proj.weight": [
+   24,
+   2304
+  ],
+  "model.llm.layers.0.attn.gate_attn.weight": [
+   3072,
+   2304
+  ],
+  "model.llm.layers.0.attn.k_sconv.weight": [
+   1024,
+   1,
+   4
+  ],
+  "model.llm.layers.0.attn.q_l2_clip.scale": [
+   24,
+   128
+  ],
+  "model.llm.layers.0.attn.rel_l2_clip.scale": [
+   24,
+   16
+  ],
+  "model.llm.layers.0.attn.rel_logits_proj.proj": [
+   16,
+   1024
+  ],
+  "model.llm.layers.0.attn.v_sconv.weight": [
+   1024,
+   1,
+   4
+  ],
+  "model.llm.layers.0.attn.wk_dv.weight": [
+   1024,
+   2304
+  ],
+  "model.llm.layers.0.attn.wo_ud.weight": [
+   2304,
+   3072
+  ],
+  "model.llm.layers.0.attn.wq_du.weight": [
+   3072,
+   2304
+  ],
+  "model.llm.layers.0.attn.wr_du.weight": [
+   384,
+   2304
+  ],
+  "model.llm.layers.0.attn.wv_dv.weight": [
+   1024,
+   2304
+  ],
+  "model.llm.layers.0.attn_norm.weight": [
+   2304
+  ],
+  "model.llm.layers.0.attn_sconv.weight": [
+   2304,
+   1,
+   4
+  ]
+ }
+}

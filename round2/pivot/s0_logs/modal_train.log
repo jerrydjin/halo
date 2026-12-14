@@ -1,0 +1,21 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-cGmkRZhA2IKC8xqWBZzVoZ
+✓ Created objects.
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/modal_pivot_train.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/halo
+├── ✓ Uploaded /workspace/halo-pkg/repo/scripts
+├── ✓ Uploaded /workspace/halo-pkg/repo/competition
+├── ✓ Uploaded 
+│   /workspace/halo-staging/round2/pivot/configs/sft_health_gate_pivot.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-staging/round2/pivot/configs/interp-pivot-mini-lora.yaml
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/pivot_stage_train.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/import_closure.py
+├── ✓ Created Function remote_train.
+└── ✓ Created Function preflight.
+[pivot] spawned train call_id fc-01M940PN5HN7D1DACNPTZ8SEBC
+[modal-client] 2026-12-05T21:10:42+0000 Timed out waiting for final app logs.
+✓ App completed. View run at 
+https://modal.com/apps/jerrydjin/main/ap-cGmkRZhA2IKC8xqWBZzVoZ

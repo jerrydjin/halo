@@ -1,0 +1,447 @@
+{"tid": "pv-L3-full-300358|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 28.75, "errors": 0, "t_end": 28.7}
+{"tid": "pv-L3-full-300514|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.0, "errors": 0, "t_end": 29.0}
+{"tid": "pv-L3-full-300390|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.0, "errors": 0, "t_end": 29.0}
+{"tid": "pv-L3-full-300789|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.02, "errors": 0, "t_end": 29.0}
+{"tid": "pv-L3-full-300795|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.02, "errors": 0, "t_end": 29.0}
+{"tid": "pv-L3-full-300790|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.32, "errors": 0, "t_end": 29.3}
+{"tid": "pv-L3-full-300350|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.32, "errors": 0, "t_end": 29.3}
+{"tid": "pv-L3-full-300436|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.31, "errors": 0, "t_end": 29.3}
+{"tid": "pv-L3-full-300268|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.48, "errors": 0, "t_end": 29.5}
+{"tid": "pv-L3-full-300634|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.56, "errors": 0, "t_end": 29.6}
+{"tid": "pv-L3-full-300034|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.57, "errors": 0, "t_end": 29.6}
+{"tid": "pv-L3-full-300000|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 29.83, "errors": 0, "t_end": 29.8}
+{"tid": "pv-L3-full-300437|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.27, "errors": 0, "t_end": 30.3}
+{"tid": "pv-L3-full-300710|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.27, "errors": 0, "t_end": 30.3}
+{"tid": "pv-L3-full-300919|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.54, "errors": 0, "t_end": 30.5}
+{"tid": "pv-L3-full-300871|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.54, "errors": 0, "t_end": 30.6}
+{"tid": "pv-L3-full-300755|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.74, "errors": 0, "t_end": 30.7}
+{"tid": "pv-L3-full-300674|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.8, "errors": 0, "t_end": 30.8}
+{"tid": "pv-L3-full-300754|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 30.98, "errors": 0, "t_end": 31.0}
+{"tid": "pv-L3-full-300232|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 31.14, "errors": 0, "t_end": 31.2}
+{"tid": "pv-L3-full-300713|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 31.19, "errors": 0, "t_end": 31.2}
+{"tid": "pv-L3-full-300429|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 31.49, "errors": 0, "t_end": 31.5}
+{"tid": "pv-L3-full-300436|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 31.62, "errors": 0, "t_end": 31.6}
+{"tid": "pv-L3-full-300678|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 31.78, "errors": 0, "t_end": 31.8}
+{"tid": "pv-L3-full-300355|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.71, "errors": 0, "t_end": 37.2}
+{"tid": "pv-L3-full-300273|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.64, "errors": 0, "t_end": 37.2}
+{"tid": "pv-L3-full-300313|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.73, "errors": 0, "t_end": 37.3}
+{"tid": "pv-L3-full-300634|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 8.38, "errors": 0, "t_end": 37.7}
+{"tid": "pv-L3-full-300358|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.43, "errors": 0, "t_end": 37.7}
+{"tid": "pv-L3-full-300719|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.45, "errors": 0, "t_end": 37.7}
+{"tid": "pv-L3-full-300038|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.89, "errors": 0, "t_end": 37.7}
+{"tid": "pv-L3-full-300597|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.48, "errors": 0, "t_end": 38.0}
+{"tid": "pv-L3-full-300832|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.5, "errors": 0, "t_end": 38.0}
+{"tid": "pv-L3-full-300756|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.55, "errors": 0, "t_end": 38.4}
+{"tid": "pv-L3-full-300671|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.9, "errors": 0, "t_end": 38.7}
+{"tid": "pv-L3-full-300391|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.63, "errors": 0, "t_end": 38.8}
+{"tid": "pv-L3-full-300354|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.86, "errors": 0, "t_end": 38.8}
+{"tid": "pv-L3-full-300911|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.57, "errors": 0, "t_end": 39.2}
+{"tid": "pv-L3-full-300232|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 8.09, "errors": 0, "t_end": 39.3}
+{"tid": "pv-L3-full-300752|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.81, "errors": 0, "t_end": 39.3}
+{"tid": "pv-L3-full-300269|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.65, "errors": 0, "t_end": 39.4}
+{"tid": "pv-L3-full-300200|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 10.43, "errors": 0, "t_end": 39.8}
+{"tid": "pv-L3-full-300395|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.39, "errors": 0, "t_end": 44.6}
+{"tid": "pv-L3-full-300268|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.32, "errors": 0, "t_end": 44.6}
+{"tid": "pv-L3-full-300400|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.58, "errors": 0, "t_end": 44.8}
+{"tid": "pv-L3-full-300879|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.1, "errors": 0, "t_end": 45.1}
+{"tid": "pv-L3-full-300640|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.49, "errors": 0, "t_end": 45.2}
+{"tid": "pv-L3-full-300311|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.59, "errors": 0, "t_end": 45.3}
+{"tid": "pv-L3-full-300395|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.67, "errors": 0, "t_end": 45.4}
+{"tid": "pv-L3-full-300674|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.42, "errors": 0, "t_end": 45.8}
+{"tid": "pv-L3-full-300631|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.0, "errors": 0, "t_end": 45.8}
+{"tid": "pv-L3-full-300596|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.85, "errors": 0, "t_end": 45.9}
+{"tid": "pv-L3-full-300518|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.24, "errors": 0, "t_end": 45.9}
+{"tid": "pv-L3-full-300719|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.28, "errors": 0, "t_end": 46.1}
+{"tid": "pv-L3-full-300916|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 8.41, "errors": 0, "t_end": 46.1}
+{"tid": "pv-L3-full-300760|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.35, "errors": 0, "t_end": 46.6}
+{"tid": "pv-L3-full-300639|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.35, "errors": 0, "t_end": 46.7}
+{"tid": "pv-L3-full-300556|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.49, "errors": 0, "t_end": 46.8}
+{"tid": "pv-L3-full-300835|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.35, "errors": 0, "t_end": 46.8}
+{"tid": "pv-L3-full-300791|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.44, "errors": 0, "t_end": 47.2}
+{"tid": "pv-L3-full-300716|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.42, "errors": 0, "t_end": 48.2}
+{"tid": "pv-L3-full-300560|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.27, "errors": 0, "t_end": 48.3}
+{"tid": "pv-L3-full-300759|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.31, "errors": 0, "t_end": 48.3}
+{"tid": "pv-L3-full-300230|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.76, "errors": 0, "t_end": 48.8}
+{"tid": "pv-L3-full-300800|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 20.06, "errors": 0, "t_end": 49.1}
+{"tid": "pv-L3-full-300311|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 20.03, "errors": 0, "t_end": 49.4}
+{"tid": "pv-L3-full-300508|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.72, "errors": 0, "t_end": 52.3}
+{"tid": "pv-L3-full-300273|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.7, "errors": 0, "t_end": 62.5}
+{"tid": "pv-L3-full-300229|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.89, "errors": 0, "t_end": 62.5}
+{"tid": "pv-L3-full-300357|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.58, "errors": 0, "t_end": 62.7}
+{"tid": "pv-L3-full-300759|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.64, "errors": 0, "t_end": 62.9}
+{"tid": "pv-L3-full-300911|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.82, "errors": 0, "t_end": 63.1}
+{"tid": "pv-L3-full-300472|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.81, "errors": 0, "t_end": 63.2}
+{"tid": "pv-L3-full-300520|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.72, "errors": 0, "t_end": 63.6}
+{"tid": "pv-L3-full-300280|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.48, "errors": 0, "t_end": 63.6}
+{"tid": "pv-L3-full-300480|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.48, "errors": 0, "t_end": 63.6}
+{"tid": "pv-L3-full-300516|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.42, "errors": 0, "t_end": 64.0}
+{"tid": "pv-L3-full-300635|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.1, "errors": 0, "t_end": 64.0}
+{"tid": "pv-L3-full-300548|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.55, "errors": 0, "t_end": 64.2}
+{"tid": "pv-L3-full-300789|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.56, "errors": 0, "t_end": 64.4}
+{"tid": "pv-L3-full-300872|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.58, "errors": 0, "t_end": 64.4}
+{"tid": "pv-L3-full-300511|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.66, "errors": 0, "t_end": 64.5}
+{"tid": "pv-L3-full-300551|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.05, "errors": 0, "t_end": 65.2}
+{"tid": "pv-L3-full-300512|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.88, "errors": 0, "t_end": 65.7}
+{"tid": "pv-L3-full-300273|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.56, "errors": 0, "t_end": 65.8}
+{"tid": "pv-L3-full-300594|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.5, "errors": 0, "t_end": 65.8}
+{"tid": "pv-L3-full-300237|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.66, "errors": 0, "t_end": 65.8}
+{"tid": "pv-L3-full-300272|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.62, "errors": 0, "t_end": 66.4}
+{"tid": "pv-L3-full-300554|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.55, "errors": 0, "t_end": 66.6}
+{"tid": "pv-L3-full-300389|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.72, "errors": 0, "t_end": 67.1}
+{"tid": "pv-L3-full-300678|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.38, "errors": 0, "t_end": 69.7}
+{"tid": "pv-L3-full-300520|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.93, "errors": 0, "t_end": 70.8}
+{"tid": "pv-L3-full-300354|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 8.05, "errors": 0, "t_end": 71.2}
+{"tid": "pv-L3-full-300270|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.87, "errors": 0, "t_end": 71.3}
+{"tid": "pv-L3-full-300833|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.25, "errors": 0, "t_end": 71.6}
+{"tid": "pv-L3-full-300796|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.85, "errors": 0, "t_end": 72.1}
+{"tid": "pv-L3-full-300037|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.93, "errors": 0, "t_end": 72.6}
+{"tid": "pv-L3-full-300595|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.96, "errors": 0, "t_end": 72.8}
+{"tid": "pv-L3-full-300871|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.96, "errors": 0, "t_end": 72.8}
+{"tid": "pv-L3-full-300757|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.06, "errors": 0, "t_end": 72.9}
+{"tid": "pv-L3-full-300397|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.85, "errors": 0, "t_end": 73.5}
+{"tid": "pv-L3-full-300311|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.41, "errors": 0, "t_end": 73.8}
+{"tid": "pv-L3-full-300271|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.91, "errors": 0, "t_end": 74.0}
+{"tid": "pv-L3-full-300909|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.79, "errors": 0, "t_end": 76.5}
+{"tid": "pv-L3-full-300518|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.91, "errors": 0, "t_end": 77.7}
+{"tid": "pv-L3-full-300030|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.51, "errors": 0, "t_end": 77.7}
+{"tid": "pv-L3-full-300359|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.16, "errors": 0, "t_end": 79.7}
+{"tid": "pv-L3-full-300639|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.83, "errors": 0, "t_end": 80.5}
+{"tid": "pv-L3-full-300389|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.15, "errors": 0, "t_end": 80.7}
+{"tid": "pv-L3-full-300751|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.2, "errors": 0, "t_end": 80.8}
+{"tid": "pv-L3-full-300273|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.82, "errors": 0, "t_end": 80.8}
+{"tid": "pv-L3-full-300799|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.73, "errors": 0, "t_end": 80.9}
+{"tid": "pv-L3-full-300799|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.97, "errors": 0, "t_end": 81.2}
+{"tid": "pv-L3-full-300872|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.48, "errors": 0, "t_end": 81.5}
+{"tid": "pv-L3-full-300235|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.28, "errors": 0, "t_end": 81.9}
+{"tid": "pv-L3-full-300230|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.11, "errors": 0, "t_end": 82.7}
+{"tid": "pv-L3-full-300428|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.13, "errors": 0, "t_end": 83.5}
+{"tid": "pv-L3-full-300748|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.8, "errors": 0, "t_end": 88.1}
+{"tid": "pv-L3-full-300871|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.91, "errors": 0, "t_end": 88.5}
+{"tid": "pv-L3-full-300475|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.26, "errors": 0, "t_end": 89.4}
+{"tid": "pv-L3-full-300840|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.05, "errors": 0, "t_end": 89.8}
+{"tid": "pv-L3-full-300719|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.28, "errors": 0, "t_end": 90.2}
+{"tid": "pv-L3-full-300589|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.39, "errors": 0, "t_end": 90.2}
+{"tid": "pv-L3-full-300392|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.96, "errors": 0, "t_end": 90.6}
+{"tid": "pv-L3-full-300749|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.21, "errors": 0, "t_end": 90.7}
+{"tid": "pv-L3-full-300792|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.1, "errors": 0, "t_end": 91.1}
+{"tid": "pv-L3-full-300514|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.29, "errors": 0, "t_end": 91.1}
+{"tid": "pv-L3-full-300430|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.26, "errors": 0, "t_end": 93.7}
+{"tid": "pv-L3-full-300677|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.8, "errors": 0, "t_end": 95.5}
+{"tid": "pv-L3-full-300918|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.07, "errors": 0, "t_end": 95.8}
+{"tid": "pv-L3-full-300440|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.75, "errors": 0, "t_end": 97.4}
+{"tid": "pv-L3-full-300349|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.01, "errors": 0, "t_end": 97.7}
+{"tid": "pv-L3-full-300790|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.97, "errors": 0, "t_end": 97.8}
+{"tid": "pv-L3-full-300912|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.97, "errors": 0, "t_end": 98.1}
+{"tid": "pv-L3-full-300317|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.47, "errors": 0, "t_end": 98.3}
+{"tid": "pv-L3-full-300680|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.72, "errors": 0, "t_end": 98.7}
+{"tid": "pv-L3-full-300400|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.04, "errors": 0, "t_end": 98.9}
+{"tid": "pv-L3-full-300036|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.72, "errors": 0, "t_end": 99.2}
+{"tid": "pv-L3-full-300670|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.23, "errors": 0, "t_end": 99.9}
+{"tid": "pv-L3-full-300229|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.58, "errors": 0, "t_end": 100.1}
+{"tid": "pv-L3-full-300717|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.35, "errors": 0, "t_end": 100.8}
+{"tid": "pv-L3-full-300599|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.41, "errors": 0, "t_end": 103.2}
+{"tid": "pv-L3-full-300910|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.04, "errors": 0, "t_end": 104.5}
+{"tid": "pv-L3-full-300279|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.95, "errors": 0, "t_end": 104.6}
+{"tid": "pv-L3-full-300914|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.97, "errors": 0, "t_end": 104.8}
+{"tid": "pv-L3-full-300270|2", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.71, "errors": 0, "t_end": 104.9}
+{"tid": "pv-L3-full-300391|0", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 6.77, "errors": 0, "t_end": 105.0}
+{"tid": "pv-L3-full-300394|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.01, "errors": 0, "t_end": 105.1}
+{"tid": "pv-L3-full-300758|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.01, "errors": 0, "t_end": 105.7}
+{"tid": "pv-L3-full-300640|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.17, "errors": 0, "t_end": 105.7}
+{"tid": "pv-L3-full-300873|1", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.06, "errors": 0, "t_end": 106.0}
+{"tid": "pv-L3-full-300440|3", "group": "design", "cuts_run": [1800, 1600], "optional_on": false, "wall_s": 7.04, "errors": 0, "t_end": 106.2}
+{"tid": "pv-L3-full-300388|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.22, "errors": 0, "t_end": 106.6}
+{"tid": "pv-L3-full-300559|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.33, "errors": 0, "t_end": 107.2}
+{"tid": "pv-L3-full-300268|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.31, "errors": 0, "t_end": 107.5}
+{"tid": "pv-L3-full-300830|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.58, "errors": 0, "t_end": 107.8}
+{"tid": "pv-L3-full-300439|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.22, "errors": 0, "t_end": 107.8}
+{"tid": "pv-L3-full-300313|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.43, "errors": 0, "t_end": 108.5}
+{"tid": "pv-L3-full-300200|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.9, "errors": 0, "t_end": 108.6}
+{"tid": "pv-L3-full-300908|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.6, "errors": 0, "t_end": 108.7}
+{"tid": "pv-L3-full-300559|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.32, "errors": 0, "t_end": 111.1}
+{"tid": "pv-L3-full-300480|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.77, "errors": 0, "t_end": 112.3}
+{"tid": "pv-L3-full-300517|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.07, "errors": 0, "t_end": 117.0}
+{"tid": "pv-L3-full-300710|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.23, "errors": 0, "t_end": 117.4}
+{"tid": "pv-L3-full-300792|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.86, "errors": 0, "t_end": 117.7}
+{"tid": "pv-L3-full-300597|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.61, "errors": 0, "t_end": 119.8}
+{"tid": "pv-L3-full-300790|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.87, "errors": 0, "t_end": 121.3}
+{"tid": "pv-L3-full-300518|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.93, "errors": 0, "t_end": 121.6}
+{"tid": "pv-L3-full-300028|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.71, "errors": 0, "t_end": 121.8}
+{"tid": "pv-L3-full-300554|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.15, "errors": 0, "t_end": 122.0}
+{"tid": "pv-L3-full-300033|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.42, "errors": 0, "t_end": 122.1}
+{"tid": "pv-L3-full-300318|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.22, "errors": 0, "t_end": 122.2}
+{"tid": "pv-L3-full-300392|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.45, "errors": 0, "t_end": 122.6}
+{"tid": "pv-L3-full-300675|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.38, "errors": 0, "t_end": 122.6}
+{"tid": "pv-L3-full-300239|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.38, "errors": 0, "t_end": 123.1}
+{"tid": "pv-L3-full-300358|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.86, "errors": 0, "t_end": 123.4}
+{"tid": "pv-L3-full-300319|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.05, "errors": 0, "t_end": 123.8}
+{"tid": "pv-L3-full-300316|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.31, "errors": 0, "t_end": 124.1}
+{"tid": "pv-L3-full-300397|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.48, "errors": 0, "t_end": 124.3}
+{"tid": "pv-L3-full-300869|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.86, "errors": 0, "t_end": 124.3}
+{"tid": "pv-L3-full-300632|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.54, "errors": 0, "t_end": 124.7}
+{"tid": "pv-L3-full-300909|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.58, "errors": 0, "t_end": 125.3}
+{"tid": "pv-L3-full-300239|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.96, "errors": 0, "t_end": 125.6}
+{"tid": "pv-L3-full-300549|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.61, "errors": 0, "t_end": 126.1}
+{"tid": "pv-L3-full-300233|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.89, "errors": 0, "t_end": 127.9}
+{"tid": "pv-L3-full-300829|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.81, "errors": 0, "t_end": 129.1}
+{"tid": "pv-L3-full-300912|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.66, "errors": 0, "t_end": 134.0}
+{"tid": "pv-L3-full-300560|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.66, "errors": 0, "t_end": 134.4}
+{"tid": "pv-L3-full-300754|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.51, "errors": 0, "t_end": 134.5}
+{"tid": "pv-L3-full-300433|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.1, "errors": 0, "t_end": 136.9}
+{"tid": "pv-L3-full-300231|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.14, "errors": 0, "t_end": 138.7}
+{"tid": "pv-L3-full-300238|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.1, "errors": 0, "t_end": 138.9}
+{"tid": "pv-L3-full-300668|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.82, "errors": 0, "t_end": 139.1}
+{"tid": "pv-L3-full-300520|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.2, "errors": 0, "t_end": 139.3}
+{"tid": "pv-L3-full-300799|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.01, "errors": 0, "t_end": 139.6}
+{"tid": "pv-L3-full-300512|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.11, "errors": 0, "t_end": 139.7}
+{"tid": "pv-L3-full-300833|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.54, "errors": 0, "t_end": 139.7}
+{"tid": "pv-L3-full-300349|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.16, "errors": 0, "t_end": 140.2}
+{"tid": "pv-L3-full-300472|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.27, "errors": 0, "t_end": 140.3}
+{"tid": "pv-L3-full-300914|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.39, "errors": 0, "t_end": 140.8}
+{"tid": "pv-L3-full-300868|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.32, "errors": 0, "t_end": 141.1}
+{"tid": "pv-L3-full-300233|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.9, "errors": 0, "t_end": 141.2}
+{"tid": "pv-L3-full-300628|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.91, "errors": 0, "t_end": 141.3}
+{"tid": "pv-L3-full-300836|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.27, "errors": 0, "t_end": 142.0}
+{"tid": "pv-L3-full-300874|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.19, "errors": 0, "t_end": 142.3}
+{"tid": "pv-L3-full-300275|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.32, "errors": 0, "t_end": 142.6}
+{"tid": "pv-L3-full-300233|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.67, "errors": 0, "t_end": 143.2}
+{"tid": "pv-L3-full-300389|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.53, "errors": 0, "t_end": 143.7}
+{"tid": "pv-L3-full-300712|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.48, "errors": 0, "t_end": 145.4}
+{"tid": "pv-L3-full-300550|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.38, "errors": 0, "t_end": 146.5}
+{"tid": "pv-L3-full-300671|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.27, "errors": 0, "t_end": 151.3}
+{"tid": "pv-L3-full-300033|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.36, "errors": 0, "t_end": 151.7}
+{"tid": "pv-L3-full-300479|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.37, "errors": 0, "t_end": 151.9}
+{"tid": "pv-L3-full-300875|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.27, "errors": 0, "t_end": 154.2}
+{"tid": "pv-L3-full-300598|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.97, "errors": 0, "t_end": 155.7}
+{"tid": "pv-L3-full-300429|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.92, "errors": 0, "t_end": 155.8}
+{"tid": "pv-L3-full-300393|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.79, "errors": 0, "t_end": 156.1}
+{"tid": "pv-L3-full-300760|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.57, "errors": 0, "t_end": 156.3}
+{"tid": "pv-L3-full-300673|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.85, "errors": 0, "t_end": 156.5}
+{"tid": "pv-L3-full-300595|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.94, "errors": 0, "t_end": 156.5}
+{"tid": "pv-L3-full-300878|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.89, "errors": 0, "t_end": 157.0}
+{"tid": "pv-L3-full-300871|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.82, "errors": 0, "t_end": 157.1}
+{"tid": "pv-L3-full-300275|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.17, "errors": 0, "t_end": 157.3}
+{"tid": "pv-L3-full-300790|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.32, "errors": 0, "t_end": 158.2}
+{"tid": "pv-L3-full-300755|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.0, "errors": 0, "t_end": 158.2}
+{"tid": "pv-L3-full-300709|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.92, "errors": 0, "t_end": 158.2}
+{"tid": "pv-L3-full-300276|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.45, "errors": 0, "t_end": 158.6}
+{"tid": "pv-L3-full-300390|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.09, "errors": 0, "t_end": 159.3}
+{"tid": "pv-L3-full-300480|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.64, "errors": 0, "t_end": 159.9}
+{"tid": "pv-L3-full-300233|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.18, "errors": 0, "t_end": 160.2}
+{"tid": "pv-L3-full-300238|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.66, "errors": 0, "t_end": 160.3}
+{"tid": "pv-L3-full-300750|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.61, "errors": 0, "t_end": 160.3}
+{"tid": "pv-L3-full-300509|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.15, "errors": 0, "t_end": 162.6}
+{"tid": "pv-L3-full-300712|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.21, "errors": 0, "t_end": 163.7}
+{"tid": "pv-L3-full-300433|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.1, "errors": 0, "t_end": 168.4}
+{"tid": "pv-L3-full-300399|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.76, "errors": 0, "t_end": 168.7}
+{"tid": "pv-L3-full-300238|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.28, "errors": 0, "t_end": 169.0}
+{"tid": "pv-L3-full-300837|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.95, "errors": 0, "t_end": 171.1}
+{"tid": "pv-L3-full-300589|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.04, "errors": 0, "t_end": 172.7}
+{"tid": "pv-L3-full-300600|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.09, "errors": 0, "t_end": 172.9}
+{"tid": "pv-L3-full-300640|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.05, "errors": 0, "t_end": 173.2}
+{"tid": "pv-L3-full-300435|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.16, "errors": 0, "t_end": 173.5}
+{"tid": "pv-L3-full-300670|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.21, "errors": 0, "t_end": 173.7}
+{"tid": "pv-L3-full-300319|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.86, "errors": 0, "t_end": 174.0}
+{"tid": "pv-L3-full-300353|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.88, "errors": 0, "t_end": 174.2}
+{"tid": "pv-L3-full-300598|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.7, "errors": 0, "t_end": 174.7}
+{"tid": "pv-L3-full-300638|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.43, "errors": 0, "t_end": 175.0}
+{"tid": "pv-L3-full-300428|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.33, "errors": 0, "t_end": 175.5}
+{"tid": "pv-L3-full-300517|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.42, "errors": 0, "t_end": 175.6}
+{"tid": "pv-L3-full-300356|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.86, "errors": 0, "t_end": 176.0}
+{"tid": "pv-L3-full-300668|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.23, "errors": 0, "t_end": 176.8}
+{"tid": "pv-L3-full-300637|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.48, "errors": 0, "t_end": 176.8}
+{"tid": "pv-L3-full-300794|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.39, "errors": 0, "t_end": 177.3}
+{"tid": "pv-L3-full-300839|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.38, "errors": 0, "t_end": 177.6}
+{"tid": "pv-L3-full-300388|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.86, "errors": 0, "t_end": 178.0}
+{"tid": "pv-L3-full-300320|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.14, "errors": 0, "t_end": 178.4}
+{"tid": "pv-L3-full-300759|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.32, "errors": 0, "t_end": 179.9}
+{"tid": "pv-L3-full-300756|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.39, "errors": 0, "t_end": 181.1}
+{"tid": "pv-L3-full-300758|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.69, "errors": 0, "t_end": 186.1}
+{"tid": "pv-L3-full-300840|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.51, "errors": 0, "t_end": 186.5}
+{"tid": "pv-L3-full-300831|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.23, "errors": 0, "t_end": 186.9}
+{"tid": "pv-L3-full-300918|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.52, "errors": 0, "t_end": 188.6}
+{"tid": "pv-L3-full-300835|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.65, "errors": 0, "t_end": 190.4}
+{"tid": "pv-L3-full-300510|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.76, "errors": 0, "t_end": 190.9}
+{"tid": "pv-L3-full-300280|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.65, "errors": 0, "t_end": 191.1}
+{"tid": "pv-L3-full-300278|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.59, "errors": 0, "t_end": 191.5}
+{"tid": "pv-L3-full-300319|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.46, "errors": 0, "t_end": 191.5}
+{"tid": "pv-L3-full-300032|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.51, "errors": 0, "t_end": 192.3}
+{"tid": "pv-L3-full-300629|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.79, "errors": 0, "t_end": 192.5}
+{"tid": "pv-L3-full-300311|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.32, "errors": 0, "t_end": 192.5}
+{"tid": "pv-L3-full-300277|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.84, "errors": 0, "t_end": 192.8}
+{"tid": "pv-L3-full-300277|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.77, "errors": 0, "t_end": 193.3}
+{"tid": "pv-L3-full-300437|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.17, "errors": 0, "t_end": 193.8}
+{"tid": "pv-L3-full-300753|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.36, "errors": 0, "t_end": 194.4}
+{"tid": "pv-L3-full-300434|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.87, "errors": 0, "t_end": 194.7}
+{"tid": "pv-L3-full-300793|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.36, "errors": 0, "t_end": 195.0}
+{"tid": "pv-L3-full-300715|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.51, "errors": 0, "t_end": 195.5}
+{"tid": "pv-L3-full-300829|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.38, "errors": 0, "t_end": 195.6}
+{"tid": "pv-L3-full-300352|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.28, "errors": 0, "t_end": 195.7}
+{"tid": "pv-L3-full-300635|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.9, "errors": 0, "t_end": 196.7}
+{"tid": "pv-L3-full-300794|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.81, "errors": 0, "t_end": 197.7}
+{"tid": "pv-L3-full-300711|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.52, "errors": 0, "t_end": 198.6}
+{"tid": "pv-L3-full-300239|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.74, "errors": 0, "t_end": 203.8}
+{"tid": "pv-L3-full-300472|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.43, "errors": 0, "t_end": 203.9}
+{"tid": "pv-L3-full-300749|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.84, "errors": 0, "t_end": 204.7}
+{"tid": "pv-L3-full-300630|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.62, "errors": 0, "t_end": 206.3}
+{"tid": "pv-L3-full-300309|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.31, "errors": 0, "t_end": 207.7}
+{"tid": "pv-L3-full-300720|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.15, "errors": 0, "t_end": 208.1}
+{"tid": "pv-L3-full-300796|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.41, "errors": 0, "t_end": 208.5}
+{"tid": "pv-L3-full-300675|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.65, "errors": 0, "t_end": 209.1}
+{"tid": "pv-L3-full-300548|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.36, "errors": 0, "t_end": 209.6}
+{"tid": "pv-L3-full-300236|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.25, "errors": 0, "t_end": 209.7}
+{"tid": "pv-L3-full-300230|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.33, "errors": 0, "t_end": 209.9}
+{"tid": "pv-L3-full-300629|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.52, "errors": 0, "t_end": 210.1}
+{"tid": "pv-L3-full-300831|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.38, "errors": 0, "t_end": 210.2}
+{"tid": "pv-L3-full-300751|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.47, "errors": 0, "t_end": 210.7}
+{"tid": "pv-L3-full-300679|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.34, "errors": 0, "t_end": 211.1}
+{"tid": "pv-L3-full-300430|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.31, "errors": 0, "t_end": 211.7}
+{"tid": "pv-L3-full-300473|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.47, "errors": 0, "t_end": 212.1}
+{"tid": "pv-L3-full-300838|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.49, "errors": 0, "t_end": 212.5}
+{"tid": "pv-L3-full-300918|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.14, "errors": 0, "t_end": 212.8}
+{"tid": "pv-L3-full-300840|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.2, "errors": 0, "t_end": 212.8}
+{"tid": "pv-L3-full-300393|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.3, "errors": 0, "t_end": 212.8}
+{"tid": "pv-L3-full-300753|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.37, "errors": 0, "t_end": 214.1}
+{"tid": "pv-L3-full-300232|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.44, "errors": 0, "t_end": 215.1}
+{"tid": "pv-L3-full-300556|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.17, "errors": 0, "t_end": 215.7}
+{"tid": "pv-L3-full-300600|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.4, "errors": 0, "t_end": 221.3}
+{"tid": "pv-L3-full-300271|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.72, "errors": 0, "t_end": 222.5}
+{"tid": "pv-L3-full-300390|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.77, "errors": 0, "t_end": 223.0}
+{"tid": "pv-L3-full-300514|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 19.39, "errors": 0, "t_end": 223.2}
+{"tid": "pv-L3-full-300480|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.21, "errors": 0, "t_end": 224.9}
+{"tid": "pv-L3-full-300868|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.37, "errors": 0, "t_end": 225.4}
+{"tid": "pv-L3-full-300909|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.23, "errors": 0, "t_end": 226.3}
+{"tid": "pv-L3-full-300477|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.93, "errors": 0, "t_end": 226.5}
+{"tid": "pv-L3-full-300639|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.84, "errors": 0, "t_end": 226.6}
+{"tid": "pv-L3-full-300716|3", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.4, "errors": 0, "t_end": 226.9}
+{"tid": "pv-L3-full-300637|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.09, "errors": 0, "t_end": 227.1}
+{"tid": "pv-L3-full-300557|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.44, "errors": 0, "t_end": 227.3}
+{"tid": "pv-L3-full-300309|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.32, "errors": 0, "t_end": 227.5}
+{"tid": "pv-L3-full-300717|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.1, "errors": 0, "t_end": 227.8}
+{"tid": "pv-L3-full-300511|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.37, "errors": 0, "t_end": 228.5}
+{"tid": "pv-L3-full-300920|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.02, "errors": 0, "t_end": 228.7}
+{"tid": "pv-L3-full-300715|1", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.98, "errors": 0, "t_end": 229.1}
+{"tid": "pv-L3-full-300917|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.68, "errors": 0, "t_end": 229.5}
+{"tid": "pv-L3-full-300791|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.95, "errors": 0, "t_end": 229.8}
+{"tid": "pv-L3-full-300000|0", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.95, "errors": 0, "t_end": 229.8}
+{"tid": "pv-L3-mini-300295|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.51, "errors": 0, "t_end": 230.6}
+{"tid": "pv-L3-full-300872|2", "group": "design", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 18.39, "errors": 0, "t_end": 230.9}
+{"tid": "pv-L3-mid-300701|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.54, "errors": 0, "t_end": 231.7}
+{"tid": "pv-L3-mid-300226|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 17.56, "errors": 0, "t_end": 233.3}
+{"tid": "pv-L3-mid-300664|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.8, "errors": 0, "t_end": 237.1}
+{"tid": "pv-L3-mini-300616|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.73, "errors": 0, "t_end": 238.2}
+{"tid": "pv-L3-mid-300424|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.63, "errors": 0, "t_end": 238.7}
+{"tid": "pv-L3-mid-300821|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.77, "errors": 0, "t_end": 239.0}
+{"tid": "pv-L3-mini-300417|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.22, "errors": 0, "t_end": 241.1}
+{"tid": "pv-L3-mid-300305|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.03, "errors": 0, "t_end": 241.5}
+{"tid": "pv-L3-mini-300217|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.37, "errors": 0, "t_end": 241.9}
+{"tid": "pv-L3-mid-300421|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.98, "errors": 0, "t_end": 242.5}
+{"tid": "pv-L3-mid-300787|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.13, "errors": 0, "t_end": 242.7}
+{"tid": "pv-L3-mini-300016|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.36, "errors": 0, "t_end": 242.7}
+{"tid": "pv-L3-mid-300022|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.62, "errors": 0, "t_end": 242.9}
+{"tid": "pv-L3-mini-300254|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.98, "errors": 0, "t_end": 242.9}
+{"tid": "pv-L3-mid-300347|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.4, "errors": 0, "t_end": 243.2}
+{"tid": "pv-L3-mid-300781|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.09, "errors": 0, "t_end": 243.2}
+{"tid": "pv-L3-mid-300743|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.36, "errors": 0, "t_end": 243.8}
+{"tid": "pv-L3-mini-300340|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.22, "errors": 0, "t_end": 243.9}
+{"tid": "pv-L3-mini-300538|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.15, "errors": 0, "t_end": 244.7}
+{"tid": "pv-L3-mid-300545|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.65, "errors": 0, "t_end": 244.8}
+{"tid": "pv-L3-mini-300460|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.31, "errors": 0, "t_end": 245.1}
+{"tid": "pv-L3-mini-300935|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.42, "errors": 0, "t_end": 245.2}
+{"tid": "pv-L3-mid-300262|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.01, "errors": 0, "t_end": 245.6}
+{"tid": "pv-L3-mini-300494|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.79, "errors": 0, "t_end": 246.7}
+{"tid": "pv-L3-mini-300820|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.15, "errors": 0, "t_end": 248.5}
+{"tid": "pv-L3-mid-300624|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.97, "errors": 0, "t_end": 252.1}
+{"tid": "pv-L3-mini-300215|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 21.27, "errors": 0, "t_end": 253.0}
+{"tid": "pv-L3-mini-300374|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.32, "errors": 0, "t_end": 253.5}
+{"tid": "pv-L3-mid-300586|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.17, "errors": 0, "t_end": 254.2}
+{"tid": "pv-L3-mid-300221|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.67, "errors": 0, "t_end": 255.3}
+{"tid": "pv-L3-mid-300547|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.06, "errors": 0, "t_end": 256.2}
+{"tid": "pv-L3-mini-300337|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.96, "errors": 0, "t_end": 256.9}
+{"tid": "pv-L3-mid-300902|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.4, "errors": 0, "t_end": 256.9}
+{"tid": "pv-L3-mini-300256|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.89, "errors": 0, "t_end": 257.6}
+{"tid": "pv-L3-mid-300464|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.33, "errors": 0, "t_end": 257.8}
+{"tid": "pv-L3-mid-300382|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.86, "errors": 0, "t_end": 258.1}
+{"tid": "pv-L3-mini-300014|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.5, "errors": 0, "t_end": 258.2}
+{"tid": "pv-L3-mini-300574|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.78, "errors": 0, "t_end": 258.7}
+{"tid": "pv-L3-mid-300665|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.92, "errors": 0, "t_end": 258.7}
+{"tid": "pv-L3-mini-300900|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.59, "errors": 0, "t_end": 258.8}
+{"tid": "pv-L3-mid-300664|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.17, "errors": 0, "t_end": 259.1}
+{"tid": "pv-L3-mini-300016|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.64, "errors": 0, "t_end": 259.6}
+{"tid": "pv-L3-mini-300700|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.88, "errors": 0, "t_end": 260.1}
+{"tid": "pv-L3-mini-300338|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.84, "errors": 0, "t_end": 260.5}
+{"tid": "pv-L3-mini-300656|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.74, "errors": 0, "t_end": 260.8}
+{"tid": "pv-L3-mid-300623|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.35, "errors": 0, "t_end": 261.1}
+{"tid": "pv-L3-mid-300861|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.51, "errors": 0, "t_end": 261.1}
+{"tid": "pv-L3-mid-300745|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.74, "errors": 0, "t_end": 261.4}
+{"tid": "pv-L3-mini-300616|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.87, "errors": 0, "t_end": 263.3}
+{"tid": "pv-L3-mini-300898|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.64, "errors": 0, "t_end": 267.6}
+{"tid": "pv-L3-mini-300335|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.88, "errors": 0, "t_end": 268.0}
+{"tid": "pv-L3-mini-300337|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.74, "errors": 0, "t_end": 268.2}
+{"tid": "pv-L3-mid-300387|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.67, "errors": 0, "t_end": 268.8}
+{"tid": "pv-L3-mid-300743|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.85, "errors": 0, "t_end": 270.2}
+{"tid": "pv-L3-mini-300818|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.24, "errors": 0, "t_end": 271.4}
+{"tid": "pv-L3-mid-300225|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.95, "errors": 0, "t_end": 271.8}
+{"tid": "pv-L3-mini-300575|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.43, "errors": 0, "t_end": 272.0}
+{"tid": "pv-L3-mini-300214|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.46, "errors": 0, "t_end": 272.3}
+{"tid": "pv-L3-mid-300864|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.37, "errors": 0, "t_end": 272.5}
+{"tid": "pv-L3-mid-300821|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.61, "errors": 0, "t_end": 272.8}
+{"tid": "pv-L3-mini-300018|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.0, "errors": 0, "t_end": 272.9}
+{"tid": "pv-L3-mid-300347|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.44, "errors": 0, "t_end": 273.3}
+{"tid": "pv-L3-mini-300535|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.54, "errors": 0, "t_end": 273.3}
+{"tid": "pv-L3-mid-300781|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.79, "errors": 0, "t_end": 273.5}
+{"tid": "pv-L3-mid-300025|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.56, "errors": 0, "t_end": 274.1}
+{"tid": "pv-L3-mini-300419|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.6, "errors": 0, "t_end": 274.7}
+{"tid": "pv-L3-mid-300785|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.79, "errors": 0, "t_end": 274.9}
+{"tid": "pv-L3-mini-300894|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.74, "errors": 0, "t_end": 275.2}
+{"tid": "pv-L3-mini-300217|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.33, "errors": 0, "t_end": 275.7}
+{"tid": "pv-L3-mid-300623|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.04, "errors": 0, "t_end": 275.9}
+{"tid": "pv-L3-mid-300704|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.14, "errors": 0, "t_end": 276.3}
+{"tid": "pv-L3-mid-300705|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.45, "errors": 0, "t_end": 276.6}
+{"tid": "pv-L3-mid-300467|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.55, "errors": 0, "t_end": 277.9}
+{"tid": "pv-L3-mini-300217|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.5, "errors": 0, "t_end": 282.1}
+{"tid": "pv-L3-mini-300380|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.89, "errors": 0, "t_end": 282.9}
+{"tid": "pv-L3-mini-300377|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.91, "errors": 0, "t_end": 283.2}
+{"tid": "pv-L3-mid-300343|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.68, "errors": 0, "t_end": 283.5}
+{"tid": "pv-L3-mini-300899|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.49, "errors": 0, "t_end": 284.7}
+{"tid": "pv-L3-mid-300906|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.78, "errors": 0, "t_end": 286.2}
+{"tid": "pv-L3-mid-300381|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.78, "errors": 0, "t_end": 286.6}
+{"tid": "pv-L3-mini-300700|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.59, "errors": 0, "t_end": 286.6}
+{"tid": "pv-L3-mid-300782|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.88, "errors": 0, "t_end": 287.2}
+{"tid": "pv-L3-mini-300857|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.94, "errors": 0, "t_end": 287.4}
+{"tid": "pv-L3-mid-300822|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.77, "errors": 0, "t_end": 288.0}
+{"tid": "pv-L3-mid-300265|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.8, "errors": 0, "t_end": 288.3}
+{"tid": "pv-L3-mini-300015|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.54, "errors": 0, "t_end": 288.4}
+{"tid": "pv-L3-mini-300698|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.75, "errors": 0, "t_end": 288.5}
+{"tid": "pv-L3-mid-300264|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.69, "errors": 0, "t_end": 288.8}
+{"tid": "pv-L3-mini-300257|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.05, "errors": 0, "t_end": 289.3}
+{"tid": "pv-L3-mid-300622|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.66, "errors": 0, "t_end": 289.9}
+{"tid": "pv-L3-mini-300779|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.21, "errors": 0, "t_end": 290.1}
+{"tid": "pv-L3-mini-300776|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.78, "errors": 0, "t_end": 290.7}
+{"tid": "pv-L3-mini-300539|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 16.18, "errors": 0, "t_end": 290.8}
+{"tid": "pv-L3-mid-300463|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.68, "errors": 0, "t_end": 290.9}
+{"tid": "pv-L3-mini-300419|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.53, "errors": 0, "t_end": 291.3}
+{"tid": "pv-L3-mid-300662|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.24, "errors": 0, "t_end": 291.8}
+{"tid": "pv-L3-mini-300819|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.42, "errors": 0, "t_end": 293.3}
+{"tid": "pv-L3-mini-300536|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.46, "errors": 0, "t_end": 296.6}
+{"tid": "pv-L3-mini-300540|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.15, "errors": 0, "t_end": 297.3}
+{"tid": "pv-L3-mini-300219|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 15.27, "errors": 0, "t_end": 298.1}
+{"tid": "pv-L3-mid-300461|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 14.83, "errors": 0, "t_end": 298.3}
+{"tid": "pv-L3-mini-300619|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 13.74, "errors": 0, "t_end": 298.4}
+{"tid": "pv-L3-mid-300823|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 13.59, "errors": 0, "t_end": 299.8}
+{"tid": "pv-L3-mini-300295|1", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 13.3, "errors": 0, "t_end": 299.9}
+{"tid": "pv-L3-mini-300937|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 13.39, "errors": 0, "t_end": 300.0}
+{"tid": "pv-L3-mid-300021|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 13.42, "errors": 0, "t_end": 300.6}
+{"tid": "pv-L3-mid-300262|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 13.18, "errors": 0, "t_end": 300.6}
+{"tid": "pv-L3-mid-300625|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.76, "errors": 0, "t_end": 300.8}
+{"tid": "pv-L3-mid-300466|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.45, "errors": 0, "t_end": 300.9}
+{"tid": "pv-L3-mid-300222|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.35, "errors": 0, "t_end": 300.9}
+{"tid": "pv-L3-mini-300455|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.58, "errors": 0, "t_end": 300.9}
+{"tid": "pv-L3-mid-300621|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.4, "errors": 0, "t_end": 301.2}
+{"tid": "pv-L3-mid-300784|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.01, "errors": 0, "t_end": 301.9}
+{"tid": "pv-L3-mid-300666|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.64, "errors": 0, "t_end": 302.0}
+{"tid": "pv-L3-mini-300580|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 11.41, "errors": 0, "t_end": 302.1}
+{"tid": "pv-L3-mini-300657|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 11.34, "errors": 0, "t_end": 302.3}
+{"tid": "pv-L3-mid-300745|0", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 11.45, "errors": 0, "t_end": 302.3}
+{"tid": "pv-L3-mini-300857|2", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 12.33, "errors": 0, "t_end": 302.4}
+{"tid": "pv-L3-mini-300257|3", "group": "ext", "cuts_run": [1800, 1600, 1400, 1200, 1000], "optional_on": true, "wall_s": 11.29, "errors": 0, "t_end": 302.6}

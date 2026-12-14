@@ -1,0 +1,91 @@
+{
+ "kind": "dev60r2",
+ "boot_s_since_launch": 12.7,
+ "arms": [
+  [
+   "ckpt50",
+   "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+  ],
+  [
+   "grpo_r2",
+   "/mnt/halo/checkpoints/interp-pivot-fs-grpo_r2-lora/checkpoint-50"
+  ]
+ ],
+ "temperature": 1.0,
+ "max_b": 34,
+ "seed_base": 100,
+ "n_items": 60,
+ "fingerprints": {
+  "ckpt50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+   "peft_name": "default",
+   "file_lora_B_abs_sum": 1267.0765697396055,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1267.0765690803528,
+   "live_lora_B_tensors": 120
+  },
+  "grpo_r2": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-grpo_r2-lora/checkpoint-50",
+   "peft_name": "grpo_r2",
+   "file_lora_B_abs_sum": 1998.6252955846921,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1998.6253163814545,
+   "live_lora_B_tensors": 120
+  }
+ },
+ "chunks": [
+  {
+   "chunk": 0,
+   "arm": "ckpt50",
+   "n": 34,
+   "max_len": 1787,
+   "secs": 485.0,
+   "finished": 20,
+   "time_cut": 0,
+   "since_launch": 536.6
+  },
+  {
+   "chunk": 0,
+   "arm": "grpo_r2",
+   "n": 34,
+   "max_len": 1787,
+   "secs": 388.7,
+   "finished": 34,
+   "time_cut": 0,
+   "since_launch": 926.5
+  },
+  {
+   "chunk": 1,
+   "arm": "ckpt50",
+   "n": 26,
+   "max_len": 1800,
+   "secs": 462.9,
+   "finished": 14,
+   "time_cut": 0,
+   "since_launch": 1390.4
+  },
+  {
+   "chunk": 1,
+   "arm": "grpo_r2",
+   "n": 26,
+   "max_len": 1800,
+   "secs": 326.6,
+   "finished": 26,
+   "time_cut": 0,
+   "since_launch": 1718.1
+  }
+ ],
+ "done": true,
+ "load_done_since_launch": 50.2,
+ "plan": [
+  {
+   "n": 34,
+   "max_len": 1787
+  },
+  {
+   "n": 26,
+   "max_len": 1800
+  }
+ ],
+ "since_launch_s": 1720.1
+}

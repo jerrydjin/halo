@@ -1,0 +1,6 @@
+{"key": 1000, "prompt": "Describe item 0 without using any commas.", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"key": 1001, "prompt": "Describe item 1 without using any commas.", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"key": 1002, "prompt": "Describe item 2 without using any commas.", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"key": 1003, "prompt": "Describe item 3 without using any commas.", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"key": 1004, "prompt": "Describe item 4 without using any commas.", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}
+{"key": 1005, "prompt": "Describe item 5 without using any commas.", "instruction_id_list": ["punctuation:no_comma"], "kwargs": [{}]}

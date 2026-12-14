@@ -1,0 +1,59 @@
+# FULL swing arm (a): scripted-expert SFT continued from ckpt-50 (prereg round2/fullswing/PREREG_FULLSWING_SFT_20261208T1155Z.md, section 3).
+# Copy of competition/configs/interp-round1-mini-lora.yaml. Changed: dataset, num_train_epochs, max_steps, warmup_steps, output_dir,
+# save_strategy/save_steps, eval_strategy (no; eval_steps dropped), and lora_r/lora_alpha written out (16/32 = the TRL defaults the
+# round-1 file relied on = ckpt-50's adapter, so the init-adapter check compares against values the file states).
+# test_size stays 0.02: the same split path round 1 ran on a local file (a list-entry dataset without test_size has no test split);
+# the ~21 held-out rows are not evaluated (eval_strategy: no), since the dev pick is the FULL eval, not SFT eval loss.
+# Launch: python round2/fullswing/fsw_sft.py <this file> --init-adapter /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50
+# (this repo's halo/ + scripts/training/sft.py: the 1.3.0 image's installed Halo masks thinking in SFT rendering).
+# Rows: round2/fullswing/data/sft_rows.jsonl (build_sft_data.py), copied into the container at the path below.
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (continues ckpt-50: r16 / alpha 32, same attention regex) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- /workspace/fsw_data/sft_rows.jsonl
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+assistant_message_template: "<|message_model|>"
+train_on_completions_only: true
+train_on_last_assistant_only: true
+test_size: 0.02
+dataset_num_proc: 8
+
+# --- Sequence ---
+packing: true
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 2
+num_train_epochs: 1.0
+max_steps: 23   # = steps_per_epoch_est of the CPU preflight (367 packed rows / accum 16): exactly one epoch, prereg "one epoch, max 30"
+seed: 0
+
+# --- Checkpointing & eval ---
+output_dir: /mnt/halo/checkpoints/interp-fullswing-sft-lora
+save_strategy: steps
+save_steps: 23
+save_only_model: true
+save_total_limit: 1
+eval_strategy: "no"
+logging_steps: 1
+report_to: none

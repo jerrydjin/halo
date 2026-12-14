@@ -1,0 +1,2 @@
+stage e0g file modal_pivot_eval.py fn_timeout 1200 deadline_s 1188 watchdog_s 1200 worst_case_usd 1.8382 already_spent_usd 1.62 approved_cap_usd 3.50
+preflight OK e0g code_hash d307432e682b256c (log /workspace/halo-staging/proof/real/pivot/preflight_e0g.log)

@@ -1,0 +1,68 @@
+{
+ "n": 300,
+ "base": 360000,
+ "end_exclusive": 400000,
+ "min_seed": 360000,
+ "max_seed": 360299,
+ "scanned": 300,
+ "rejected": {},
+ "rejected_total": 0,
+ "out_of_range": 0,
+ "by_stratum": {
+  "L3-full": 300
+ },
+ "arm_a_sampled_seeds": 1000,
+ "a2_pool_seeds": 1200,
+ "reserved_seeds": 456,
+ "forbidden_ranges_asserted": [
+  [
+   330000,
+   331802
+  ],
+  [
+   340000,
+   341200
+  ],
+  [
+   500000,
+   510099
+  ],
+  [
+   600000,
+   600242
+  ],
+  [
+   610000,
+   610119
+  ]
+ ],
+ "fullswing_seed_lists": {
+  "armc/out/seeds_used.json": 90,
+  "data/train_seeds.json": 240
+ },
+ "leak_check": {
+  "pass": true,
+  "exact_prompt_collisions": 0,
+  "target_exact_hash_collisions": 0,
+  "target_struct_hash_collisions": 0
+ },
+ "sha256": "fce4f3eb1070de295af3dcb975e3daacef08a06e4f524c68caca7cf476157eb8",
+ "block_sha256": [
+  "0cd2e1e0243d539b6d7c6e6de0b8a1b5d43df0953a17ec3451d7740f3b61e1f4",
+  "fbbf10242ee78d600863401992089608c553dc4da64d193bffee2f1bc54bde00",
+  "328b01b990b34a94b30b85305b786ca751c1805eda9a89a31c98da1b0fb655e5"
+ ],
+ "disjoint_from": [
+  "project seed sets FILE:interp/gt_heldout.json,FILE:interp/gt_mock.json,FILE:interp/gt_real.json,FILE:interp/targets_heldout.json,FILE:interp/targets_mock.json,FILE:interp/targets_real.json,FILE:ladder/items.json,FILE:round2/r2_seeds.json,FILE:sft/train_seeds.json,FILE:sft/train_seeds_r1.json,FROZEN_7700_7735,HELDOUT_20000_20099,LADDER_20000_20029,PILOT_200000_200799,R1_TRAIN_100000_100699",
+  "pivot pools (S1 pool)",
+  "round-1 GRPO seeds 311",
+  "S1 SFT seeds 330",
+  "eval FROZEN/HELDOUT exact + struct target hashes",
+  "other pool exact hashes",
+  "arm A sampled seeds 1000 (integer + FULL-tier exact hash)",
+  "arm A2 pool 1200 (integer + FULL-tier exact hash)",
+  "DEV 20000-20059, HELDOUT 20000-20099, FROZEN 7700-7735, screens 400000-400319 (integer + FULL-tier exact hash)",
+  "asserted: 330000-331802, 340000-341200, 500000-510099, 600000-600242, 610000-610119 and every round2/fullswing/*seed*.json",
+  "all in 360000-399999 (asserted)"
+ ]
+}

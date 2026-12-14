@@ -1,0 +1,73 @@
+# ARM eff-retry-a2 (round2/PREREG_EFFICIENCY_RETRY_20261209T2345Z.md): the A2 recipe, copy of fs-grpo-a2-from-ckpt50.yaml with ONLY these diffs:
+#   max_steps 40 -> 60 (480 rows = 60 steps x 8, gradient_accumulation_steps 8 unchanged);  save_total_limit 3 -> 5 (scheduled saves at 20/40/60 plus the
+#   guard-stop save can never evict each other);  output_dir -> checkpoints/eff-retry-a2-lora.  learning_rate 5.0e-05 (cosine, warmup 3) is A2's, unchanged.
+# Data: the pre-rendered 480 mixed groups with the 512-token-binned length reward (eff_retry.py). The in-run log-prob guard is NOT a config key: it is
+# switched on by the train job's env (EFF_LOGP_GUARD_FLOOR=-0.8, EFF_LOGP_GUARD_WINDOW=5) through grpo_callbacks.install.
+# ARM grpo_a2 (L3 arm A2; round2/pivot/grpo_a2/PREREG_GRPO_A2.md section 2): ON-POLICY offline GRPO from the champion ckpt-50, through
+# fs_offline_grpo.py, on grpo_a2/build_a2_groups.py's rows (ckpt-50 vLLM samples at max_tokens 4,096 on FRESH seeds 340000+; truncated rollouts
+# MASKED out of the group; reward = correctness only, 1/0; groups of 2..4 finished members with >= 1 correct and >= 1 wrong).
+# Copy of fs-grpo-r2-from-ckpt50.yaml with ONLY these diffs (prereg section 2 table):
+#   learning_rate 1.0e-04 -> 5.0e-05;  max_steps 50 -> 40;  save_steps 10 -> 20 (checkpoints at step 20 and step 40);
+#   save_total_limit 2 -> 3 (keeps checkpoint-20 and checkpoint-40 whatever the trainer counts);  max_completion_length 2048 -> 4096;
+#   output_dir checkpoints/interp-pivot-fs-grpo_r2-lora -> checkpoints/interp-pivot-fs-grpo_a2-lora.
+# Unchanged: loss_type dapo, advantage quantile_norm, prob_weighted, kl_beta 0, min_log_prob -3, cosine warmup 3, 8 rows/step, max_prompt_length 2048.
+# init_adapter is NOT a Halo key: fs_offline_grpo.py pops it before Halo parses this file and loads it with PeftModel.from_pretrained(is_trainable=True) (peft_config=None)
+init_adapter: /tmp/effwork/ckpt50
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none            # experts frozen
+
+# --- LoRA (r16 / alpha 32 / dropout 0 are Halo defaults; stated explicitly) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset: one PRE-RENDERED group per row (prompt: str, completions: [str], rewards: [float], meta) ---
+dataset:
+- round2/pivot/forced_stop_train/data/COMBINED_PLACEHOLDER.jsonl    # rewritten by the stage (fs_stage.prepare_config) to the image path
+dataset_num_proc: 1                      # patches do not cross processes: must stay 1
+generate_eval_examples: false            # MUST be false: otherwise offline.py builds a generation dataset by chat-templating the (str) prompt and crashes
+
+# --- Offline GRPO objective ---
+loss_type: dapo                          # round 1
+advantage_method: quantile_norm          # rank based; NOT zero-sum under tied rewards (see build_groups.advantage_probe); the <|end_message|> push stays > 0
+policy_gradient_formulation: prob_weighted   # round 1
+kl_beta: 0.0                             # no live adapter-disabled reference forward (~2x step cost); the clamp + short run + small LoRA bound drift
+min_log_prob: -3.0                       # floor for negative-advantage tokens: wrong forced rows stop pushing <|end_message|> down once logp < -3
+drop_degenerate_groups: true
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (bsz 1: no padding on Mini's relative-position/conv path) ---
+max_prompt_length: 2048                  # SPEC SAID 3456, sized for cuts <= 1,400; the pilot added 1,600/1,800 cuts: prompt <= 1,800 + 2 + 1,800 = 3,602 (fixtures max 3,590). build_groups asserts every prompt <= this (never left-truncated)
+max_completion_length: 4096             # = the A2 rollout cap (prereg: training rollouts at max_tokens 4,096; the judged eval stays 2,048)
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & schedule (time-boxed run: max_steps, cosine) ---
+learning_rate: 5.0e-05
+weight_decay: 0.0
+lr_scheduler_type: cosine
+warmup_steps: 3
+max_steps: 60
+num_train_epochs: 1.0
+seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: checkpoints/eff-retry-a2-lora
+save_strategy: steps
+save_steps: 20
+save_total_limit: 5
+save_only_model: true
+eval_strategy: "no"
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+remove_unused_columns: false

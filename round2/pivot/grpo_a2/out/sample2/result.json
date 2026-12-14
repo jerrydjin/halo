@@ -1,0 +1,420 @@
+{
+ "kind": "a2sample2",
+ "model": "ckpt50",
+ "n_items": 600,
+ "k": 4,
+ "sampling_params": {
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "max_tokens": 4096,
+  "reasoning_effort": 0.1
+ },
+ "boot_s_since_launch": 20.9,
+ "deadline_end": 1796754569.8993068,
+ "mode": "merged",
+ "merged_path": "/mnt/halo/pivot/r2_merged/ckpt50",
+ "adapter_conversion": {
+  "ok": true,
+  "src": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "dst": "/tmp/ckpt50_release",
+  "n_keys": 240,
+  "per_module": {
+   "wq_du": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wk_dv": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wv_dv": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wr_du": {
+    "lora_A": 24,
+    "lora_B": 24
+   },
+   "wo_ud": {
+    "lora_A": 24,
+    "lora_B": 24
+   }
+  },
+  "dtypes": {
+   "BF16": 240
+  },
+  "r": 16,
+  "lora_alpha": 32,
+  "target_modules": [
+   "wq_du",
+   "wk_dv",
+   "wv_dv",
+   "wr_du",
+   "wo_ud"
+  ],
+  "lora_B_abs_sum_before": 1267.0765697396055,
+  "lora_B_abs_sum_after": 1267.0765697396055,
+  "bytes_identical": true,
+  "sha256": "493f037c91176c76aa4c92fc8584c9452f5f43fba10be2153f46c1620bf2b10a",
+  "src_key_sample": [
+   "base_model.model.model.language_model.layers.0.self_attn.k_proj.linear.lora_A.weight",
+   "base_model.model.model.language_model.layers.0.self_attn.k_proj.linear.lora_B.weight",
+   "base_model.model.model.language_model.layers.0.self_attn.o_proj.linear.lora_A.weight"
+  ],
+  "dst_key_sample": [
+   "base_model.model.model.llm.layers.0.attn.wk_dv.lora_A.weight",
+   "base_model.model.model.llm.layers.0.attn.wk_dv.lora_B.weight",
+   "base_model.model.model.llm.layers.0.attn.wo_ud.lora_A.weight"
+  ]
+ },
+ "context_fit": {
+  "n_prompts": 600,
+  "max_prompt_tokens": 1797,
+  "max_tokens": 4096,
+  "max_model_len": 8192,
+  "headroom": 2299,
+  "ok": true
+ },
+ "server_ready_since_launch": 152.2,
+ "checkpoint_writes": 17,
+ "requests": 2400,
+ "errors": 0,
+ "completion_tokens": 5355238,
+ "wall_s": 1086.9,
+ "throughput": {
+  "tok_per_s": 5044.0,
+  "basis": "steady_20_80"
+ },
+ "deadline_hit": false,
+ "progress": [
+  [
+   15.0,
+   0
+  ],
+  [
+   30.0,
+   18374
+  ],
+  [
+   45.0,
+   68337
+  ],
+  [
+   60.0,
+   121553
+  ],
+  [
+   75.0,
+   172772
+  ],
+  [
+   90.0,
+   223512
+  ],
+  [
+   105.0,
+   289087
+  ],
+  [
+   120.0,
+   430110
+  ],
+  [
+   135.0,
+   490022
+  ],
+  [
+   150.0,
+   563827
+  ],
+  [
+   165.0,
+   646687
+  ],
+  [
+   180.0,
+   714403
+  ],
+  [
+   195.0,
+   785025
+  ],
+  [
+   210.0,
+   878608
+  ],
+  [
+   225.0,
+   929707
+  ],
+  [
+   240.0,
+   994794
+  ],
+  [
+   255.0,
+   1084050
+  ],
+  [
+   270.0,
+   1151623
+  ],
+  [
+   285.0,
+   1241067
+  ],
+  [
+   300.0,
+   1301883
+  ],
+  [
+   315.0,
+   1386889
+  ],
+  [
+   330.0,
+   1469013
+  ],
+  [
+   345.0,
+   1542571
+  ],
+  [
+   360.0,
+   1615945
+  ],
+  [
+   375.0,
+   1686457
+  ],
+  [
+   390.0,
+   1767298
+  ],
+  [
+   405.0,
+   1827939
+  ],
+  [
+   420.0,
+   1916991
+  ],
+  [
+   435.0,
+   2011921
+  ],
+  [
+   450.0,
+   2074918
+  ],
+  [
+   465.0,
+   2140535
+  ],
+  [
+   480.0,
+   2218855
+  ],
+  [
+   495.0,
+   2285068
+  ],
+  [
+   510.0,
+   2373982
+  ],
+  [
+   525.0,
+   2458242
+  ],
+  [
+   540.0,
+   2541528
+  ],
+  [
+   555.0,
+   2592178
+  ],
+  [
+   570.0,
+   2665750
+  ],
+  [
+   585.0,
+   2733847
+  ],
+  [
+   600.0,
+   2803037
+  ],
+  [
+   615.0,
+   2910665
+  ],
+  [
+   630.0,
+   3006099
+  ],
+  [
+   645.0,
+   3068910
+  ],
+  [
+   660.0,
+   3125185
+  ],
+  [
+   675.0,
+   3196551
+  ],
+  [
+   690.0,
+   3276341
+  ],
+  [
+   705.0,
+   3370415
+  ],
+  [
+   720.0,
+   3437443
+  ],
+  [
+   735.0,
+   3511019
+  ],
+  [
+   750.0,
+   3580257
+  ],
+  [
+   765.0,
+   3670379
+  ],
+  [
+   780.0,
+   3744694
+  ],
+  [
+   795.0,
+   3803653
+  ],
+  [
+   810.0,
+   3885859
+  ],
+  [
+   825.0,
+   3958942
+  ],
+  [
+   840.0,
+   4045444
+  ],
+  [
+   855.0,
+   4118441
+  ],
+  [
+   870.0,
+   4184054
+  ],
+  [
+   885.0,
+   4261784
+  ],
+  [
+   900.0,
+   4344265
+  ],
+  [
+   915.0,
+   4414623
+  ],
+  [
+   930.0,
+   4503483
+  ],
+  [
+   945.0,
+   4598954
+  ],
+  [
+   960.0,
+   4676658
+  ],
+  [
+   975.0,
+   4739803
+  ],
+  [
+   990.0,
+   4793125
+  ],
+  [
+   1005.0,
+   4862230
+  ],
+  [
+   1020.0,
+   4944030
+  ],
+  [
+   1035.0,
+   5041957
+  ],
+  [
+   1050.0,
+   5126025
+  ],
+  [
+   1065.0,
+   5214786
+  ],
+  [
+   1080.0,
+   5318916
+  ]
+ ],
+ "records": 2400,
+ "finished": 2134,
+ "finish_reason_counts": {
+  "stop": 2134,
+  "length": 266
+ },
+ "mean_n_tokens": 2231.3,
+ "complete_items": 600,
+ "per_stratum": {
+  "L3-full": {
+   "items": 221,
+   "records": 884,
+   "finished": 762,
+   "errors": 0,
+   "complete_items": 221
+  },
+  "L1-full": {
+   "items": 153,
+   "records": 612,
+   "finished": 560,
+   "errors": 0,
+   "complete_items": 153
+  },
+  "L3-mini": {
+   "items": 114,
+   "records": 456,
+   "finished": 409,
+   "errors": 0,
+   "complete_items": 114
+  },
+  "L3-mid": {
+   "items": 112,
+   "records": 448,
+   "finished": 403,
+   "errors": 0,
+   "complete_items": 112
+  }
+ },
+ "schema_ok": true,
+ "verdict": "DONE",
+ "since_launch_s": 1239.2
+}

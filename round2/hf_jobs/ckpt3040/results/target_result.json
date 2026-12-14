@@ -1,0 +1,154 @@
+{
+ "workload": {
+  "stratum": "L3-full",
+  "seeds": [
+   440000,
+   440299
+  ],
+  "n": 300,
+  "max_tokens": 2048,
+  "k": 1,
+  "temperature": 1.0,
+  "top_p": 1.0,
+  "effort": 0.1,
+  "engine": "vllm (grpo_r2 L.VLLM_CMD flags), merged weights for ckpt50 / ckpt40, released weights for base",
+  "concurrency": 128
+ },
+ "arms_run": {
+  "ckpt50": {
+   "n": 300,
+   "solved": 121,
+   "finished": 150,
+   "errors": 0,
+   "missing": 0,
+   "total_tokens": 502352,
+   "mean_tokens_all": 1674.51,
+   "tokens_per_solved": 4151.67,
+   "mean_tokens_solved_items": 1341.68,
+   "tokens_p50": 2048,
+   "tokens_p90": 2048,
+   "verdict": "DONE",
+   "wall_s": 129.5,
+   "job_s": 222.4,
+   "completion_tokens": 502352,
+   "steady_tok_per_s": 3390.9,
+   "steady_basis": "steady_20_80",
+   "overall_tok_per_s": 3879.2,
+   "server_ready_since_launch": 195.1
+  },
+  "ckpt40": {
+   "n": 300,
+   "solved": 118,
+   "finished": 148,
+   "errors": 0,
+   "missing": 0,
+   "total_tokens": 505688,
+   "mean_tokens_all": 1685.63,
+   "tokens_per_solved": 4285.49,
+   "mean_tokens_solved_items": 1342.81,
+   "tokens_p50": 2048,
+   "tokens_p90": 2048,
+   "verdict": "DONE",
+   "wall_s": 127.5,
+   "job_s": 174.8,
+   "completion_tokens": 505688,
+   "steady_tok_per_s": 3221.1,
+   "steady_basis": "steady_20_80",
+   "overall_tok_per_s": 3966.2,
+   "server_ready_since_launch": 392.3
+  },
+  "base": {
+   "n": 300,
+   "solved": 0,
+   "finished": 0,
+   "errors": 0,
+   "missing": 300,
+   "total_tokens": 0,
+   "mean_tokens_all": 0.0,
+   "tokens_per_solved": null,
+   "mean_tokens_solved_items": null,
+   "tokens_p50": 0,
+   "tokens_p90": 0,
+   "verdict": "STOP_server_not_ready",
+   "wall_s": null,
+   "job_s": 1.0,
+   "completion_tokens": null,
+   "steady_tok_per_s": null,
+   "steady_basis": null,
+   "overall_tok_per_s": null,
+   "server_ready_since_launch": null
+  }
+ },
+ "skipped": {},
+ "stats": {
+  "arms": {
+   "ckpt50": {
+    "n": 300,
+    "solved": 121,
+    "success": 0.4033,
+    "success_wilson95": [
+     0.3494,
+     0.4597
+    ],
+    "total_tokens": 502352,
+    "mean_tokens": 1674.51,
+    "tokens_per_solved": 4151.67,
+    "tokens_per_solved_ci95": [
+     3586.146,
+     4897.4771
+    ]
+   },
+   "ckpt40": {
+    "n": 300,
+    "solved": 118,
+    "success": 0.3933,
+    "success_wilson95": [
+     0.3397,
+     0.4496
+    ],
+    "total_tokens": 505688,
+    "mean_tokens": 1685.63,
+    "tokens_per_solved": 4285.49,
+    "tokens_per_solved_ci95": [
+     3674.4552,
+     5059.05
+    ]
+   }
+  },
+  "pairs": {
+   "ckpt40_vs_ckpt50": {
+    "n": 300,
+    "success_diff_pp": -1.0,
+    "newcombe95_pp": [
+     -6.23,
+     4.24
+    ],
+    "mcnemar_exact_p": 0.804317,
+    "table": {
+     "both": 87,
+     "cand_only": 31,
+     "ref_only": 34,
+     "neither": 148
+    },
+    "tokens_per_solved_ratio": 1.0322,
+    "tokens_per_solved_ratio_ci95": [
+     0.8901,
+     1.1907
+    ],
+    "mean_tokens_ratio": 1.0066,
+    "mean_tokens_ratio_ci95": [
+     0.9802,
+     1.0322
+    ],
+    "n_boot": 4000,
+    "not_significantly_worse": true
+   }
+  },
+  "target_rule": {
+   "pair": "ckpt40_vs_ckpt50",
+   "diff_pp": -1.0,
+   "mcnemar_exact_p": 0.804317,
+   "target_ok": true
+  }
+ }
+}

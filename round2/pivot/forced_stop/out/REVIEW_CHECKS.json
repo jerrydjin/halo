@@ -1,0 +1,151 @@
+{
+ "claim1_truncated_end_tags": {
+  "truncated_rows": 652,
+  "rows_whose_last4_tokens_contain_end_message": 35,
+  "rows_with_eos": 3,
+  "completion_len_hist(top)": [
+   [
+    2048,
+    651
+   ],
+   [
+    2047,
+    1
+   ]
+  ],
+  "end_message_distance_from_row_end(tokens: rows)": [
+   [
+    1,
+    29
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    4,
+    2
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    19,
+    2
+   ],
+   [
+    21,
+    1
+   ],
+   [
+    30,
+    1
+   ],
+   [
+    36,
+    1
+   ]
+  ],
+  "finished_rows": 592,
+  "finished_len_median": 1654.5
+ },
+ "claim3_dapo_1of4": {
+  "by_stratum": {
+   "L3": {
+    "groups": 93,
+    "pos_mean": 1976,
+    "neg_mean": 1935,
+    "neg_exceeds_pos": 35
+   },
+   "L1": {
+    "groups": 39,
+    "pos_mean": 2018,
+    "neg_mean": 1956,
+    "neg_exceeds_pos": 9
+   }
+  },
+  "groups": 132,
+  "pos_token_adv_mass_mean": 1989,
+  "neg_token_adv_mass_mean": 1941,
+  "neg_exceeds_pos_in_groups": 44
+ },
+ "claim4_quantile_norm_negative_on_correct": {
+  "groups_total": 311,
+  "groups_with_>=2_accepted": 179,
+  "groups_where_an_accepted_row_has_negative_advantage": 85,
+  "example_rewards_[1.1,1.05,1.0,0]_advantages": [
+   1.15,
+   0.319,
+   -0.319,
+   -1.15
+  ]
+ },
+ "claim2_prob_weighted_grad_scale": {
+  "p=0.5": {
+   "prob_weighted": 0.5,
+   "reinforce": 1.0
+  },
+  "p=0.1": {
+   "prob_weighted": 0.18,
+   "reinforce": 1.8
+  },
+  "p=0.01": {
+   "prob_weighted": 0.0198,
+   "reinforce": 1.98
+  },
+  "p=0.001": {
+   "prob_weighted": 0.002,
+   "reinforce": 1.998
+  }
+ },
+ "design_shared_token_net_gradient": {
+  "adv": [
+   0.674,
+   0.674,
+   -0.674,
+   -0.674
+  ],
+  "reinforce_no_clamp": 0.0,
+  "prob_weighted_no_clamp": 0.0,
+  "reinforce_logp_-4_with_min_log_prob_-3": -0.3372448682785034
+ },
+ "design_normalizer_per_token_weight": {
+  "dapo": {
+   "prefix=0": 0.004166666666666667,
+   "prefix=1000": 0.0002358490566037736,
+   "prefix=1400": 0.00017123287671232877
+  },
+  "grpo": {
+   "prefix=0": 0.004166666666666667,
+   "prefix=1000": 0.0002358490566037736,
+   "prefix=1400": 0.00017123287671232877
+  },
+  "dr_grpo": {
+   "prefix=0": 0.0001220703125,
+   "prefix=1000": 0.0001220703125,
+   "prefix=1400": 0.0001220703125
+  }
+ },
+ "claim5_e0_power": {
+  "P(finished>=16/30|true finish=11/30 (the base row))": 0.0462,
+  "P(>=16/30|true=16/30)": 0.574,
+  "P(>=16/30|base 11/30 + 16pp = 0.5267)": 0.5448,
+  "P(>=16/30|base+15pp=0.5167)": 0.5008,
+  "P(>=16/30|true finish = 0.30 (S1 T=0.7 L3 mean))": 0.0064
+ },
+ "claim_training_coverage": {
+  "groups": 311,
+  "rows": 1244,
+  "rows_seen_50steps_x_8": 400,
+  "fraction_of_rows": 0.322,
+  "L3_groups": 207,
+  "L3_share_groups": 0.666,
+  "expected_L3_groups_worth_(400/4 groups x share)": 66.6,
+  "sampler": "MultiGroupSampler shuffles ROW indices (group_sampler.py:26-40): a step's 8 rows come from different groups; advantages are precomputed per row so the group contrast is kept, but ~400 of 1,244 rows are seen, once each"
+ }
+}

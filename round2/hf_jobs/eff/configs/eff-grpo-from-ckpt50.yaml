@@ -1,0 +1,51 @@
+# Efficiency shot (round2/PREREG_EFFICIENCY_SHOT_20261209T1635Z.md section 4). Copy of
+# round2/pivot/forced_stop_train/configs/fs-grpo-a2-from-ckpt50.yaml with ONLY these diffs:
+#   gradient_accumulation_steps 8 -> 32;  max_steps 40 -> 280;  save_steps 20 -> 40;  save_total_limit 3 -> 10;
+#   save_only_model true -> false (optimizer + scheduler state saved, so a crashed job resumes with resume_from_checkpoint);
+#   output_dir / dataset / init_adapter rewritten by eff_train_job.py (fs_stage.prepare_config).
+# Unchanged: lr 5e-5 cosine warmup 3, dapo, quantile_norm, prob_weighted, kl 0, min_log_prob -3, LoRA r16/a32 attention, 2048/4096 lengths.
+init_adapter: /tmp/effwork/ckpt50
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: <|endoftext|>
+moe_balancing: none
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: .*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear
+dataset:
+- PLACEHOLDER_REWRITTEN_BY_EFF_TRAIN_JOB.jsonl
+dataset_num_proc: 1
+generate_eval_examples: false
+loss_type: dapo
+advantage_method: quantile_norm
+policy_gradient_formulation: prob_weighted
+kl_beta: 0.0
+min_log_prob: -3.0
+drop_degenerate_groups: true
+use_chunked_grpo_logprobs: true
+max_prompt_length: 2048
+max_completion_length: 4096
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 32
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+learning_rate: 5.0e-05
+weight_decay: 0.0
+lr_scheduler_type: cosine
+warmup_steps: 3
+max_steps: 280
+num_train_epochs: 1.0
+seed: 42
+output_dir: checkpoints/eff-grpo-lora
+save_strategy: steps
+save_steps: 40
+save_total_limit: 10
+save_only_model: false
+eval_strategy: 'no'
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+remove_unused_columns: false

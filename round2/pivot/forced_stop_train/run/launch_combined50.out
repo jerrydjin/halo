@@ -1,0 +1,24 @@
+stage combined50 file modal_preflight_train.py timeout 890 deadline 878 watchdog 890 worst_usd 1.3999 stage_cap 1.40 cumulative_spent 6.12
+preflight OK combined50 code_hash b752c26aac94b65c
+launch_utc 2026-12-06T14:30:02Z combined50 deadline 878 watchdog 890 cap 1.40 worst 1.3999 cum_before 6.12
+watchdog pid 915703
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-reinforce
+│   -from-grpo50.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-combined-
+│   grpo-plus-forced.yaml
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/configs/fs-combined-
+│   from-grpo50.yaml
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/tokenizer.json
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/tokenizer_config.json
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/chat_template.jinja
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok/config.json
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/groups.jsonl
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/combined.jsonl
+├── ✓ Created Function preflight_fs.
+├── ✓ Created Function remote_fs_train.
+└── ✓ Created Function remote_fs_train_c.
+[pivot] spawned fs_train arm=combined50 call_id fc-01M95W696CB2H9YFA83CRW3JRH

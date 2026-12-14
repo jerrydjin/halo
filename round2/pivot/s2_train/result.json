@@ -1,0 +1,29 @@
+{
+ "stage": "train",
+ "boot_s_since_launch": 9.9,
+ "rows": 426,
+ "sft_rc": 1,
+ "sft_wall_s": 73.9,
+ "loss_lines": [],
+ "tail": [
+  "  File \"/workspace/halo/trainers/construction/accelerator.py\", line 144, in _inner_training_loop",
+  "    return super()._inner_training_loop(batch_size, args, resume_from_checkpoint, trial, ignore_keys_for_eval)",
+  "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "  File \"/usr/local/lib/python3.12/dist-packages/transformers/trainer.py\", line 1653, in _inner_training_loop",
+  "    self.control = self.callback_handler.on_train_begin(args, self.state, self.control)",
+  "                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "  File \"/usr/local/lib/python3.12/dist-packages/transformers/trainer_callback.py\", line 492, in on_train_begin",
+  "    return self.call_event(\"on_train_begin\", args, state, control, **kwargs)",
+  "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "  File \"/usr/local/lib/python3.12/dist-packages/transformers/trainer_callback.py\", line 545, in call_event",
+  "    result = getattr(callback, event)(",
+  "             ^^^^^^^^^^^^^^^^^^^^^^^^",
+  "AttributeError: 'HealthGateCallback' object has no attribute 'on_train_begin'. Did you mean: 'on_step_begin'?",
+  "",
+  "  0%|          | 0/42 [00:00<?, ?it/s]"
+ ],
+ "summary": [],
+ "adapter": null,
+ "verdict": "FAILED",
+ "since_launch_s": 84.5
+}

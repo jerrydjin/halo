@@ -1,0 +1,97 @@
+{
+ "tip_12fac07e": {
+  "label": "tip",
+  "halo_file": "/workspace/halo-pkg/repo/halo/__init__.py",
+  "train_rows": 2275,
+  "eval_rows": 47,
+  "total_rows": 2322,
+  "token_len": {
+   "min": 912,
+   "median": 2927,
+   "p90": 3695,
+   "max": 3967,
+   "sum": 6075571
+  },
+  "rows_with_trained_tokens": 2275,
+  "trained_tokens_by_region": {
+   "markers": 15925,
+   "thinking": 299048,
+   "answer": 269200
+  },
+  "trained_tokens_total": 584173,
+  "trained_fraction": 0.0962,
+  "trained_message_model_segments_per_row": {
+   "2": 2275
+  },
+  "unpacked_ids_labels_sha256": "c6148422b0a92a36294819128b0ec52b67791768d75d72946d03e899c502d470",
+  "packed": {
+   "rows": 826,
+   "max_len": 8192,
+   "sum_len": 6075571,
+   "trained_tokens_by_region": {
+    "markers": 15925,
+    "thinking": 299048,
+    "answer": 269200
+   },
+   "trained_tokens_total": 584173,
+   "columns": [
+    "input_ids",
+    "seq_lengths"
+   ]
+  }
+ },
+ "db5cca3f": {
+  "label": "db5",
+  "halo_file": "/workspace/halo-pkg/repo_db5/halo/__init__.py",
+  "train_rows": 2275,
+  "eval_rows": 47,
+  "total_rows": 2322,
+  "token_len": {
+   "min": 912,
+   "median": 2927,
+   "p90": 3695,
+   "max": 3967,
+   "sum": 6075571
+  },
+  "rows_with_trained_tokens": 2275,
+  "trained_tokens_by_region": {
+   "markers": 15925,
+   "thinking": 299048,
+   "answer": 269200
+  },
+  "trained_tokens_total": 584173,
+  "trained_fraction": 0.0962,
+  "trained_message_model_segments_per_row": {
+   "2": 2275
+  },
+  "unpacked_ids_labels_sha256": "c6148422b0a92a36294819128b0ec52b67791768d75d72946d03e899c502d470",
+  "packed": {
+   "rows": 826,
+   "max_len": 8192,
+   "sum_len": 6075571,
+   "trained_tokens_by_region": {
+    "markers": 15925,
+    "thinking": 299048,
+    "answer": 269200
+   },
+   "trained_tokens_total": 584173,
+   "columns": [
+    "input_ids",
+    "seq_lengths"
+   ]
+  }
+ },
+ "identical": {
+  "train_rows": true,
+  "eval_rows": true,
+  "total_rows": true,
+  "token_len": true,
+  "rows_with_trained_tokens": true,
+  "trained_tokens_by_region": true,
+  "trained_tokens_total": true,
+  "trained_fraction": true,
+  "trained_message_model_segments_per_row": true,
+  "unpacked_ids_labels_sha256": true,
+  "packed": true
+ }
+}

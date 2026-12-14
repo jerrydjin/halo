@@ -1,0 +1,34 @@
+{
+  "read_at": "2026-12-05T23:34:00Z",
+  "interval": "2026-12-05T23:00:00Z (hour not closed, provisional)",
+  "cap_usd": 0.5,
+  "apps": {
+    "ap-2ZO3W4uDZXV59GYwEDsaql": {
+      "role": "gpu_e0_effort",
+      "resources": {
+        "H200": 0.31243561,
+        "CPU": 0.00259027,
+        "Memory": 0.00070233,
+        "Network Egress": 2.5e-07
+      },
+      "subtotal": 0.31572846
+    },
+    "ap-4urRyVKDIDeZCbIHZddnHY": {
+      "role": "preflight_attempt1_pathbug",
+      "resources": {
+        "CPU": 0.00061958,
+        "Memory": 0.00025304
+      },
+      "subtotal": 0.00087262
+    },
+    "ap-CCaMdvK3M6DgDPcCxvfK5R": {
+      "role": "preflight_ok",
+      "resources": {
+        "CPU": 0.00035475,
+        "Memory": 0.00016667
+      },
+      "subtotal": 0.00052142
+    }
+  },
+  "total_usd": 0.31712
+}

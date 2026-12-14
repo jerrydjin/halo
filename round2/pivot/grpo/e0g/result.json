@@ -1,0 +1,97 @@
+{
+ "kind": "e0g",
+ "boot_s_since_launch": 9.4,
+ "passes": [
+  {
+   "arm": "adapter",
+   "seed": 0,
+   "chunks": [
+    {
+     "chunk": 0,
+     "n": 30,
+     "max_len": 1800,
+     "secs": 437.4,
+     "finished": 15
+    }
+   ],
+   "since_launch": 484.7
+  },
+  {
+   "arm": "base",
+   "seed": 0,
+   "chunks": [
+    {
+     "chunk": 0,
+     "n": 30,
+     "max_len": 1800,
+     "secs": 413.4,
+     "finished": 11
+    }
+   ],
+   "since_launch": 899.1
+  }
+ ],
+ "load_done_since_launch": 46.8,
+ "adapter": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+ "summary": {
+  "base": {
+   "n": 30,
+   "finished": 11,
+   "ok": 8,
+   "finish_rate": 0.3667,
+   "ok_rate": 0.2667,
+   "ok_given_finished": [
+    8,
+    11
+   ],
+   "median_tokens_finished": 1565,
+   "per_seed_finished": [
+    11
+   ],
+   "per_seed_ok": [
+    8
+   ],
+   "wilson_finish": [
+    0.219,
+    0.545
+   ]
+  },
+  "adapter": {
+   "n": 30,
+   "finished": 15,
+   "ok": 10,
+   "finish_rate": 0.5,
+   "ok_rate": 0.3333,
+   "ok_given_finished": [
+    10,
+    15
+   ],
+   "median_tokens_finished": 980,
+   "per_seed_finished": [
+    15
+   ],
+   "per_seed_ok": [
+    10
+   ],
+   "wilson_finish": [
+    0.332,
+    0.668
+   ]
+  },
+  "finish_gain_pp": 13.3,
+  "ok_gain_pp": 6.7,
+  "finish_gain_newcombe95_pp": [
+   -11.2,
+   35.8
+  ],
+  "paired_finish": {
+   "both": 9,
+   "adapter_only": 6,
+   "base_only": 2,
+   "neither": 13
+  },
+  "verdict_finish_plus_15pp": false
+ },
+ "done": true,
+ "since_launch_s": 899.8
+}

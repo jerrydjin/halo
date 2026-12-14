@@ -1,0 +1,162 @@
+{
+ "tasks": {
+  "ifeval": {
+   "n": 240,
+   "adapter": {
+    "correct": 213,
+    "accuracy": 0.8875,
+    "finished": 233,
+    "finish_rate": 0.9708,
+    "correct_when_finished": [
+     211,
+     233
+    ],
+    "cwf_rate": 0.9056
+   },
+   "base": {
+    "correct": 221,
+    "accuracy": 0.9208,
+    "finished": 229,
+    "finish_rate": 0.9542,
+    "correct_when_finished": [
+     219,
+     229
+    ],
+    "cwf_rate": 0.9563
+   },
+   "diff_pp": -3.33,
+   "ci95_pp": [
+    -7.08,
+    0.42
+   ],
+   "adapter_only": 7,
+   "base_only": 15,
+   "mcnemar_p": 0.133801,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 240,
+   "n_missing": 0,
+   "ifeval_levels": {
+    "adapter": {
+     "prompt_strict": 0.8875,
+     "prompt_loose": 0.9083,
+     "inst_strict": 0.9235,
+     "inst_loose": 0.9372
+    },
+    "base": {
+     "prompt_strict": 0.9208,
+     "prompt_loose": 0.925,
+     "inst_strict": 0.9372,
+     "inst_loose": 0.9399
+    }
+   }
+  },
+  "gsm8k": {
+   "n": 96,
+   "adapter": {
+    "correct": 95,
+    "accuracy": 0.9896,
+    "finished": 96,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     95,
+     96
+    ],
+    "cwf_rate": 0.9896
+   },
+   "base": {
+    "correct": 95,
+    "accuracy": 0.9896,
+    "finished": 96,
+    "finish_rate": 1.0,
+    "correct_when_finished": [
+     95,
+     96
+    ],
+    "cwf_rate": 0.9896
+   },
+   "diff_pp": 0.0,
+   "ci95_pp": [
+    0.0,
+    0.0
+   ],
+   "adapter_only": 0,
+   "base_only": 0,
+   "mcnemar_p": 1.0,
+   "flagged": false,
+   "clear_drop": false,
+   "n_planned": 96,
+   "n_missing": 0
+  }
+ },
+ "macro": {
+  "tasks": [
+   "ifeval",
+   "gsm8k"
+  ],
+  "adapter_accuracy": 0.9385,
+  "base_accuracy": 0.9552,
+  "diff_pp": -1.67,
+  "ci95_pp": [
+   -3.54,
+   0.21
+  ],
+  "flagged": false
+ },
+ "flags": {
+  "flagged_tasks": [],
+  "clear_drop_tasks": [],
+  "macro_flagged": false
+ },
+ "rule": "task FLAGGED if diff <= -10.0 pp; CLEAR DROP if flagged and CI upper < 0; macro FLAGGED if <= -5.0 pp",
+ "protocol": {
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "max_new_tokens": 2048,
+   "chat_template_kwargs": {
+    "reasoning_effort": 0.1
+   }
+  },
+  "arms": [
+   "adapter",
+   "base"
+  ],
+  "batch": 48,
+  "seed_rule": "7000 + batch index, both arms",
+  "select_seed": 20261210,
+  "n": {
+   "ifeval": 240,
+   "gsm8k": 96,
+   "mmlu": 96,
+   "tooluse": 48
+  },
+  "tasks": [
+   "ifeval",
+   "gsm8k"
+  ],
+  "datasets": {
+   "ifeval": {
+    "repo": "google/IFEval",
+    "revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+    "files": [
+     "ifeval_input_data.jsonl"
+    ]
+   },
+   "gsm8k": {
+    "repo": "openai/gsm8k",
+    "revision": "740312add88f781978c0658806c59bc2815b9866",
+    "files": [
+     "main/test-00000-of-00001.parquet"
+    ]
+   }
+  },
+  "order": "rendered token length, task, id",
+  "base_arm": "PEFT disable_adapter()",
+  "model": "thinkingmachines/Inkling-2-Mini@fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "adapter": "/bucket/adapter/ckpt50"
+ },
+ "items_sha256": "bd071713854ee9b89d9d08a7cb2d1bf3597c88134ee3ccfe8e3c0645236073bc",
+ "harness_sha256": "d84125e0f7a316e96b0896649eb5941c6108c36d8642fda4622bbbb298da1145",
+ "code_sha": "8e3a49d4cb667491a15a1f76dfc0b7c47a8a1ed7"
+}

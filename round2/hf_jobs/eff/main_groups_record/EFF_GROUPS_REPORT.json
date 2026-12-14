@@ -1,0 +1,118 @@
+{
+ "prereg": "round2/PREREG_EFFICIENCY_SHOT_20261209T1635Z.md",
+ "samples": [
+  "/workspace/eff_work/main/samp/c0/samples.jsonl",
+  "/workspace/eff_work/main/samp/c1/samples.jsonl",
+  "/workspace/eff_work/main/samp/c2/samples.jsonl",
+  "/workspace/eff_work/main/samp/c3/samples.jsonl"
+ ],
+ "samples_sha256": [
+  "27c6d1592c331642029b41eae9c755f2bf10e29ed62ff2bbe153e2efc23dffe8",
+  "93379520c36980998b6a063033293d772d04b4f661d52d9775641b73bff12990",
+  "f86d0c38b820da4d35b2ac6be6ebac69e45c1c49d7a684001c7a5733332ede96",
+  "c987958a874e5aaac51c01932d90385b4a9bb971c7fe6d7242efcefe879f9e80"
+ ],
+ "n_records": 57600,
+ "n_error_records_dropped": 0,
+ "reward": "r = c * (1 - 0.5 * L / 4096); truncated @4096 masked",
+ "summary": {
+  "rollouts": 57600,
+  "masked_truncated": 6462,
+  "masked_fraction": 0.1122,
+  "groups": 14400,
+  "categories": {
+   "skipped_lt2": 469,
+   "all_wrong": 477,
+   "tied": 0,
+   "mixed": 2834,
+   "all_correct": 10620
+  },
+  "correct_non_masked": 44951,
+  "per_stratum": {
+   "L1-full": {
+    "groups": 3600,
+    "masked_truncated": 1256,
+    "skipped_lt2": 61,
+    "all_wrong": 1,
+    "tied": 0,
+    "mixed": 196,
+    "all_correct": 3342
+   },
+   "L3-full": {
+    "groups": 5200,
+    "masked_truncated": 2801,
+    "skipped_lt2": 249,
+    "all_wrong": 269,
+    "tied": 0,
+    "mixed": 1407,
+    "all_correct": 3275
+   },
+   "L3-mid": {
+    "groups": 2800,
+    "masked_truncated": 1248,
+    "skipped_lt2": 98,
+    "all_wrong": 157,
+    "tied": 0,
+    "mixed": 683,
+    "all_correct": 1862
+   },
+   "L3-mini": {
+    "groups": 2800,
+    "masked_truncated": 1157,
+    "skipped_lt2": 61,
+    "all_wrong": 50,
+    "tied": 0,
+    "mixed": 548,
+    "all_correct": 2141
+   }
+  },
+  "completion_tokens_all": {
+   "n": 57600,
+   "min": 278,
+   "median": 2019.0,
+   "mean": 2226.0,
+   "p90": 4096,
+   "max": 4096
+  }
+ },
+ "plan": {
+  "n_mixed_available": 2834,
+  "n_all_correct_kept_cap": 5668,
+  "rows_available": 8502,
+  "steps": 265,
+  "rows_used": 8480,
+  "n_mixed_used": 2812,
+  "n_all_correct_used": 5668,
+  "stop": false,
+  "mixed_fraction_used": 0.3316
+ },
+ "group_sizes": {
+  "2": 651,
+  "3": 1656,
+  "4": 6173
+ },
+ "kept_by_stratum": {
+  "L3-full": 3137,
+  "L1-full": 1988,
+  "L3-mini": 1691,
+  "L3-mid": 1664
+ },
+ "raw": {
+  "raw_sha256": "faaa6c5a70effbc41647787f774cca3df3fede6cc39289c3953ea4ffe6f67d29",
+  "meta_sha256": "41db8e8dbe8d5a5a77cb805fcb985fe5b3bf083c1a7825d635ea04d8fdfce67a",
+  "rows": 8480,
+  "steps": 265,
+  "rows_per_step": 32,
+  "stop": false
+ },
+ "seeds": {
+  "min": 342000,
+  "max": 356291,
+  "n": 8480
+ },
+ "reward_correct": {
+  "min": 0.5,
+  "max": 0.9661,
+  "mean": 0.7514
+ }
+}

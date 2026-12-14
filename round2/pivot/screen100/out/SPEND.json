@@ -1,0 +1,67 @@
+{
+ "source": "modal billing report --for today -r h --show-resources --json",
+ "fetched_uk": "2026-12-06 13:55 GMT",
+ "cap_usd": 5.08,
+ "items": [
+  {
+   "object_id": "ap-BSpmZk36zQMyefCczDir7T",
+   "description": "pivot-screen",
+   "environment": "main",
+   "interval_start": "2026-12-06T13:00:00",
+   "resource": "Memory",
+   "cost": "0.00064343"
+  },
+  {
+   "object_id": "ap-BSpmZk36zQMyefCczDir7T",
+   "description": "pivot-screen",
+   "environment": "main",
+   "interval_start": "2026-12-06T13:00:00",
+   "resource": "CPU",
+   "cost": "0.00108206"
+  },
+  {
+   "object_id": "ap-vznc7hj7cRXPQv5IhKQraJ",
+   "description": "pivot-screen",
+   "environment": "main",
+   "interval_start": "2026-12-06T13:00:00",
+   "resource": "Network Egress",
+   "cost": "2.6E-7"
+  },
+  {
+   "object_id": "ap-vznc7hj7cRXPQv5IhKQraJ",
+   "description": "pivot-screen",
+   "environment": "main",
+   "interval_start": "2026-12-06T13:00:00",
+   "resource": "Memory",
+   "cost": "0.01084293"
+  },
+  {
+   "object_id": "ap-vznc7hj7cRXPQv5IhKQraJ",
+   "description": "pivot-screen",
+   "environment": "main",
+   "interval_start": "2026-12-06T13:00:00",
+   "resource": "H200",
+   "cost": "3.89273436"
+  },
+  {
+   "object_id": "ap-vznc7hj7cRXPQv5IhKQraJ",
+   "description": "pivot-screen",
+   "environment": "main",
+   "interval_start": "2026-12-06T13:00:00",
+   "resource": "CPU",
+   "cost": "0.03717465"
+  }
+ ],
+ "by_app": {
+  "ap-BSpmZk36zQMyefCczDir7T": {
+   "role": "screen_cpu_preflight",
+   "total": 0.00172549
+  },
+  "ap-vznc7hj7cRXPQv5IhKQraJ": {
+   "role": "screen_h200",
+   "total": 3.9407522
+  }
+ },
+ "combined_usd": 3.94247769,
+ "note": "provisional until the billing hour closes; only these two pivot-screen apps; other workers' apps excluded"
+}

@@ -1,0 +1,98 @@
+{
+ "group_index": 0,
+ "rewards": [
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "advantages": [
+  1.281552,
+  -0.253347,
+  -0.253347,
+  -0.253347,
+  -0.253347
+ ],
+ "row_kinds": [
+  "forced",
+  "forced",
+  "forced",
+  "forced",
+  "natural"
+ ],
+ "first_tokens": [
+  200010,
+  200010,
+  200010,
+  200010,
+  151301
+ ],
+ "prompt_tokens_used_in_probe": [
+  512,
+  512,
+  512,
+  512,
+  512
+ ],
+ "sum_A_forced": 0.52151,
+ "A_natural": [
+  -0.253347
+ ],
+ "sum_A_forced_positive_only": 1.281552,
+ "note": "probe left-truncates each prompt to the last 512 tokens (CPU speed); the loss is on completion position 0 only",
+ "pattern_table_sum_A_forced": {
+  "1_of_4_forced_correct, natural=0": 0.52151,
+  "2_of_4_forced_correct, natural=0": 0.634441,
+  "3_of_4_forced_correct, natural=0": 0.73158,
+  "4_of_4_forced_correct, natural=0": 1.013388
+ },
+ "pattern_table_A_natural": {
+  "1_of_4": -0.253347,
+  "2_of_4": -0.524401,
+  "3_of_4": -0.841621,
+  "4_of_4": -1.281552
+ },
+ "sum_A_all(quantile_norm is not zero-sum)": 0.268163,
+ "results": {
+  "reinforce|min_log_prob=None": {
+   "loss": 0.64701,
+   "grad_on_END_logit_sum_over_rows": -0.10430178252008204,
+   "analytic_unclamped = -(sum_A_forced - pi_END*sum_A_all)/n_rows": -0.10430172574444045,
+   "analytic_clamped_all_negative_forced_rows = -(sum of positive forced A)/n_rows (natural row term is O(pi))": -0.2563104,
+   "mean_pi_END": 5.113595307193464e-06,
+   "lora_grad_norm": 0.6120516774835957
+  },
+  "reinforce|min_log_prob=-3.0": {
+   "loss": 2.514751,
+   "grad_on_END_logit_sum_over_rows": -0.25630900263786316,
+   "analytic_unclamped = -(sum_A_forced - pi_END*sum_A_all)/n_rows": -0.10430172574444045,
+   "analytic_clamped_all_negative_forced_rows = -(sum of positive forced A)/n_rows (natural row term is O(pi))": -0.2563104,
+   "mean_pi_END": 5.113595307193464e-06,
+   "lora_grad_norm": 1.4200140041524476
+  },
+  "prob_weighted|min_log_prob=None": {
+   "loss": -0.0,
+   "grad_on_END_logit_sum_over_rows": -5.333568271440482e-07,
+   "analytic_unclamped = -(sum_A_forced - pi_END*sum_A_all)/n_rows": -0.10430172574444045,
+   "analytic_clamped_all_negative_forced_rows = -(sum of positive forced A)/n_rows (natural row term is O(pi))": -0.2563104,
+   "mean_pi_END": 5.113595307193464e-06,
+   "lora_grad_norm": 3.067498897084856e-06
+  },
+  "prob_weighted|min_log_prob=-3.0": {
+   "loss": 0.010089,
+   "grad_on_END_logit_sum_over_rows": -1.3106601954859798e-06,
+   "analytic_unclamped = -(sum_A_forced - pi_END*sum_A_all)/n_rows": -0.10430172574444045,
+   "analytic_clamped_all_negative_forced_rows = -(sum of positive forced A)/n_rows (natural row term is O(pi))": -0.2563104,
+   "mean_pi_END": 5.113595307193464e-06,
+   "lora_grad_norm": 7.261375176502675e-06
+  }
+ },
+ "checks": {
+  "A_on_stop_token_nonzero": true,
+  "stop_token_push_positive_in_all_k_correct_patterns": true,
+  "reinforce_grad_matches_analytic": true,
+  "lora_grad_nonzero": true,
+  "prob_weighted_over_reinforce_ratio": 5.11359263722417e-06
+ }
+}

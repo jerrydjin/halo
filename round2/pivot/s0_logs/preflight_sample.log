@@ -1,0 +1,73 @@
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-STH9OhEYoU6u1UIS3vdnDA
+Building image im-H2EfQHDAMeawMfB556AoWl
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.06s
+
+Built image im-H2EfQHDAMeawMfB556AoWl in 3.98s
+
+
+Building image im-6I5plWjvY95NprIM5UDQRN
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.44s
+
+Built image im-6I5plWjvY95NprIM5UDQRN in 8.24s
+
+
+✓ Created objects.
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal/modal_pivot_vllm.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-staging/round2/r2_second_pass.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/modal
+├── ✓ Created Function remote_probe.
+├── ✓ Created Function remote_sample.
+└── ✓ Created Function preflight.
+PREFLIGHT_JSON {"python": "3.14.10", "executable": "/usr/local/bin/python", 
+"which_python": "/usr/local/bin/python", "which_python3": 
+"/usr/local/bin/python3", "which_vllm": "/usr/local/bin/vllm", "imports": 
+{"numpy": "2.4.6", "transformers": "5.25.1", "tokenizers": "0.23.3", "vllm": 
+"0.35.0rc1.dev290+gf8d351340", "toy": "ok", "scorer": "ok", "iprotocol": "ok", 
+"loop": "ok", "build_ladder": "ok", "ladder_score": "ok", "second_pass": "ok", 
+"r2_second_pass": "ok", "toy_scaled": "ok", "pivot_items": "ok", "pivot_sample":
+"ok", "pivot_filter": "ok", "pivot_stage_vllm": "ok"}, "paths": 
+{"/code/round2/pivot/pivot_seeds.json": true, 
+"/code/round2/pivot/tok/tokenizer.json": true, 
+"/code/round2/pivot/tok/chat_template.jinja": true}, "volume_mounted": true, 
+"volume_top": ["checkpoints", "data", "harder", "hcr", "hcr_v2", "hf", 
+"interp4_targets_real", "interp_r0", "interp_r1", "interp_targets_real", 
+"kill_a", "kill_b"], "hf_hub_models": 
+["models--thinkingmachines--Inkling-2-Mini"], "cuda_available": false, "ok": 
+true, "args": {"stage": "sample", "dl": 2993, "table_dl": 2993, "match": true}, 
+"vllm_flags": {"ok": true, "method": "static_source_grep", "diag": {"parser_rc":
+1, "parser_tail": "Traceback (most recent call last):\n  File \"<string>\", line
+6, in <module>\n    from vllm.entrypoints.openai.cli_args import 
+make_arg_parser\nModuleNotFoundError: No module named 
+'vllm.entrypoints.openai.cli_args'\n", "--help=all": {"chars": 2174, "missing": 
+["--revision", "--host", "--port", "--max-model-len", "--max-num-seqs", 
+"--gpu-memory-utilization", "--served-model-name"], "head": "W1205 
+20:25:14.536000 7 torch/utils/cpp_extension.py:183] No CUDA runtime is found, 
+using CUDA_HOME='/usr/local/cuda'\nFailed to import from vllm._C: 
+ModuleNotFoundError(\"No module named 'vllm._C'\")\nTr"}, "--help": {"chars": 
+2175, "missing": ["--revision", "--host", "--port", "--max-model-len", 
+"--max-num-seqs", "--gpu-memory-utilization", "--served-model-name"], "head": 
+"W1205 20:25:26.343000 12 torch/utils/cpp_extension.py:183] No CUDA runtime is 
+found, using CUDA_HOME='/usr/local/cuda'\nFailed to import from vllm._C: 
+ModuleNotFoundError(\"No module named 'vllm._C'\")\nT"}, "static_missing": []}},
+"stage_twin": {"requests": 32, "items_done": 8, "has_gates": true, "secs": 3.9, 
+"ok": true}}
+PREFLIGHT_OK
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/jerrydjin/main/ap-STH9OhEYoU6u1UIS3vdnDA

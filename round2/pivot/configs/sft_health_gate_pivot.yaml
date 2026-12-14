@@ -1,0 +1,7 @@
+# Pivot SFT health gate: same checks as competition/configs/sft_health_gate.yaml; only the per-step time limit is scaled for accum 8
+# (R1 measured 47.6 s/step at accum 16; half the tokens per step -> ~23.8 s expected; limit = 1.5x = 36 s, DERIVED not measured).
+# Amendment 5 (Jerry, 21:38 UTC 5 Dec): max_peak_mem_gib 64 -> 120. The 64 GiB cap was 1.25x Round 1's 50.9 GiB; the S2 retry measured 84.22 GiB at step 3 (24 s/step, loss falling) and aborted on memory only.
+check_after_steps: 3
+max_seconds_per_step: 36.0
+max_peak_mem_gib: 120.0
+max_loss_increase: 0.0

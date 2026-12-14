@@ -1,0 +1,64 @@
+# PIVOT offline GRPO for Inkling-2-Mini: LoRA r16/alpha32 on the SAME attention `.linear` targets as our SFT (interp-pivot-mini-lora.yaml).
+# Our own config. builds_on credit: tolani007/halo, branch `work`, its offline-GRPO Mini config (offline-grpo-inkling2-mini-secagent-lora.yaml)
+# was read (public) to learn which Halo offline-GRPO knobs matter on Mini (min_log_prob clamp, chunked logprobs, per-device batch 1);
+# no code or data was copied. Reward, dataset, schedule and gates here are ours (grpo/ in this folder).
+# Halo 1.3.0 offline GRPO (scripts/training/grpo/offline.py). Mini has no rollout engine, so completions are the stored S1 samples (base Mini, effort 0.1, k=4).
+# dataset/output_dir/max_steps are rewritten by pivot_stage_grpo.prepare_config (volume paths); the values below are the repo-local defaults.
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none            # experts frozen
+
+# --- LoRA (r16 / alpha 32 / dropout 0 are Halo defaults; stated explicitly) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset: one group per row (prompt, completions[k], rewards[k]) + reasoning_effort ('minimal' = 0.1, what S1 sampled and E0 renders) ---
+dataset:
+- round2/pivot/grpo/data/grpo_offline_dataset.jsonl
+reasoning_effort_field: reasoning_effort
+dataset_num_proc: 1
+
+# --- Offline GRPO objective ---
+loss_type: dapo                          # token-level denominator over the optimizer step: long truncated negatives weigh by their length
+advantage_method: quantile_norm          # rank based: reward scale is irrelevant, order is what counts (accepted-by-length, then all-zero ties)
+policy_gradient_formulation: prob_weighted
+kl_beta: 0.0                             # no live adapter-disabled reference forward (~2x step cost); the clamp + short run + small LoRA bound drift
+min_log_prob: -3.0                       # floor for negative-advantage tokens (stability)
+drop_degenerate_groups: true
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (bsz 1: no padding on Mini's relative-position/conv path) ---
+max_prompt_length: 2048                  # longest prompt in the dataset is 1,800 tokens (no left truncation)
+max_completion_length: 2048              # = the 2,048-token E0 cap; truncated S1 samples are cut at it and get no EOS
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & schedule (time-boxed run: max_steps, cosine) ---
+learning_rate: 1.0e-04
+weight_decay: 0.0
+lr_scheduler_type: cosine
+warmup_steps: 3
+max_steps: 50
+num_train_epochs: 1.0
+seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: checkpoints/interp-pivot-grpo-lora
+save_strategy: steps
+save_steps: 10
+save_total_limit: 2
+save_only_model: true
+eval_strategy: "no"
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+remove_unused_columns: false

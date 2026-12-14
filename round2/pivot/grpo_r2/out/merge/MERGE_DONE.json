@@ -1,0 +1,111 @@
+{
+ "base_dir": "/mnt/halo/hf/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+ "adapter_dir": "/tmp/ckpt50_release",
+ "dst_dir": "/mnt/halo/pivot/r2_merged/ckpt50",
+ "shard": "model-00001-of-00001.safetensors",
+ "adapter_sha256": "493f037c91176c76aa4c92fc8584c9452f5f43fba10be2153f46c1620bf2b10a",
+ "scale": 2.0,
+ "r": 16,
+ "lora_alpha": 32,
+ "backend": "torch",
+ "n_targets": 120,
+ "per_module": {
+  "wk_dv": 24,
+  "wo_ud": 24,
+  "wq_du": 24,
+  "wr_du": 24,
+  "wv_dv": 24
+ },
+ "stats": {
+  "aggregate": {
+   "n": 120,
+   "numel": 474218496,
+   "mean_abs_w": 0.01556502821662959,
+   "mean_abs_delta": 3.694310423419828e-05,
+   "max_abs_delta": 0.0005433715414255857,
+   "frac_changed": 0.45088626403977294
+  },
+  "per_module": {
+   "wk_dv": {
+    "n": 24,
+    "numel": 56623104,
+    "mean_abs_w": 0.016377372744803626,
+    "mean_abs_delta": 3.9085474782041274e-05,
+    "max_abs_delta": 0.00042070611380040646,
+    "frac_changed": 0.45527055528428817
+   },
+   "wo_ud": {
+    "n": 24,
+    "numel": 169869312,
+    "mean_abs_w": 0.014105705583157638,
+    "mean_abs_delta": 3.376390850462485e-05,
+    "max_abs_delta": 0.0005433715414255857,
+    "frac_changed": 0.4530391810852804
+   },
+   "wq_du": {
+    "n": 24,
+    "numel": 169869312,
+    "mean_abs_w": 0.016481696938474972,
+    "mean_abs_delta": 3.862368900324024e-05,
+    "max_abs_delta": 0.0005099348491057754,
+    "frac_changed": 0.44558238983154297
+   },
+   "wr_du": {
+    "n": 24,
+    "numel": 21233664,
+    "mean_abs_w": 0.015852411626838148,
+    "mean_abs_delta": 3.7928648149924506e-05,
+    "max_abs_delta": 0.0003670848673209548,
+    "frac_changed": 0.4582518589349441
+   },
+   "wv_dv": {
+    "n": 24,
+    "numel": 56623104,
+    "mean_abs_w": 0.01627287664450705,
+    "mean_abs_delta": 3.8926987599552376e-05,
+    "max_abs_delta": 0.0005078524118289351,
+    "frac_changed": 0.4531927461977358
+   }
+  }
+ },
+ "bytes_copied": 20191645904,
+ "verified": {
+  "size_identical": true,
+  "header_identical": true,
+  "patched_ranges_match": true,
+  "n_patched_checked": 120,
+  "windows": [
+   {
+    "start": 0,
+    "bytes_compared": 4194304,
+    "identical": true
+   },
+   {
+    "start": 19521824864,
+    "bytes_compared": 4194304,
+    "identical": true
+   },
+   {
+    "start": 6489835935,
+    "bytes_compared": 4194304,
+    "identical": true
+   },
+   {
+    "start": 2890934601,
+    "bytes_compared": 4194304,
+    "identical": true
+   },
+   {
+    "start": 11490204109,
+    "bytes_compared": 4194304,
+    "identical": true
+   }
+  ],
+  "windows_identical": true,
+  "other_files_identical": true,
+  "n_other_files": 14,
+  "ok": true,
+  "n_targets_ok": true
+ },
+ "secs": 42.8
+}

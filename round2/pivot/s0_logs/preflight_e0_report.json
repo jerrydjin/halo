@@ -1,0 +1,89 @@
+{
+ "python": "3.12.3",
+ "executable": "/usr/bin/python",
+ "which_python": "/usr/bin/python",
+ "which_python3": "/usr/bin/python3",
+ "which_vllm": null,
+ "imports": {
+  "numpy": "2.4.6",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "toy": "ok",
+  "scorer": "ok",
+  "build_ladder": "ok",
+  "ladder_score": "ok",
+  "second_pass": "ok",
+  "r2_second_pass": "ok",
+  "run_eval": "ok",
+  "regress": "ok",
+  "thinking": "ok",
+  "verifiers": "ok",
+  "report": "ok",
+  "pivot_stage_eval": "ok",
+  "pivot_modal_lib": "ok",
+  "import_closure": "ok"
+ },
+ "paths": {
+  "/code/scripts/regress.py": true,
+  "/code/pivot_stage_eval.py": true,
+  "/code/pivot_modal_lib.py": true,
+  "/code/import_closure.py": true
+ },
+ "volume_mounted": true,
+ "volume_top": [
+  "checkpoints",
+  "data",
+  "harder",
+  "hcr",
+  "hcr_v2",
+  "hf",
+  "interp4_targets_real",
+  "interp_r0",
+  "interp_r1",
+  "interp_targets_real",
+  "kill_a",
+  "kill_b"
+ ],
+ "hf_hub_models": [
+  "models--thinkingmachines--Inkling-2-Mini"
+ ],
+ "cuda_available": false,
+ "ok": true,
+ "args": {
+  "stage": "e0",
+  "dl": 620,
+  "match": true
+ },
+ "import_closure": {
+  "ok": true,
+  "missing": [],
+  "resolved": [
+   "build_ladder",
+   "iprotocol",
+   "ladder_score",
+   "loop",
+   "pivot_modal_lib",
+   "pivot_stage_eval",
+   "r2_second_pass",
+   "regress",
+   "report",
+   "run_eval",
+   "scorer",
+   "second_pass",
+   "solver_r1",
+   "thinking",
+   "tools",
+   "toy",
+   "toy_scaled",
+   "verifiers"
+  ]
+ },
+ "stage_twin": {
+  "ok": true,
+  "adapter_ok": 30,
+  "base_finished": 0,
+  "finish_gain_pp": 100.0,
+  "verdict_finish_plus_15pp": true
+ }
+}

@@ -1,0 +1,31 @@
+# CPU only, box, 2026-12-09T23:40Z. Inputs: private-bucket artifacts downloaded to /workspace/eff_work/main (samples c0-c3, eff_groups.jsonl rendered by the train job, eff_groups_meta.jsonl) and the A2 groups in round2/pivot/grpo_a2/out/groups.
+
+## python tokcheck.py
+EOS 200006 <|content_model_end_sampling|> END_MESSAGE 200010
+A2 rendered completions 394 last-token ids [(200006, 394)] names [('<|content_model_end_sampling|>', 394)] ends_with_EOS200006 394 max len 4055
+  example tail '\noutput: y0\ncomponents: L1.0, L2.0\nfunction: f1 AND f4\nablation_effect: 1.7<|end_message|><|content_model_end_sampling|>' [13, 22, 200010, 200006] ['.', '7', '<|end_message|>', '<|content_model_end_sampling|>']
+EFF rendered completions 5519 last-token ids [(200006, 5519)] names [('<|content_model_end_sampling|>', 5519)] ends_with_EOS200006 5519 max len 4096
+  example tail '\noutput: y2\ncomponents: L1.1, L2.0\nfunction: f4 AND f7\nablation_effect: 1.6<|end_message|><|content_model_end_sampling|>' [13, 21, 200010, 200006] ['.', '6', '<|end_message|>', '<|content_model_end_sampling|>']
+
+## python tokcheck2.py
+A2 (600-seed run, 106 mixed groups kept) n 394 last-token [(200006, 394)] len>cap 0 len==cap 0 EOS inside body 0 mean len 2047 median 1948.0 max 4055
+EFF main (all 8480 rows) n 30962 last-token [(200006, 30962)] len>cap 0 len==cap 5 EOS inside body 0 mean len 2014 median 1883.0 max 4096
+
+## python tmpl.py
+raw keys ['completions', 'prompt', 'reasoning_effort', 'rewards']
+raw completion type list [{"role": "assistant", "content": "CLAIM\noutput: y2\ncomponents: L1.1, L2.0\nfunction: f4 AND f7\nablation_effect: 1.6", "reasoning_content": "We need answer based on evidence. Need infer. Let's reason.\n\nAblation y2 drops: L1.1 zeroing drops y2=1.6; L2.0 ze ... n effect y2 drop 1.6 (L1.1/L2.0 both 1.6). If zero all components, likely drops 1.6.\n\nEnsure not include L1.0 though correlated same inputs zeroing changes nothing -> exclude. Function f4 AND f7."}]
+raw prompt roles ['user']
+raw extra keys {'reasoning_effort': 'minimal'}
+template-rendered completion tail '2\ncomponents: L1.1, L2.0\nfunction: f4 AND f7\nablation_effect: 1.6<|end_message|><|content_model_end_sampling|>'
+equals stored rendered completion: True | stored tail '2\ncomponents: L1.1, L2.0\nfunction: f4 AND f7\nablation_effect: 1.6<|end_message|><|content_model_end_sampling|>'
+ids tail [21, 200010, 200006] ['6', '<|end_message|>', '<|content_model_end_sampling|>']
+
+## python eqcheck.py
+completions 30962 rendered ends with EOS 30962 rendered minus EOS == sampled text exactly 30932
+('pv-L3-mid-342197', 1, "'del|><|content_text|>CLAIM\\noutput: y1\\ncomponents: L1.1, L2.0\\nfunction: f6 AND NOT f7\\nablation_effect: 1.4<|end_message|>'", "'T.\\n<|end_message|><|message_model|><|content_text|>CLAIM\\noutput: y1\\ncomponents: L1.1, L2.0\\nfunction: f6 AND NOT f7\\nablation_effect: 1.4<|end_message|>'")
+('pv-L3-full-342283', 3, "'ge_model|><|content_text|>CLAIM\\noutput: y2\\ncomponents: L1.3, L2.0\\nfunction: f1 OR f3\\nablation_effect: 6.0<|end_message|>'", "'f3. y2.\\n<|end_message|><|message_model|><|content_text|>CLAIM\\noutput: y2\\ncomponents: L1.3, L2.0\\nfunction: f1 OR f3\\nablation_effect: 6.0<|end_message|>'")
+('pv-L3-full-342933', 3, "'e_model|><|content_text|>CLAIM\\noutput: y2\\ncomponents: L1.0, L2.7\\nfunction: f0 AND f7\\nablation_effect: 1.5<|end_message|>'", "'ND f7. <|end_message|><|message_model|><|content_text|>CLAIM\\noutput: y2\\ncomponents: L1.0, L2.7\\nfunction: f0 AND f7\\nablation_effect: 1.5<|end_message|>'")
+
+## python sampend.py
+EFF sampler (c0, first 6000 rollouts) n 6001 {('stop', 200010): 5353, ('finish=length', '-'): 648} with 200006 anywhere in sampled text 0
+A2 sampler (samples_all) n 4800 {('stop', 200010): 4280, ('finish=length', '-'): 520} with 200006 anywhere in sampled text 0

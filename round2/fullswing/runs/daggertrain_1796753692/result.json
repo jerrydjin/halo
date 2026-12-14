@@ -1,0 +1,164 @@
+{
+ "launch": 1796753692.949528,
+ "run_dir": "/mnt/halo/fullswing/train_1796753692",
+ "init": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+ "init_mode": "peft_model",
+ "config": "/workspace/round2/fullswing/configs/fullswing-dagger-from-ckpt50.yaml",
+ "rc": 0,
+ "init_sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+ "data": {
+  "path": "/workspace/fsw_data/dagger_rows.jsonl",
+  "present": true,
+  "sha256": "ec93ab1d081169d1cff7ca4517f0269fcdee55d4c1c7f7242ecd08b9c1d88ee1",
+  "rows": 337,
+  "ok": true
+ },
+ "argv": [
+  "/usr/bin/python",
+  "/workspace/round2/fullswing/fsw_sft.py",
+  "/workspace/round2/fullswing/configs/fullswing-dagger-from-ckpt50.yaml",
+  "--init-adapter",
+  "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "--init-mode",
+  "peft_model"
+ ],
+ "tripped": false,
+ "elapsed_s": 247.5,
+ "est_spend_usd": 0.4099,
+ "trip_s": 809.7,
+ "steps_done": 8,
+ "per_step_loss": [
+  {
+   "step": 1,
+   "loss": 0.8676342964172363
+  },
+  {
+   "step": 2,
+   "loss": 0.6927030086517334
+  },
+  {
+   "step": 3,
+   "loss": 0.6792101860046387
+  },
+  {
+   "step": 4,
+   "loss": 0.6299729347229004
+  },
+  {
+   "step": 5,
+   "loss": 0.6463394165039062
+  },
+  {
+   "step": 6,
+   "loss": 0.6330954432487488
+  },
+  {
+   "step": 7,
+   "loss": 0.5781683921813965
+  },
+  {
+   "step": 8,
+   "loss": 0.6253869533538818
+  }
+ ],
+ "s_per_step_mean": 23.82,
+ "s_per_step_mean_after_first": 21.64,
+ "peak_gib": 84.228,
+ "train_loss": 0.6690638288855553,
+ "loss_lines": [
+  "{'loss': '0.8676', 'grad_norm': '0.8937', 'learning_rate': '0', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 14750, 'num_attended_tokens_seen': '5.714e+04', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.1356'}",
+  "{'loss': '0.6927', 'grad_norm': '0.7393', 'learning_rate': '5e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 26541, 'num_attended_tokens_seen': '1.202e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.2712'}",
+  "{'loss': '0.6792', 'grad_norm': '0.7095', 'learning_rate': '4.752e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 43542, 'num_attended_tokens_seen': '1.85e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.4068'}",
+  "{'loss': '0.63', 'grad_norm': '0.8321', 'learning_rate': '4.059e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 59509, 'num_attended_tokens_seen': '2.483e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.5424'}",
+  "{'loss': '0.6463', 'grad_norm': '0.6744', 'learning_rate': '3.056e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 77765, 'num_attended_tokens_seen': '3.133e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.678'}",
+  "{'loss': '0.6331', 'grad_norm': '0.6774', 'learning_rate': '1.944e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 92448, 'num_attended_tokens_seen': '3.786e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.8136'}",
+  "{'loss': '0.5782', 'grad_norm': '0.7429', 'learning_rate': '9.413e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 111743, 'num_attended_tokens_seen': '4.43e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '0.9492'}",
+  "{'loss': '0.6254', 'grad_norm': '1.305', 'learning_rate': '2.476e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 116146, 'num_attended_tokens_seen': '4.674e+05', 'entropy': '12.21', 'mean_token_accuracy': '0', 'epoch': '1'}"
+ ],
+ "gate_lines": [],
+ "init_json": {
+  "mode": "peft_model",
+  "dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "expect_lora": [
+   16,
+   32
+  ],
+  "sft_script": "/workspace/scripts/training/sft.py",
+  "target_modules_matched": 120,
+  "file_lora_B": {
+   "n_lora_B": 120,
+   "sha16": "280907f7f06ac373",
+   "abs_sum": 1267.076570034027
+  },
+  "key_load": {
+   "unexpected_lora_keys": 0,
+   "missing_lora_keys": 0,
+   "file_tensors": 240,
+   "live_lora_params": 240,
+   "unexpected_head": [],
+   "missing_head": []
+  },
+  "trainable_params": 7716864,
+  "live_lora_B_before_step1": {
+   "n_lora_B": 120,
+   "sha16": "280907f7f06ac373",
+   "abs_sum": 1267.076570034027
+  },
+  "accepts_peft_model_without_config": true
+ },
+ "adapter_dir": "/mnt/halo/checkpoints/interp-fullswing-dagger-lora/checkpoint-8",
+ "adapter_sha256": "9150fb22dfe57e6dceb276ae35809b87bcda5d90295cf31b85cf5ef654af607b",
+ "adapter_config": {
+  "r": 16,
+  "lora_alpha": 32,
+  "target_modules": ".*language_model\\.layers\\.\\d+\\.self_attn\\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\\.linear"
+ },
+ "lora_B": {
+  "new": {
+   "n_lora_B": 120,
+   "sha16": "cbc5c1209fe00756",
+   "abs_sum": 1320.5139100551605
+  },
+  "init": {
+   "n_lora_B": 120,
+   "sha16": "280907f7f06ac373",
+   "abs_sum": 1267.076570034027
+  },
+  "changed": true
+ },
+ "gate_abort": false,
+ "trained_ok": true,
+ "wall_s": 277.8,
+ "logprob_check": {
+  "per_completion": [
+   {
+    "seed": 610013,
+    "turn": 0,
+    "completion_tokens": 392,
+    "how": "full_render_suffix",
+    "new": -0.616809606552124,
+    "off": -0.7585594058036804,
+    "ckpt50": -0.732943594455719
+   },
+   {
+    "seed": 610013,
+    "turn": 4,
+    "completion_tokens": 372,
+    "how": "full_render_suffix",
+    "new": -1.0168216228485107,
+    "off": -1.0341235399246216,
+    "ckpt50": -1.011742115020752
+   }
+  ],
+  "mean": {
+   "new": -0.8168156147003174,
+   "off": -0.896341472864151,
+   "ckpt50": -0.8723428547382355
+  },
+  "abs_new_minus_off": 0.07952585816383362,
+  "abs_new_minus_ckpt50": 0.05552724003791809,
+  "adapter_effect_ok": true,
+  "secs": 28.1
+ },
+ "adapter_effect_ok": true
+}

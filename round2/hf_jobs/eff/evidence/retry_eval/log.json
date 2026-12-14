@@ -1,0 +1,117 @@
+{
+ "protocol": {
+  "base": "thinkingmachines/Inkling-2-Mini",
+  "rev": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+  "arms": {
+   "ckpt50": "/bucket/adapter/ckpt50",
+   "c20": "/bucket/out/eff/eff-retry-train_6b19f6ae27757469b970f865/ckpt/checkpoint-20",
+   "c40": "/bucket/out/eff/eff-retry-train_6b19f6ae27757469b970f865/ckpt/checkpoint-40",
+   "c60": "/bucket/out/eff/eff-retry-train_6b19f6ae27757469b970f865/ckpt/checkpoint-60"
+  },
+  "ref": "ckpt50",
+  "seeds": "430000-430029",
+  "job_index": 5,
+  "cap": 2048,
+  "sampling": {
+   "temperature": 1.0,
+   "top_p": 1.0,
+   "max_new_tokens": 2048,
+   "chat_template_kwargs": {
+    "reasoning_effort": 0.1
+   }
+  },
+  "chunks": [
+   30
+  ],
+  "mode": "retry30",
+  "prereg": "round2/PREREG_EFFICIENCY_SHOT_20261209T1635Z.md"
+ },
+ "load_s": 41.1,
+ "chunks": [
+  {
+   "chunk": 0,
+   "arm": "ckpt50",
+   "seed": 5100,
+   "n": 30,
+   "secs": 465.0,
+   "finished": 18
+  },
+  {
+   "chunk": 0,
+   "arm": "c20",
+   "seed": 5100,
+   "n": 30,
+   "secs": 462.3,
+   "finished": 13
+  },
+  {
+   "chunk": 0,
+   "arm": "c40",
+   "seed": 5100,
+   "n": 30,
+   "secs": 463.0,
+   "finished": 18
+  },
+  {
+   "chunk": 0,
+   "arm": "c60",
+   "seed": 5100,
+   "n": 30,
+   "secs": 466.0,
+   "finished": 15
+  }
+ ],
+ "early_stop_checks": [
+  {
+   "arm": "c20",
+   "guard": {
+    "checks": {
+     "cwf": true,
+     "success_floor": true,
+     "empty_le_10pct": true,
+     "median_finished_len_ge_300": true
+    },
+    "trip_stop": false,
+    "pass": true,
+    "cwf": 0.7692,
+    "ref_cwf": 0.6111,
+    "success": 10,
+    "n": 30
+   }
+  },
+  {
+   "arm": "c40",
+   "guard": {
+    "checks": {
+     "cwf": true,
+     "success_floor": true,
+     "empty_le_10pct": true,
+     "median_finished_len_ge_300": true
+    },
+    "trip_stop": false,
+    "pass": true,
+    "cwf": 0.7778,
+    "ref_cwf": 0.6111,
+    "success": 14,
+    "n": 30
+   }
+  },
+  {
+   "arm": "c60",
+   "guard": {
+    "checks": {
+     "cwf": true,
+     "success_floor": true,
+     "empty_le_10pct": true,
+     "median_finished_len_ge_300": true
+    },
+    "trip_stop": false,
+    "pass": true,
+    "cwf": 0.7333,
+    "ref_cwf": 0.6111,
+    "success": 11,
+    "n": 30
+   }
+  }
+ ]
+}

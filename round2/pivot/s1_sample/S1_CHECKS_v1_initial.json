@@ -1,0 +1,130 @@
+{
+ "sft_path": "../../proof/real/pivot/s1_sample/sample/filtered/sft_pivot.jsonl",
+ "sft_sha256": "4628b8562c034eee6cae9d9970b803c5b2628c6cea7c4e94adfab30397c9c315",
+ "leak": {
+  "eval_corpus_prompts": 1162,
+  "sft_rows": 426,
+  "sft_user_messages": 666,
+  "exact_prompt_collisions": 0,
+  "exact_examples": [],
+  "full_first_turn_template_matches_by_design": 120,
+  "target_exact_hash_collisions": 0,
+  "target_struct_hash_collisions": 0,
+  "distinct_row_seeds": 330,
+  "boilerplate_lines_removed": 44,
+  "rows_with_any_8gram_overlap_with_union": 306,
+  "best_single_eval_prompt_overlap_fraction": {
+   "max": 0.5843,
+   "median": 0.2558,
+   "near_dup_threshold": 0.5,
+   "near_duplicate_rows": [
+    [
+     "pv-L2-mid-300282",
+     0.505,
+     "ladder:L2-mid-20027"
+    ],
+    [
+     "pv-L2-mid-300402",
+     0.506,
+     "L2-mid:20021"
+    ],
+    [
+     "pv-L2-mid-300521",
+     0.584,
+     "L3-mid:20022"
+    ]
+   ],
+   "n_near_duplicates": 3
+  },
+  "rows_with_long_line_overlap_info_only": 305,
+  "ngram_examples": [
+   [
+    "pv-L2-mid-300001",
+    73,
+    98
+   ],
+   [
+    "pv-L2-mid-300002",
+    61,
+    98
+   ],
+   [
+    "pv-L2-full-300003",
+    215,
+    255
+   ],
+   [
+    "pv-L2-full-300004",
+    131,
+    215
+   ],
+   [
+    "pv-L1-full-300006",
+    20,
+    58
+   ]
+  ],
+  "line_examples": [
+   [
+    "pv-L2-mid-300001",
+    2,
+    "L2.1: mean activation 0.0, fires on 0.00 of inputs, zeroing it drops y0=0.0 y1=0"
+   ],
+   [
+    "pv-L2-mid-300002",
+    2,
+    "L1.2: mean activation 0.9, fires on 0.25 of inputs, zeroing it drops y0=0.0 y1=0"
+   ],
+   [
+    "pv-L2-full-300003",
+    8,
+    "L1.4: mean activation 0.0, fires on 0.03 of inputs, zeroing it drops y0=0.0 y1=-"
+   ],
+   [
+    "pv-L2-full-300004",
+    4,
+    "L1.2: mean activation 2.6, fires on 0.75 of inputs, zeroing it drops y0=0.0 y1=0"
+   ],
+   [
+    "pv-L1-full-300006",
+    2,
+    "One of its first-layer neurons, L1.5 (ReLU), was run on 16 inputs. Its activatio"
+   ]
+  ],
+  "pass": false
+ },
+ "split": {
+  "distinct_row_seeds": 330,
+  "min_seed": 300001,
+  "all_ge_300000": true,
+  "seeds_not_in_preregistered_pools": [],
+  "seeds_per_pool": {
+   "probe": 16,
+   "main": 290,
+   "probe_full": 3,
+   "main_full": 21
+  },
+  "intersections_with_known_project_seed_sets": {},
+  "known_sets_checked": [
+   "FILE:interp/gt_heldout.json",
+   "FILE:interp/gt_mock.json",
+   "FILE:interp/gt_real.json",
+   "FILE:interp/targets_heldout.json",
+   "FILE:interp/targets_mock.json",
+   "FILE:interp/targets_real.json",
+   "FILE:ladder/items.json",
+   "FILE:round2/r2_seeds.json",
+   "FILE:sft/train_seeds.json",
+   "FILE:sft/train_seeds_r1.json",
+   "FROZEN_7700_7735",
+   "HELDOUT_20000_20099",
+   "LADDER_20000_20029",
+   "PILOT_200000_200799",
+   "R1_TRAIN_100000_100699"
+  ],
+  "heldout_seed_intersection": [],
+  "frozen_seed_intersection": [],
+  "pass": true
+ },
+ "pass": false
+}

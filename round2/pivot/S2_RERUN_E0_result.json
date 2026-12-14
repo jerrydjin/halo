@@ -1,0 +1,48 @@
+{
+ "kind": "e0",
+ "boot_s_since_launch": 10.4,
+ "passes": [
+  {
+   "arm": "adapter",
+   "seed": 0,
+   "chunks": [
+    {
+     "chunk": 0,
+     "n": 30,
+     "max_len": 1800,
+     "secs": 497.7,
+     "finished": 10
+    }
+   ],
+   "since_launch": 543.9
+  }
+ ],
+ "load_done_since_launch": 45.7,
+ "adapter": "/mnt/halo/checkpoints/interp-pivot-mini-lora/checkpoint-42",
+ "summary": {
+  "adapter": {
+   "n": 30,
+   "finished": 10,
+   "ok": 6,
+   "finish_rate": 0.3333,
+   "ok_rate": 0.2,
+   "ok_given_finished": [
+    6,
+    10
+   ],
+   "median_tokens_finished": 1774,
+   "per_seed_finished": [
+    10
+   ],
+   "per_seed_ok": [
+    6
+   ],
+   "wilson_finish": [
+    0.192,
+    0.512
+   ]
+  }
+ },
+ "done": true,
+ "since_launch_s": 544.4
+}

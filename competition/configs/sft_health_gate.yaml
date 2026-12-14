@@ -1,0 +1,8 @@
+# Fail-fast checks after the first optimizer steps of LoRA SFT (see competition/interp_env/sft_health_gate.py).
+# Defaults derived from the round-1 Mini run on 1xH200 (packing 8192, batch 1, accum 16):
+#   47.6 s/step mean over 52 steps (sft_wall 2474 s); smoke peak alloc 50.9 GiB.
+# A failing check aborts training and, on Modal, runs `modal app stop --yes` so the rest of the job is not billed.
+check_after_steps: 3          # allowed range 3..5
+max_seconds_per_step: 72.0    # 47.6 * 1.5 = 71.4, rounded up
+max_peak_mem_gib: 64.0        # 50.9 * 1.25 = 63.625, rounded up
+max_loss_increase: 0.0        # last loss must be strictly below the first logged loss

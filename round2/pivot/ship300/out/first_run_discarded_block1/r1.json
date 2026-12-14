@@ -1,0 +1,115 @@
+{
+ "kind": "ship300_1",
+ "boot_s_since_launch": 64.5,
+ "arms": [
+  [
+   "ckpt50",
+   "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50"
+  ],
+  [
+   "a2_s40",
+   "/mnt/halo/checkpoints/interp-pivot-fs-grpo_a2-lora/checkpoint-40"
+  ]
+ ],
+ "temperature": 1.0,
+ "max_b": 34,
+ "seed_base": 100,
+ "n_items": 100,
+ "fingerprints": {
+  "ckpt50": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+   "peft_name": "default",
+   "file_lora_B_abs_sum": 1267.0765697396055,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1267.0765690803528,
+   "live_lora_B_tensors": 120
+  },
+  "a2_s40": {
+   "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-grpo_a2-lora/checkpoint-40",
+   "peft_name": "a2_s40",
+   "file_lora_B_abs_sum": 1286.9145927622794,
+   "file_lora_B_tensors": 120,
+   "live_lora_B_abs_sum": 1286.9145982265472,
+   "live_lora_B_tensors": 120
+  }
+ },
+ "chunks": [
+  {
+   "chunk": 0,
+   "arm": "ckpt50",
+   "n": 34,
+   "max_len": 1784,
+   "secs": 574.7,
+   "finished": 22,
+   "time_cut": 0,
+   "since_launch": 697.6
+  },
+  {
+   "chunk": 0,
+   "arm": "a2_s40",
+   "n": 34,
+   "max_len": 1784,
+   "secs": 581.9,
+   "finished": 27,
+   "time_cut": 0,
+   "since_launch": 1281.0
+  },
+  {
+   "chunk": 1,
+   "arm": "ckpt50",
+   "n": 34,
+   "max_len": 1787,
+   "secs": 571.7,
+   "finished": 14,
+   "time_cut": 0,
+   "since_launch": 1854.7
+  },
+  {
+   "chunk": 1,
+   "arm": "a2_s40",
+   "n": 34,
+   "max_len": 1787,
+   "secs": 577.6,
+   "finished": 16,
+   "time_cut": 0,
+   "since_launch": 2433.7
+  },
+  {
+   "chunk": 2,
+   "arm": "ckpt50",
+   "n": 32,
+   "max_len": 1794,
+   "secs": 572.8,
+   "finished": 14,
+   "time_cut": 0,
+   "since_launch": 3008.0
+  },
+  {
+   "chunk": 2,
+   "arm": "a2_s40",
+   "n": 32,
+   "max_len": 1794,
+   "secs": 263.8,
+   "finished": 2,
+   "time_cut": 30,
+   "since_launch": 3273.4
+  }
+ ],
+ "done": true,
+ "load_done_since_launch": 121.4,
+ "plan": [
+  {
+   "n": 34,
+   "max_len": 1784
+  },
+  {
+   "n": 34,
+   "max_len": 1787
+  },
+  {
+   "n": 32,
+   "max_len": 1794
+  }
+ ],
+ "since_launch_s": 3276.2
+}

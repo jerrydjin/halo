@@ -1,0 +1,154 @@
+{
+ "samples": "out/sample/samples.jsonl",
+ "samples_sha256": "9c93409e80e3a79c46afef1cf694f255cb9256507def6336f60a50c144ad2ce7",
+ "n_records": 4000,
+ "n_groups_kept": 471,
+ "kept_by_stratum": {
+  "L1-full": 140,
+  "L3-mini": 92,
+  "L3-mid": 88,
+  "L3-full": 151
+ },
+ "group_mix": {
+  "per_stratum": {
+   "L3-full": {
+    "groups": 356,
+    "samples": 1424,
+    "accepted": 586,
+    "truncated": 686,
+    "all_right": 77,
+    "mixed": 151,
+    "all_wrong": 128
+   },
+   "L1-full": {
+    "groups": 252,
+    "samples": 1008,
+    "accepted": 556,
+    "truncated": 442,
+    "all_wrong": 43,
+    "mixed": 140,
+    "all_right": 69
+   },
+   "L3-mini": {
+    "groups": 196,
+    "samples": 784,
+    "accepted": 365,
+    "truncated": 376,
+    "mixed": 92,
+    "all_right": 54,
+    "all_wrong": 50
+   },
+   "L3-mid": {
+    "groups": 196,
+    "samples": 784,
+    "accepted": 293,
+    "truncated": 431,
+    "mixed": 88,
+    "all_wrong": 74,
+    "all_right": 34
+   }
+  },
+  "per_stratum_pct": {
+   "L3-full": {
+    "all_wrong": [
+     128,
+     36.0
+    ],
+    "mixed": [
+     151,
+     42.4
+    ],
+    "all_right": [
+     77,
+     21.6
+    ]
+   },
+   "L1-full": {
+    "all_wrong": [
+     43,
+     17.1
+    ],
+    "mixed": [
+     140,
+     55.6
+    ],
+    "all_right": [
+     69,
+     27.4
+    ]
+   },
+   "L3-mini": {
+    "all_wrong": [
+     50,
+     25.5
+    ],
+    "mixed": [
+     92,
+     46.9
+    ],
+    "all_right": [
+     54,
+     27.6
+    ]
+   },
+   "L3-mid": {
+    "all_wrong": [
+     74,
+     37.8
+    ],
+    "mixed": [
+     88,
+     44.9
+    ],
+    "all_right": [
+     34,
+     17.3
+    ]
+   }
+  },
+  "total": {
+   "groups": 1000,
+   "samples": 4000,
+   "accepted": 1800,
+   "truncated": 1935,
+   "all_right": 234,
+   "mixed": 471,
+   "all_wrong": 295
+  },
+  "total_pct": {
+   "all_wrong": [
+    295,
+    29.5
+   ],
+   "mixed": [
+    471,
+    47.1
+   ],
+   "all_right": [
+    234,
+    23.4
+   ]
+  },
+  "mixed_fraction": 0.471
+ },
+ "reward": "0 if not (finished by EOS within 2048 and frozen scorer ok) else 1 + 0.10*b (round-1 grpo_reward.group_rewards)",
+ "reward_mean": 0.4815,
+ "seeds": {
+  "min": 330002,
+  "max": 330998,
+  "n": 471
+ },
+ "prerendered": {
+  "path": "out/groups/r2_groups.jsonl",
+  "sha256": "be39c6c93b9ae2cf50fcf3397c2311b0d6812784e9f0a373a30d5e9bcf0615e1",
+  "rows": 471,
+  "equivalence_check_ok": true,
+  "prompt_tokens": {
+   "n": 471,
+   "min": 339,
+   "median": 1085,
+   "max": 1797,
+   "mean": 998.229
+  }
+ }
+}

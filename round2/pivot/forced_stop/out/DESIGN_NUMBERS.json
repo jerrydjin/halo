@@ -1,0 +1,614 @@
+{
+ "answer_formation_in_truncated_traces_P2": {
+  "400": {
+   "all": "0/1504 (0.0%)",
+   "L3-full": "0/694 (0.0%)",
+   "L3-mid": "0/394 (0.0%)",
+   "L3-mini": "0/416 (0.0%)"
+  },
+  "600": {
+   "all": "8/1504 (0.5%)",
+   "L3-full": "4/694 (0.6%)",
+   "L3-mid": "3/394 (0.8%)",
+   "L3-mini": "1/416 (0.2%)"
+  },
+  "800": {
+   "all": "43/1504 (2.9%)",
+   "L3-full": "28/694 (4.0%)",
+   "L3-mid": "10/394 (2.5%)",
+   "L3-mini": "5/416 (1.2%)"
+  },
+  "1000": {
+   "all": "68/1504 (4.5%)",
+   "L3-full": "45/694 (6.5%)",
+   "L3-mid": "15/394 (3.8%)",
+   "L3-mini": "8/416 (1.9%)"
+  },
+  "1200": {
+   "all": "110/1504 (7.3%)",
+   "L3-full": "62/694 (8.9%)",
+   "L3-mid": "26/394 (6.6%)",
+   "L3-mini": "22/416 (5.3%)"
+  },
+  "1400": {
+   "all": "167/1504 (11.1%)",
+   "L3-full": "85/694 (12.2%)",
+   "L3-mid": "41/394 (10.4%)",
+   "L3-mini": "41/416 (9.9%)"
+  },
+  "1600": {
+   "all": "261/1504 (17.4%)",
+   "L3-full": "127/694 (18.3%)",
+   "L3-mid": "64/394 (16.2%)",
+   "L3-mini": "70/416 (16.8%)"
+  },
+  "1800": {
+   "all": "364/1504 (24.2%)",
+   "L3-full": "172/694 (24.8%)",
+   "L3-mid": "86/394 (21.8%)",
+   "L3-mini": "106/416 (25.5%)"
+  },
+  "2046": {
+   "all": "513/1504 (34.1%)",
+   "L3-full": "227/694 (32.7%)",
+   "L3-mid": "132/394 (33.5%)",
+   "L3-mini": "154/416 (37.0%)"
+  }
+ },
+ "yield": {
+  "all_L3_tiers_sentence_snapped": {
+   "cuts": 3826,
+   "traces": 1475,
+   "items": 481,
+   "P2_true_cuts": 326,
+   "scenarios": {
+    "low": {
+     "p_correct_forced_sample(P2-true, P2-false)": [
+      0.5,
+      0.01
+     ],
+     "expected_correct_samples": 792,
+     "cuts_with_>=1_correct_(B groups non-degenerate)": 444,
+     "A_groups_non_degenerate": 423,
+     "SFT_rows_relaxed(1 per cut)": 444,
+     "SFT_rows_strict(prefix has no second pass)": 282,
+     "SFT_rows_strict_capped_2_per_item_(approx)": 220,
+     "items_with_>=1_correct_cut": 222
+    },
+    "mid": {
+     "p_correct_forced_sample(P2-true, P2-false)": [
+      0.9,
+      0.05
+     ],
+     "expected_correct_samples": 1874,
+     "cuts_with_>=1_correct_(B groups non-degenerate)": 975,
+     "A_groups_non_degenerate": 761,
+     "SFT_rows_relaxed(1 per cut)": 975,
+     "SFT_rows_strict(prefix has no second pass)": 601,
+     "SFT_rows_strict_capped_2_per_item_(approx)": 495,
+     "items_with_>=1_correct_cut": 402
+    },
+    "high": {
+     "p_correct_forced_sample(P2-true, P2-false)": [
+      0.99,
+      0.15
+     ],
+     "expected_correct_samples": 3391,
+     "cuts_with_>=1_correct_(B groups non-degenerate)": 1999,
+     "A_groups_non_degenerate": 1684,
+     "SFT_rows_relaxed(1 per cut)": 1999,
+     "SFT_rows_strict(prefix has no second pass)": 1214,
+     "SFT_rows_strict_capped_2_per_item_(approx)": 772,
+     "items_with_>=1_correct_cut": 471
+    }
+   }
+  },
+  "L3_full_only_sentence_snapped": {
+   "cuts": 1765,
+   "traces": 679,
+   "items": 223,
+   "P2_true_cuts": 181,
+   "scenarios": {
+    "low": {
+     "p_correct_forced_sample(P2-true, P2-false)": [
+      0.5,
+      0.01
+     ],
+     "expected_correct_samples": 425,
+     "cuts_with_>=1_correct_(B groups non-degenerate)": 232,
+     "A_groups_non_degenerate": 221,
+     "SFT_rows_relaxed(1 per cut)": 232,
+     "SFT_rows_strict(prefix has no second pass)": 143,
+     "SFT_rows_strict_capped_2_per_item_(approx)": 104,
+     "items_with_>=1_correct_cut": 105
+    },
+    "mid": {
+     "p_correct_forced_sample(P2-true, P2-false)": [
+      0.9,
+      0.05
+     ],
+     "expected_correct_samples": 968,
+     "cuts_with_>=1_correct_(B groups non-degenerate)": 475,
+     "A_groups_non_degenerate": 356,
+     "SFT_rows_relaxed(1 per cut)": 475,
+     "SFT_rows_strict(prefix has no second pass)": 276,
+     "SFT_rows_strict_capped_2_per_item_(approx)": 215,
+     "items_with_>=1_correct_cut": 186
+    },
+    "high": {
+     "p_correct_forced_sample(P2-true, P2-false)": [
+      0.99,
+      0.15
+     ],
+     "expected_correct_samples": 1667,
+     "cuts_with_>=1_correct_(B groups non-degenerate)": 938,
+     "A_groups_non_degenerate": 763,
+     "SFT_rows_relaxed(1 per cut)": 938,
+     "SFT_rows_strict(prefix has no second pass)": 527,
+     "SFT_rows_strict_capped_2_per_item_(approx)": 338,
+     "items_with_>=1_correct_cut": 218
+    }
+   }
+  },
+  "P2_true_cuts_by_nominal_all_kept": {
+   "1000": 68,
+   "1200": 108,
+   "1400": 166
+  },
+  "P2_true_traces_(any cut)": 166,
+  "L3_full_P2_true_cuts_by_nominal": {
+   "1000": 45,
+   "1200": 62,
+   "1400": 85
+  }
+ },
+ "S1_L3_full_item_stats": {
+  "items_with_4_samples": 248,
+  "finish_mean": 0.3004,
+  "success_mean": 0.2671,
+  "finish_item_sd(true, de-noised)": 0.303,
+  "success_item_sd(true)": 0.309,
+  "beta_finish": [
+   0.387,
+   0.901
+  ],
+  "beta_success": [
+   0.282,
+   0.773
+  ],
+  "temperature": 0.7,
+  "note": "S1 was T=0.7; the screen is T=1.0 so base rates will differ; see sensitivity"
+ },
+ "power_mcnemar": {
+  "model": "item latent p_i ~ Beta (method-of-moments from S1 L3-full per-item rates); adapter = logit-shift so the mean rises by delta; one independent sample per item per arm; exact McNemar (binomial on discordants), alpha 0.05",
+  "tables": {
+   "finish_rate(base~0.30)": {
+    "n=30": {
+     "+5pp": {
+      "one_sided": 0.064,
+      "two_sided": 0.036
+     },
+     "+10pp": {
+      "one_sided": 0.157,
+      "two_sided": 0.098
+     },
+     "+15pp": {
+      "one_sided": 0.313,
+      "two_sided": 0.218
+     },
+     "+20pp": {
+      "one_sided": 0.53,
+      "two_sided": 0.393
+     }
+    },
+    "n=50": {
+     "+5pp": {
+      "one_sided": 0.107,
+      "two_sided": 0.063
+     },
+     "+10pp": {
+      "one_sided": 0.295,
+      "two_sided": 0.198
+     },
+     "+15pp": {
+      "one_sided": 0.555,
+      "two_sided": 0.441
+     },
+     "+20pp": {
+      "one_sided": 0.799,
+      "two_sided": 0.694
+     }
+    },
+    "n=100": {
+     "+5pp": {
+      "one_sided": 0.207,
+      "two_sided": 0.114
+     },
+     "+10pp": {
+      "one_sided": 0.563,
+      "two_sided": 0.424
+     },
+     "+15pp": {
+      "one_sided": 0.876,
+      "two_sided": 0.781
+     },
+     "+20pp": {
+      "one_sided": 0.983,
+      "two_sided": 0.957
+     }
+    },
+    "n=150": {
+     "+5pp": {
+      "one_sided": 0.274,
+      "two_sided": 0.193
+     },
+     "+10pp": {
+      "one_sided": 0.73,
+      "two_sided": 0.637
+     },
+     "+15pp": {
+      "one_sided": 0.969,
+      "two_sided": 0.93
+     },
+     "+20pp": {
+      "one_sided": 0.999,
+      "two_sided": 0.996
+     }
+    },
+    "n=200": {
+     "+5pp": {
+      "one_sided": 0.352,
+      "two_sided": 0.25
+     },
+     "+10pp": {
+      "one_sided": 0.854,
+      "two_sided": 0.769
+     },
+     "+15pp": {
+      "one_sided": 0.992,
+      "two_sided": 0.984
+     },
+     "+20pp": {
+      "one_sided": 1.0,
+      "two_sided": 1.0
+     }
+    }
+   },
+   "success_rate(base~0.27)": {
+    "n=30": {
+     "+5pp": {
+      "one_sided": 0.06,
+      "two_sided": 0.034
+     },
+     "+10pp": {
+      "one_sided": 0.165,
+      "two_sided": 0.096
+     },
+     "+15pp": {
+      "one_sided": 0.34,
+      "two_sided": 0.241
+     },
+     "+20pp": {
+      "one_sided": 0.558,
+      "two_sided": 0.438
+     }
+    },
+    "n=50": {
+     "+5pp": {
+      "one_sided": 0.109,
+      "two_sided": 0.064
+     },
+     "+10pp": {
+      "one_sided": 0.331,
+      "two_sided": 0.225
+     },
+     "+15pp": {
+      "one_sided": 0.599,
+      "two_sided": 0.486
+     },
+     "+20pp": {
+      "one_sided": 0.849,
+      "two_sided": 0.744
+     }
+    },
+    "n=100": {
+     "+5pp": {
+      "one_sided": 0.231,
+      "two_sided": 0.131
+     },
+     "+10pp": {
+      "one_sided": 0.629,
+      "two_sided": 0.476
+     },
+     "+15pp": {
+      "one_sided": 0.901,
+      "two_sided": 0.841
+     },
+     "+20pp": {
+      "one_sided": 0.991,
+      "two_sided": 0.976
+     }
+    },
+    "n=150": {
+     "+5pp": {
+      "one_sided": 0.31,
+      "two_sided": 0.207
+     },
+     "+10pp": {
+      "one_sided": 0.788,
+      "two_sided": 0.677
+     },
+     "+15pp": {
+      "one_sided": 0.984,
+      "two_sided": 0.961
+     },
+     "+20pp": {
+      "one_sided": 1.0,
+      "two_sided": 0.999
+     }
+    },
+    "n=200": {
+     "+5pp": {
+      "one_sided": 0.401,
+      "two_sided": 0.292
+     },
+     "+10pp": {
+      "one_sided": 0.891,
+      "two_sided": 0.825
+     },
+     "+15pp": {
+      "one_sided": 0.997,
+      "two_sided": 0.992
+     },
+     "+20pp": {
+      "one_sided": 1.0,
+      "two_sided": 1.0
+     }
+    }
+   },
+   "type_I_error_n=100_finish_(delta=0)": {
+    "one_sided": 0.032,
+    "two_sided": 0.032
+   },
+   "n=100_finish_+15pp_mean_discordants(b: adapter-only wins, c: base-only wins)": [
+    21.5,
+    6.5
+   ]
+  },
+  "mde_80pct_one_sided": {
+   "finish": {
+    "n=30": "+28pp",
+    "n=50": "+20pp",
+    "n=100": "+14pp",
+    "n=150": "+11pp",
+    "n=200": "+10pp"
+   },
+   "success": {
+    "n=30": "+27pp",
+    "n=50": "+19pp",
+    "n=100": "+13pp",
+    "n=150": "+11pp",
+    "n=200": "+9pp"
+   }
+  },
+  "sensitivity_to_base_rate": {
+   "base_finish=0.2": {
+    "n=30": {
+     "+10pp": 0.172,
+     "+15pp": 0.345
+    },
+    "n=100": {
+     "+10pp": 0.642,
+     "+15pp": 0.928
+    },
+    "n=150": {
+     "+10pp": 0.821,
+     "+15pp": 0.986
+    }
+   },
+   "base_finish=0.45": {
+    "n=30": {
+     "+10pp": 0.151,
+     "+15pp": 0.3
+    },
+    "n=100": {
+     "+10pp": 0.536,
+     "+15pp": 0.846
+    },
+    "n=150": {
+     "+10pp": 0.683,
+     "+15pp": 0.948
+    }
+   }
+  }
+ },
+ "pricing_sampling": {
+  "full_all_tiers_snapped": {
+   "requests(n=4)": 3826,
+   "samples": 15304,
+   "traces": 1475,
+   "prompt_tokens_sum_per_request": 9459950,
+   "unique_prefill_tokens_best_case(full prefix sharing)": 2624499,
+   "expected": {
+    "prefill_tokens_computed": 4592873,
+    "prefill_rate_tok_s(ASSUMED; roofline for ~2B active params gives 30-40k)": 15000,
+    "decode_tok_s(S1 actual)": 4487,
+    "overhead_s(S1 actual 188)": 188,
+    "seconds": 631,
+    "usd": 1.033
+   },
+   "pessimistic_completion": {
+    "prefill_tokens_computed": 16554912,
+    "prefill_rate_tok_s(S1 observed max, demand-limited)": 4359,
+    "decode_tok_s(S0)": 3693,
+    "overhead_s": 325,
+    "seconds": 4289,
+    "usd": 6.206
+   }
+  },
+  "L3_full_only_snapped": {
+   "requests(n=4)": 1765,
+   "samples": 7060,
+   "traces": 679,
+   "prompt_tokens_sum_per_request": 5249761,
+   "unique_prefill_tokens_best_case(full prefix sharing)": 1322129,
+   "expected": {
+    "prefill_tokens_computed": 2313726,
+    "prefill_rate_tok_s(ASSUMED; roofline for ~2B active params gives 30-40k)": 15000,
+    "decode_tok_s(S1 actual)": 4487,
+    "overhead_s(S1 actual 188)": 188,
+    "seconds": 405,
+    "usd": 0.714
+   },
+   "pessimistic_completion": {
+    "prefill_tokens_computed": 9187082,
+    "prefill_rate_tok_s(S1 observed max, demand-limited)": 4359,
+    "decode_tok_s(S0)": 3693,
+    "overhead_s": 325,
+    "seconds": 2509,
+    "usd": 3.689
+   }
+  },
+  "pilot_(all L3-full P2-true cuts + 300 random other L3-full cuts)": {
+   "requests(n=4)": 481,
+   "samples": 1924,
+   "traces": 327,
+   "prompt_tokens_sum_per_request": 1438319,
+   "unique_prefill_tokens_best_case(full prefix sharing)": 749783,
+   "expected": {
+    "prefill_tokens_computed": 1312120,
+    "prefill_rate_tok_s(ASSUMED; roofline for ~2B active params gives 30-40k)": 15000,
+    "decode_tok_s(S1 actual)": 4487,
+    "overhead_s(S1 actual 188)": 188,
+    "seconds": 293,
+    "usd": 0.555
+   },
+   "pessimistic_completion": {
+    "prefill_tokens_computed": 2517058,
+    "prefill_rate_tok_s(S1 observed max, demand-limited)": 4359,
+    "decode_tok_s(S0)": 3693,
+    "overhead_s": 325,
+    "seconds": 923,
+    "usd": 1.447
+   }
+  },
+  "recommended_timeout_cap": {
+   "full": {
+    "timeout_s": 3000,
+    "usd": 4.38
+   },
+   "pilot": {
+    "timeout_s": 600,
+    "usd": 0.99
+   }
+  }
+ },
+ "pricing_training": {
+  "GRPO_arm": {
+   "steps": 50,
+   "s_per_step(actual, other worker's run: 9.6 s, 60.15 GiB)": 9.6,
+   "fixed_s(load+tokenize+save, ASSUMED 210)": 210,
+   "expected_s": 690,
+   "expected_usd": 1.117,
+   "timeout_cap_s": 1040,
+   "cap_usd": 1.612,
+   "note": "cap = the same 1,040 s timeout the existing GRPO launch uses; forced rows are ~3.05k tokens vs ~3.7k so 9.6 s/step is conservative"
+  },
+  "SFT_arm": {
+   "basis": "S2 actual 24.6 s/step on 8 x 8,192-token packs (65.5k tokens/step, 2.66k tok/s), ~60 s fixed; forced row = ~1.8k prompt + ~1.25k completion = ~3.05k tokens",
+   "by_rows": {
+    "150_rows_2_epochs": {
+     "tokens": 915000,
+     "steps(8x8192 packs)": 14,
+     "expected_s": 404,
+     "expected_usd": 0.713,
+     "cap_s(timeout=1.3x)": 526,
+     "cap_usd": 0.885
+    },
+    "300_rows_2_epochs": {
+     "tokens": 1830000,
+     "steps(8x8192 packs)": 28,
+     "expected_s": 749,
+     "expected_usd": 1.2,
+     "cap_s(timeout=1.3x)": 973,
+     "cap_usd": 1.518
+    },
+    "600_rows_2_epochs": {
+     "tokens": 3660000,
+     "steps(8x8192 packs)": 56,
+     "expected_s": 1438,
+     "expected_usd": 2.174,
+     "cap_s(timeout=1.3x)": 1869,
+     "cap_usd": 2.784
+    }
+   }
+  }
+ },
+ "pricing_screen": {
+  "fit": "sec/step = 0.175137 + 1.903e-05*(n/30)*(L+generated); adapter pass x1.063 (E0 actual chunk 497.7 s vs fit 468.3 s); every chunk runs the full 2,048 steps (65% of T=1.0 samples truncate)",
+  "plans": {
+   "harness_as_is_chunks_30_30_30_10": {
+    "base+1_adapter(s)": {
+     "expected_s": 3773,
+     "expected_usd": 5.48,
+     "timeout_s(1.15x, sized for full 2,048-token passes)": 4339,
+     "cap_usd": 6.28
+    },
+    "base+2_adapter(s)": {
+     "expected_s": 5687,
+     "expected_usd": 8.18,
+     "timeout_s(1.15x, sized for full 2,048-token passes)": 6540,
+     "cap_usd": 9.39
+    },
+    "base+3_adapter(s)": {
+     "expected_s": 7600,
+     "expected_usd": 10.89,
+     "timeout_s(1.15x, sized for full 2,048-token passes)": 8740,
+     "cap_usd": 12.5
+    },
+    "chunk_seconds_base(per chunk)": [
+     468,
+     468,
+     468,
+     395
+    ]
+   },
+   "max_batch_34_chunks_34_33_33(n*L^2<=140e6 holds: 34*1794^2=109M)": {
+    "base+1_adapter(s)": {
+     "expected_s": 3035,
+     "expected_usd": 4.43,
+     "timeout_s(1.15x, sized for full 2,048-token passes)": 3490,
+     "cap_usd": 5.08
+    },
+    "base+2_adapter(s)": {
+     "expected_s": 4568,
+     "expected_usd": 6.6,
+     "timeout_s(1.15x, sized for full 2,048-token passes)": 5253,
+     "cap_usd": 7.57
+    },
+    "base+3_adapter(s)": {
+     "expected_s": 6101,
+     "expected_usd": 8.77,
+     "timeout_s(1.15x, sized for full 2,048-token passes)": 7016,
+     "cap_usd": 10.06
+    },
+    "chunk_seconds_base(per chunk)": [
+     483,
+     479,
+     479
+    ]
+   }
+  },
+  "E0_dev_set_n30_greedy_per_adapter": {
+   "actual_usd": 0.776,
+   "actual_s": 544,
+   "cap_usd(prior worst)": 1.035,
+   "note": "adapter only; the base row (11/30) already exists"
+  },
+  "vLLM_alternative(UNVERIFIED)": {
+   "idea": "run base and adapter through vLLM (as S1 did) instead of HF generate: 200 samples x ~1.7k tokens = 0.34M tokens, about 2-3 min at the S1 rate of ~4.5k tok/s plus ~190 s startup",
+   "expected_usd": 0.62,
+   "caveats": "needs vLLM LoRA support for the inkling2_loop_text attention '.linear' targets (never tested), and differs from the preregistered HF/PEFT path used for E0/E1/E2"
+  }
+ }
+}

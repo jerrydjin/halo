@@ -1,0 +1,29 @@
+{
+ "arms": {
+  "cur": {
+   "n": 30,
+   "success": 0,
+   "finish": 6,
+   "incomplete": 24,
+   "missing": 0,
+   "cwf": 0.0
+  },
+  "new": {
+   "n": 30,
+   "success": 11,
+   "finish": 30,
+   "incomplete": 0,
+   "missing": 0,
+   "cwf": 0.36666666666666664
+  }
+ },
+ "items": {
+  "1_success_up": true,
+  "2_cwf_floor": true,
+  "3_finish_guard": true
+ },
+ "step_up": true,
+ "cwf_floor": 0.0,
+ "finish_floor": 3,
+ "stage": 1
+}

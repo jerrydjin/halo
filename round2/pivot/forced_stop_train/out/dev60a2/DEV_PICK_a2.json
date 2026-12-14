@@ -1,0 +1,145 @@
+{
+ "rule": "grpo_a2/PREREG_GRPO_A2.md section 5",
+ "rule_commit": "182f898c",
+ "table": {
+  "ckpt50": {
+   "n": 60,
+   "finished": 34,
+   "success": 23,
+   "cwf": 0.6765,
+   "median_finished_len": 1197.0,
+   "p90_finished_len": 1812.6,
+   "mean_tokens": 1610.6,
+   "empty_or_no_answer": 0
+  },
+  "a2_s20": {
+   "n": 60,
+   "finished": 32,
+   "success": 22,
+   "cwf": 0.6875,
+   "median_finished_len": 1129.5,
+   "p90_finished_len": 1923.3,
+   "mean_tokens": 1616.2,
+   "empty_or_no_answer": 0
+  },
+  "a2_s40": {
+   "n": 60,
+   "finished": 32,
+   "success": 25,
+   "cwf": 0.7812,
+   "median_finished_len": 1222.0,
+   "p90_finished_len": 1820.2,
+   "mean_tokens": 1630.3,
+   "empty_or_no_answer": 0
+  }
+ },
+ "cwf_exact": {
+  "ckpt50": "23/34",
+  "a2_s20": "11/16",
+  "a2_s40": "25/32"
+ },
+ "checks": {
+  "a2_s20": {
+   "1_strict_success_beat": false,
+   "2_cwf_ge_ckpt50": true,
+   "3a_cwf_ge_half_ckpt50": true,
+   "3b_success_ge_12": true,
+   "3c_no_answer_le_10pct": true,
+   "3d_median_finished_ge_300": true
+  },
+  "a2_s40": {
+   "1_strict_success_beat": true,
+   "2_cwf_ge_ckpt50": true,
+   "3a_cwf_ge_half_ckpt50": true,
+   "3b_success_ge_12": true,
+   "3c_no_answer_le_10pct": true,
+   "3d_median_finished_ge_300": true
+  }
+ },
+ "pass": {
+  "a2_s20": false,
+  "a2_s40": true
+ },
+ "passed": [
+  "a2_s40"
+ ],
+ "pick": "a2_s40",
+ "tie_break": null,
+ "verdict": "PICK",
+ "adapter_dir": "/mnt/halo/checkpoints/interp-pivot-fs-grpo_a2-lora/checkpoint-40",
+ "paired_vs_ckpt50": {
+  "a2_s20": {
+   "success": {
+    "both": 16,
+    "adapter_only_c": 6,
+    "base_only_b": 7,
+    "neither": 31,
+    "mcnemar_exact_p_two_sided": 1.0,
+    "diff_adapter_minus_base_pp": -1.67,
+    "paired_newcombe95_pp": [
+     -13.14,
+     9.88
+    ],
+    "unpaired_newcombe95_pp": [
+     -18.46,
+     15.26
+    ],
+    "one_sided_exact_p_new_better": 0.709473
+   },
+   "finish": {
+    "both": 27,
+    "adapter_only_c": 5,
+    "base_only_b": 7,
+    "neither": 21,
+    "mcnemar_exact_p_two_sided": 0.774414,
+    "diff_adapter_minus_base_pp": -3.33,
+    "paired_newcombe95_pp": [
+     -14.2,
+     7.71
+    ],
+    "unpaired_newcombe95_pp": [
+     -20.45,
+     14.07
+    ],
+    "one_sided_exact_p_new_better": 0.806152
+   }
+  },
+  "a2_s40": {
+   "success": {
+    "both": 19,
+    "adapter_only_c": 6,
+    "base_only_b": 4,
+    "neither": 31,
+    "mcnemar_exact_p_two_sided": 0.753906,
+    "diff_adapter_minus_base_pp": 3.33,
+    "paired_newcombe95_pp": [
+     -6.79,
+     13.32
+    ],
+    "unpaired_newcombe95_pp": [
+     -13.83,
+     20.23
+    ],
+    "one_sided_exact_p_new_better": 0.376953
+   },
+   "finish": {
+    "both": 30,
+    "adapter_only_c": 2,
+    "base_only_b": 4,
+    "neither": 24,
+    "mcnemar_exact_p_two_sided": 0.6875,
+    "diff_adapter_minus_base_pp": -3.33,
+    "paired_newcombe95_pp": [
+     -11.01,
+     4.46
+    ],
+    "unpaired_newcombe95_pp": [
+     -20.45,
+     14.07
+    ],
+    "one_sided_exact_p_new_better": 0.890625
+   }
+  }
+ },
+ "status": "DEV_RESULT_ONLY: confirmation needs the preregistered fresh-seed screen (400120-400319 block, first 100)"
+}

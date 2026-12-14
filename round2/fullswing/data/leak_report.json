@@ -1,0 +1,40 @@
+{
+ "n": 240,
+ "train_range": [
+  600000,
+  600242
+ ],
+ "skipped": 3,
+ "skipped_seeds": [
+  600065,
+  600162,
+  600170
+ ],
+ "reserved_ranges": [
+  [
+   7700,
+   7735
+  ],
+  [
+   20000,
+   20099
+  ],
+  [
+   400000,
+   400319
+  ],
+  [
+   500000,
+   510099
+  ]
+ ],
+ "reserved_targets": 10556,
+ "reserved_exact_hashes": 10556,
+ "reserved_struct_hashes": 10500,
+ "overlaps": {
+  "seed": 0,
+  "exact": 0,
+  "struct": 0
+ },
+ "pass": true
+}

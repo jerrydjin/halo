@@ -1,0 +1,65 @@
+BACKUP-PLATFORM PRICING  (3-seed eval E1/E2/E3). ZERO spend; nothing launched.  Written 5 Dec 2026 (Europe/London).
+
+Sources (list prices, fetched 5 Dec 2026):
+  Modal H200:        $0.001414/s  = $5.0904/h     (existing pivot pin, PIVOT_COST.txt)
+  Nebius H200:       $5.40/GPU-h, billed per second
+                     https://docs.nebius.com/compute/resources/pricing
+                     https://nebius.com/prices
+  Nebius H100:       $4.50/GPU-h, eu-north1 only (same URLs)
+  Baseten H200:      $0.12500/min = $7.50/h, partial minutes round up
+                     https://docs.baseten.co/deployment/resources
+                     https://docs.baseten.co/organization/billing
+  Baseten H100:      $0.10833/min = $6.50/h
+                     https://www.baseten.co/pricing/
+  Baseten training is metered the same as serving, from the moment the
+  workload comes up until it completes or is cancelled. Image *pulls* are
+  not billed; Baseten *image builds* are. Scheduling before the workload
+  starts is not billed. A workspace budget does NOT stop training jobs.
+
+Wall times are the Modal cost-model figures in round2/pivot/PIVOT_COST.txt
+(measured ladder-2048 chunks, R1 billed E3). Hardware pin is H200, same as Modal.
+
+====================================================================================================
+1. PER-STAGE EXPECTED AND CAP  (one H200)
+====================================================================================================
+stage   wall (expected)     Modal expected / cap      Nebius expected / cap     Baseten expected / cap
+E1      2596 s (6 L3 passes)   $3.67 / $4.28            $3.89 / $4.50             $5.50 / $6.38
+E2      6 FULL passes          $11.49 / $28.21          $12.19 / $29.70           $17.25 / $42.00
+        (3x base 1182 s +
+         3x adapter 1527 s)
+E3      291 s billed           $0.41 / $0.41            $0.44 / $0.45             $0.63 / $0.75
+                                      (R1 measured)
+E1+E2+E3                       $15.57 / $32.90          $16.52 / $34.65           $23.38 / $49.13
+
+Baseten arithmetic (H200, ceil(seconds/60) minutes; cap = (ceil(timeout/60)+1) minutes):
+  E1 expected  ceil(2596/60)=44 min x $0.125 = $5.50
+  E1 cap       (ceil(3000/60)+1)=51 min x $0.125 = $6.375  ->  $6.38
+  E2 expected  3 x ceil(1182/60) + 3 x ceil(1527/60) = 3x20 + 3x26 = 138 min x $0.125 = $17.25
+  E2 cap/pass  (ceil(3300/60)+1)=56 min x $0.125 = $7.00 ;  six passes  $42.00
+  E3 expected  ceil(291/60)=5 min x $0.125 = $0.625  ->  $0.63
+  E3 cap       (ceil(300/60)+1)=6 min x $0.125 = $0.75
+
+Nebius arithmetic (H200, per-second, no minute rounding):
+  E1 2596/3600 x $5.40 = $3.894 ; cap 3000/3600 x $5.40 = $4.50
+  E2 8127/3600 x $5.40 = $12.191 ; cap 6 x 3300/3600 x $5.40 = $29.70
+  E3 291/3600 x $5.40 = $0.437 ; cap 300/3600 x $5.40 = $0.45
+
+Modal figures are copied from PIVOT_COST.txt (E1 $3.67 / timeout $4.28; E2 $11.49 /
+all-passes-at-timeout $28.21; E3 R1 billed $0.4115).
+
+====================================================================================================
+2. NOTES
+====================================================================================================
+- H100 is cheaper (Nebius $4.50/h, Baseten $6.50/h) but the official and Modal
+  evals are H200. Mini+LoRA almost certainly fits in 80 GB; that is UNVERIFIED
+  here, so the backup pin stays H200.
+- First job may also pay for model-load time already inside the walls above.
+  A one-time Modal volume export (adapter + HF snapshot of revision fcd43a42)
+  is CPU-side; do not run it until Jerry says so (possible egress).
+- Baseten list price is ~1.47x Modal. The reason to use it is partner compute
+  credits, not the sticker price. If those credits do not cover Training Jobs,
+  Nebius Serverless Jobs at $5.40/h is the cheaper out-of-pocket option, but
+  Halo's published Nebius offer is Token Factory (synthetic data), not AI Cloud.
+- Caps are hard: the launcher refuses to launch when worst-case + already-spent
+  exceeds the approved cap, and a watchdog issues `baseten train job stop --yes`
+  at launch + deadline + 12 s. Never rely on a Baseten monthly budget to stop a job.

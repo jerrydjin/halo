@@ -1,0 +1,41 @@
+# PIVOT SFT: concise self-distillation of base Inkling-2-Mini (accepted shortest-of-4 self-samples). LoRA r16 attention, one H200.
+# Derived from competition/configs/interp-round1-mini-lora.yaml (measured: 47.6 s/step at accum 16, 52 steps, 6.20M tokens).
+# Changes vs R1 (everything else identical): dataset, output_dir, epochs 3 (data is ~300 rows, ~0.72M tokens/epoch), accum 8
+# (so ~33 optimizer steps instead of ~17), warmup 3, eval_steps 6.  Step time at accum 8 is NOT measured (assumed ~half of 47.6 s);
+# the health gate (configs/sft_health_gate_pivot.yaml, 36 s/step) aborts after 3 steps if the assumption is wrong.
+# NOTE: modal_pivot_train.py rewrites `dataset`, `output_dir` and the save strategy at launch (same pattern as modal_r1.py); keep them in sync.
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+use_peft: true
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+dataset:
+- /mnt/halo/pivot/sample/filtered/sft_pivot.jsonl
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+assistant_message_template: "<|message_model|>"
+train_on_completions_only: true
+train_on_last_assistant_only: true
+test_size: 0.02
+dataset_num_proc: 8
+packing: true
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+learning_rate: 1.0e-04
+lr_scheduler_type: cosine
+warmup_steps: 3
+num_train_epochs: 3.0
+seed: 0
+output_dir: /mnt/halo/checkpoints/interp-pivot-mini-lora
+save_strategy: epoch
+save_only_model: true
+save_total_limit: 1
+eval_strategy: steps
+eval_steps: 6
+logging_steps: 1
+report_to: none

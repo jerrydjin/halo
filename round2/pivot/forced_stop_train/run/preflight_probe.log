@@ -1,0 +1,92 @@
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-Wt3nAE8CElhB5SPPPywGSH
+Building image im-AUfbCTlLld0f01BaPQKvOG
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.71s
+
+Built image im-AUfbCTlLld0f01BaPQKvOG in 8.55s
+
+
+Building image im-NxsDmjWtKQ7Qh7SeXtCdYK
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 2.56s
+
+Built image im-NxsDmjWtKQ7Qh7SeXtCdYK in 4.34s
+
+
+Building image im-oehduKyJ2XAenQli8ntUHp
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.28s
+
+Built image im-oehduKyJ2XAenQli8ntUHp in 6.54s
+
+
+Building image im-Go1PjkKNmmM1sgDccmePtc
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.93s
+
+Built image im-Go1PjkKNmmM1sgDccmePtc in 7.14s
+
+
+Building image im-IkRrRrPuYQm6uzoBkKHFwg
+
+=> Step 0: FROM base
+
+=> Step 1: COPY . /
+Saving image...
+Image saved, took 4.16s
+
+Built image im-IkRrRrPuYQm6uzoBkKHFwg in 7.00s
+
+
+✓ Created objects.
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/modal_fs_probe.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/eval
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/halo-pkg/repo/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_eval_stage.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/fs_probe.py
+├── ✓ Uploaded 
+│   /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/probe/probe_inputs.j
+│   son
+├── ✓ Created Function remote_probe.
+└── ✓ Created Function preflight.
+PREFLIGHT_JSON {"python": "3.12.3", "executable": "/usr/bin/python", 
+"which_python": "/usr/bin/python", "which_python3": "/usr/bin/python3", 
+"which_vllm": null, "imports": {"torch": "2.11.0+cu130", "transformers": 
+"5.24.1", "peft": "0.22.0", "run_eval": "ok", "fs_probe": "ok", "fs_eval_stage":
+"ok", "pivot_modal_lib": "ok"}, "paths": {"/code/probe_inputs.json": true}, 
+"volume_mounted": true, "volume_top": ["checkpoints", "data", "harder", "hcr", 
+"hcr_v2", "hf", "interp4_targets_real", "interp_r0", "interp_r1", 
+"interp_targets_real", "kill_a", "kill_b"], "hf_hub_models": 
+["models--thinkingmachines--Inkling-2-Mini"], "cuda_available": false, "ok": 
+true, "dl_match": true, "twin": {"ok": true}, "n_inputs": 48, "adapters": 
+{"/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50": true, 
+"/mnt/halo/checkpoints/interp-pivot-fs-grpo50-lora/checkpoint-50": true, 
+"/mnt/halo/checkpoints/interp-pivot-fs-combined50-lora/checkpoint-50": true}}
+PREFLIGHT_OK
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/jerrydjin/main/ap-Wt3nAE8CElhB5SPPPywGSH

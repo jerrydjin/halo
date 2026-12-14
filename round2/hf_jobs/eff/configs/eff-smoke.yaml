@@ -1,0 +1,47 @@
+# Efficiency shot SMOKE (prereg section 8): the training config with gradient_accumulation_steps 4, max_steps 4 (run as 2, then resumed to 4),
+# save_steps 2. Everything else identical to eff-grpo-from-ckpt50.yaml.
+init_adapter: /tmp/effwork/ckpt50
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: <|endoftext|>
+moe_balancing: none
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: .*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear
+dataset:
+- PLACEHOLDER_REWRITTEN_BY_EFF_TRAIN_JOB.jsonl
+dataset_num_proc: 1
+generate_eval_examples: false
+loss_type: dapo
+advantage_method: quantile_norm
+policy_gradient_formulation: prob_weighted
+kl_beta: 0.0
+min_log_prob: -3.0
+drop_degenerate_groups: true
+use_chunked_grpo_logprobs: true
+max_prompt_length: 2048
+max_completion_length: 4096
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 4
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+learning_rate: 5.0e-05
+weight_decay: 0.0
+lr_scheduler_type: cosine
+warmup_steps: 3
+max_steps: 4
+num_train_epochs: 1.0
+seed: 42
+output_dir: checkpoints/eff-smoke-lora
+save_strategy: steps
+save_steps: 2
+save_total_limit: 10
+save_only_model: false
+eval_strategy: 'no'
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+remove_unused_columns: false

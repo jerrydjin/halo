@@ -1,0 +1,6 @@
+{"id": "simple_0", "ground_truth": [{"geometry.triangle_area": {"base": [1], "height": [2.0], "unit": ["units", ""]}}]}
+{"id": "simple_1", "ground_truth": [{"geometry.triangle_area": {"base": [2], "height": [3.0], "unit": ["units", ""]}}]}
+{"id": "simple_2", "ground_truth": [{"geometry.triangle_area": {"base": [3], "height": [4.0], "unit": ["units", ""]}}]}
+{"id": "simple_3", "ground_truth": [{"geometry.triangle_area": {"base": [4], "height": [5.0], "unit": ["units", ""]}}]}
+{"id": "simple_4", "ground_truth": [{"geometry.triangle_area": {"base": [5], "height": [6.0], "unit": ["units", ""]}}]}
+{"id": "simple_5", "ground_truth": [{"geometry.triangle_area": {"base": [6], "height": [7.0], "unit": ["units", ""]}}]}

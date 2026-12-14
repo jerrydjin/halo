@@ -1,0 +1,28 @@
+rejected-while-selecting (candidate seeds skipped): {'exact_eval': 0, 'struct_eval': 0, 'exact_other': 0}
+pool sizes: probe=40 (min 300000, max 300039), main=2400 (min 300200, max 302599), probe_full=4 (min 310000, max 310003), main_full=60 (min 311000, max 311059)
+all new seeds >= 300000: True; pooled seeds unique: True
+pool probe ∩ main: 0
+pool probe ∩ probe_full: 0
+pool probe ∩ main_full: 0
+pool main ∩ probe_full: 0
+pool main ∩ main_full: 0
+pool probe_full ∩ main_full: 0
+integer-seed intersection of ALL new seeds with every known project seed set:
+  FROZEN_7700_7735                         |set|=   36 max=7735  ∩ new = 0
+  HELDOUT_20000_20099                      |set|=  100 max=20099  ∩ new = 0
+  LADDER_20000_20029                       |set|=   30 max=20029  ∩ new = 0
+  R1_TRAIN_100000_100699                   |set|=  700 max=100699  ∩ new = 0
+  PILOT_200000_200799                      |set|=  800 max=200799  ∩ new = 0
+  FILE:sft/train_seeds.json                |set|=  600 max=100599  ∩ new = 0
+  FILE:sft/train_seeds_r1.json             |set|=  560 max=100559  ∩ new = 0
+  FILE:round2/r2_seeds.json                |set|=    1 max=0  ∩ new = 0
+  FILE:ladder/items.json                   |set|=   31 max=20030  ∩ new = 0
+  FILE:interp/gt_heldout.json              |set|=  100 max=20099  ∩ new = 0
+  FILE:interp/gt_real.json                 |set|=   36 max=7735  ∩ new = 0
+  FILE:interp/gt_mock.json                 |set|=   30 max=5029  ∩ new = 0
+  FILE:interp/targets_heldout.json         |set|=  100 max=20099  ∩ new = 0
+  FILE:interp/targets_real.json            |set|=   36 max=7735  ∩ new = 0
+  FILE:interp/targets_mock.json            |set|=   30 max=5029  ∩ new = 0
+exact param-hash collisions with frozen+heldout eval targets (136): 0
+FULL-tier structural-hash collisions with frozen+heldout eval targets: 0
+RESULT: DISJOINT (all checks pass)

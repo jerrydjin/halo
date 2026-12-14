@@ -1,0 +1,102 @@
+{
+ "kind": "sftdev60",
+ "launch": 1796736246.1633825,
+ "run_dir": "/mnt/halo/fullswing/eval_sftdev60_1796736246",
+ "spec": {
+  "adapter": "sft",
+  "arms": "trained",
+  "blocks": [
+   [
+    20000,
+    30
+   ],
+   [
+    20060,
+    30
+   ]
+  ],
+  "t_fn": 3300,
+  "cap_usd": 4.81
+ },
+ "guard_trip_s": 3147.1,
+ "blocks": [
+  {
+   "block": "block0_20000",
+   "start": 20000,
+   "n": 30,
+   "argv": [
+    "/usr/bin/python",
+    "/code/competition/interp_env/eval_interp.py",
+    "--adapter",
+    "/mnt/halo/checkpoints/interp-fullswing-sft-lora/checkpoint-23",
+    "--arms",
+    "trained",
+    "--target-seed-start",
+    "20000",
+    "--n-targets",
+    "30",
+    "--repeats",
+    "1",
+    "--seed",
+    "0",
+    "--rounds",
+    "4",
+    "--limit",
+    "24",
+    "--cap",
+    "2048",
+    "--temperature",
+    "1.0",
+    "--top-p",
+    "1.0",
+    "--effort",
+    "0.1",
+    "--stop-frac",
+    "0.9",
+    "--attn",
+    "eager",
+    "--loader",
+    "multimodal",
+    "--deadline-s",
+    "0",
+    "--backend",
+    "hf",
+    "--out",
+    "/tmp/fsw_eval_sftdev60/block0_20000"
+   ],
+   "rc": 0,
+   "tripped": false,
+   "elapsed_s": 1931.4,
+   "est_spend_usd": 2.7909,
+   "outputs_missing": [],
+   "metrics_complete": true,
+   "scores": {
+    "trained": {
+     "score": 0.0,
+     "solved_total": 0,
+     "n_total": 30,
+     "buckets_total": {
+      "distractor": 6,
+      "wrong_circuit": 18,
+      "truncated": 6
+     }
+    }
+   }
+  }
+ ],
+ "eval_interp_sha256": "be070f743729671c08222d2e36ab938ff6e5c92d72a5b73adb56eb33d68ab789",
+ "launcher_sha256": null,
+ "script": "/code/competition/interp_env/eval_interp.py",
+ "adapter": {
+  "dir": "/mnt/halo/checkpoints/interp-fullswing-sft-lora/checkpoint-23",
+  "errors": [],
+  "r": 16,
+  "lora_alpha": 32,
+  "sha256": "7ea5633db9e24dfbd944720639c2c20f44e348c4c2135714c6511b07f2cfbadf",
+  "ok": true,
+  "kind_adapter": "sft"
+ },
+ "adapter_sha256": "7ea5633db9e24dfbd944720639c2c20f44e348c4c2135714c6511b07f2cfbadf",
+ "elapsed_s": 1931.4,
+ "est_spend_usd": 2.791
+}

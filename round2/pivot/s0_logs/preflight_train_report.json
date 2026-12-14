@@ -1,0 +1,46 @@
+{
+ "python": "3.12.3",
+ "executable": "/usr/bin/python",
+ "which_python": "/usr/bin/python",
+ "which_python3": "/usr/bin/python3",
+ "which_vllm": null,
+ "imports": {
+  "numpy": "2.4.6",
+  "yaml": "6.0.3",
+  "torch": "2.11.0+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "pivot_modal_lib": "ok",
+  "pivot_stage_train": "ok"
+ },
+ "paths": {
+  "/workspace/competition": true,
+  "/workspace/pivot.yaml": true,
+  "/workspace/competition/configs/sft_health_gate_pivot.yaml": true,
+  "/code/pivot_stage_train.py": true
+ },
+ "volume_mounted": true,
+ "volume_top": [
+  "checkpoints",
+  "data",
+  "harder",
+  "hcr",
+  "hcr_v2",
+  "hf",
+  "interp4_targets_real",
+  "interp_r0",
+  "interp_r1",
+  "interp_targets_real",
+  "kill_a",
+  "kill_b"
+ ],
+ "hf_hub_models": [
+  "models--thinkingmachines--Inkling-2-Mini"
+ ],
+ "cuda_available": false,
+ "ok": true,
+ "args": {
+  "dl": 2380,
+  "match": true
+ }
+}

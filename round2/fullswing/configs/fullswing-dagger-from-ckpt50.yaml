@@ -1,0 +1,55 @@
+# FULL swing arm (b): DAgger-1 relabelled rows, SFT continued from ckpt-50 (prereg round2/fullswing/PREREG_FULLSWING_DAGGER_20261208T1430Z.md,
+# section 3; spec round2/fullswing/CLOUD_SPEC_DAGGER.md Part C). Copy of configs/fullswing-sft-from-ckpt50.yaml (arm (a)). Changed: dataset,
+# learning_rate, warmup_steps, max_steps, save_steps (= max_steps), output_dir. Everything else identical.
+# Launch: python round2/fullswing/fsw_sft.py <this file> --init-adapter /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50
+# Rows: round2/fullswing/data/dagger/rows.jsonl (build_dagger_data.py), copied into the container at the path below.
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none
+
+# --- LoRA (continues ckpt-50: r16 / alpha 32, same attention regex) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset ---
+dataset:
+- /workspace/fsw_data/dagger_rows.jsonl
+conversation_field: messages
+reasoning_effort_field: reasoning_effort
+assistant_message_template: "<|message_model|>"
+train_on_completions_only: true
+train_on_last_assistant_only: true
+test_size: 0.02
+dataset_num_proc: 8
+
+# --- Sequence ---
+packing: true
+max_length: 8192
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & LR ---
+learning_rate: 5.0e-05
+lr_scheduler_type: cosine
+warmup_steps: 1
+num_train_epochs: 1.0
+max_steps: 8   # = steps_per_epoch_est of the CPU preflight at accumulation 8 (59 packed rows), one epoch (prereg amendment 3)
+seed: 0
+
+# --- Checkpointing & eval ---
+output_dir: /mnt/halo/checkpoints/interp-fullswing-dagger-lora
+save_strategy: steps
+save_steps: 8
+save_only_model: true
+save_total_limit: 1
+eval_strategy: "no"
+logging_steps: 1
+report_to: none

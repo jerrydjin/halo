@@ -1,0 +1,37 @@
+{
+ "groups": 357,
+ "rows": 1784,
+ "prompt_len": {
+  "min": 2176,
+  "median": 3387,
+  "p90": 3585,
+  "max": 3594
+ },
+ "prompts_left_truncated": 0,
+ "forced_rows": 1427,
+ "forced_len": {
+  "min": 38,
+  "median": 41,
+  "max": 57
+ },
+ "natural_rows": 357,
+ "natural_len": {
+  "min": 64,
+  "max": 64
+ },
+ "forced_rows_per_group": {
+  "3": 1,
+  "4": 356
+ },
+ "advantage_forced": [
+  -0.842,
+  1.282
+ ],
+ "advantage_natural": [
+  -1.282,
+  -0.253
+ ],
+ "violations": {},
+ "ok": true,
+ "max_total_sequence_tokens": 3658
+}

@@ -1,0 +1,13 @@
+# sha256  vendored_file  source_path   (each vendored file is a byte-for-byte copy: the source's sha256 is the same)
+cb9465cd8a3b2550228ba2899b8a837c96311aa6e7895c602ef533590d96478e  build_ladder.py  /workspace/halo-staging/ladder/build_ladder.py
+6d80e7aaab0072abc991ef3ad44624e7bbea97697b8971bcd062a95fc04bf897  ladder_score.py  /workspace/halo-staging/ladder/ladder_score.py
+3a550ab7ee89e16a41b4dce3585a3f294909108c9f28eaf22e13be9b4f01c89b  second_pass.py  /workspace/halo-staging/ladder/second_pass.py
+5377e2236c359dfdff6d3cb3cd2ebcdb8b40a9a73da0b1aa7a074414ba4321f5  toy_scaled.py  /workspace/halo-staging/ladder/toy_scaled.py
+883dd491aab9d2d662fd5cb3578c5de36e63c037d6611a5387028dd79378e6ab  run_eval.py  /workspace/halo-staging/eval/run_eval.py
+f1c3510e1be6a13500d2e95d8b13f69d832cc93e244c10c35039d5b17ce5b98a  thinking.py  /workspace/halo-staging/eval/thinking.py
+b3fea4d01bfc11a0bcb62c769381da5dfca19e995b58d37795a7660075a06b57  report.py  /workspace/halo-staging/eval/report.py
+3f6a9ab4e2900350bb8d88bb99b9de520f9cc1de4ebfccc084dd31ae35c21d41  verifiers.py  /workspace/halo-staging/eval/verifiers.py
+d7a54e623c1a941248db4355fce35d40121228877b293e25856c8d9e3a5d8e6c  pivot_stage_eval.py  round2/pivot/modal/pivot_stage_eval.py
+7128ce6cb0af6f712cc41c7041a27fbbbfd39e13c5fab3c4f11e23832cef1251  pivot_stage_screen.py  round2/pivot/modal/pivot_stage_screen.py
+6d93302f5dd4c6cfe494f67bbeb1745e32d815bd182bd7fb8a47988a4a491777  analyze_screen.py  round2/pivot/screen100/analyze_screen.py
+45fcf0ae40ddb76db6e9f950f5969a14eb9015839cee8b43381fddb6698b31c3  screen_seeds.json  round2/pivot/screen100/screen_seeds.json

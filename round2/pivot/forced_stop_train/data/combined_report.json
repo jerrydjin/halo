@@ -1,0 +1,92 @@
+{
+ "mix": {
+  "fraction_requested": 0.5,
+  "forced_groups": 249,
+  "forced_rows": 1245,
+  "grpo_groups": 311,
+  "grpo_rows": 1244,
+  "forced_row_fraction_achieved": 0.5002,
+  "forced_groups_available": 357,
+  "grpo_subsampled": false
+ },
+ "table": {
+  "F=0.25": {
+   "fraction_requested": 0.25,
+   "forced_groups": 83,
+   "forced_rows": 415,
+   "grpo_groups": 311,
+   "grpo_rows": 1244,
+   "forced_row_fraction_achieved": 0.2502,
+   "forced_groups_available": 357,
+   "grpo_subsampled": false,
+   "trained_rows_of_400": {
+    "grpo": 300,
+    "forced": 100
+   },
+   "forced_loss_token_share": 0.0083
+  },
+  "F=0.5": {
+   "fraction_requested": 0.5,
+   "forced_groups": 249,
+   "forced_rows": 1245,
+   "grpo_groups": 311,
+   "grpo_rows": 1244,
+   "forced_row_fraction_achieved": 0.5002,
+   "forced_groups_available": 357,
+   "grpo_subsampled": false,
+   "trained_rows_of_400": {
+    "grpo": 200,
+    "forced": 200
+   },
+   "forced_loss_token_share": 0.0246
+  },
+  "F=0.75": {
+   "fraction_requested": 0.75,
+   "forced_groups": 357,
+   "forced_rows": 1784,
+   "grpo_groups": 149,
+   "grpo_rows": 596,
+   "forced_row_fraction_achieved": 0.7496,
+   "forced_groups_available": 357,
+   "grpo_subsampled": true,
+   "trained_rows_of_400": {
+    "grpo": 100,
+    "forced": 300
+   },
+   "forced_loss_token_share": 0.0704
+  }
+ },
+ "equivalence_check": {
+  "groups": 24,
+  "rows": 96,
+  "prompt_identical": true,
+  "advantage_identical": true,
+  "completion_identical": 96,
+  "eos_closed_by_stock_only": [],
+  "other_diff": 0,
+  "ok": true
+ },
+ "grpo_rendered_completion_tokens": {
+  "n": 1244,
+  "min": 523,
+  "median": 2049.0,
+  "max": 2050,
+  "mean": 1838.227
+ },
+ "grpo_prompt_tokens": {
+  "n": 311,
+  "min": 339,
+  "median": 622,
+  "max": 1800,
+  "mean": 950.781
+ },
+ "inputs": {
+  "grpo": "/workspace/halo-pkg/repo/round2/pivot/grpo/data/grpo_offline_dataset.jsonl",
+  "grpo_sha256": "161305c08fec7fdedef945b8325e22ef525259da325294afd9e56625d6935e8a",
+  "groups": "/workspace/halo-pkg/repo/round2/pivot/forced_stop_train/data/groups.jsonl",
+  "groups_sha256": "4b49337e06bcf174dbef8fac8f5de2008e2bb52ae285b4c452d67464484bd33b"
+ },
+ "combined_sha256": "d7e096c03e080cd9b5ee54121b9eeab4492b4fe80677798d376b5757a5e30053",
+ "n_rows_file": 560,
+ "why_0.5": "see module docstring: stop signal needs many forced groups; GRPO rows dominate dapo's token normaliser; 400 rows -> ~200 GRPO rows"
+}

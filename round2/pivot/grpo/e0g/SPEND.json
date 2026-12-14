@@ -1,0 +1,115 @@
+{
+ "source": "modal billing report --for today -r h --show-resources --json",
+ "fetched_uk": "2026-12-06 00:40 GMT",
+ "items": [
+  {
+   "object_id": "ap-3n0oXf2IgESLxesQ4smRTG",
+   "description": "pivot-eval",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "Memory",
+   "cost": "0.00016977",
+   "role": "e0g_cpu_preflight"
+  },
+  {
+   "object_id": "ap-3n0oXf2IgESLxesQ4smRTG",
+   "description": "pivot-eval",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "CPU",
+   "cost": "0.00040816",
+   "role": "e0g_cpu_preflight"
+  },
+  {
+   "object_id": "ap-IegVHVNT1SSY6R7lfk3UeQ",
+   "description": "pivot-eval",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "H200",
+   "cost": "1.24374712",
+   "role": "e0g_h200"
+  },
+  {
+   "object_id": "ap-IegVHVNT1SSY6R7lfk3UeQ",
+   "description": "pivot-eval",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "Memory",
+   "cost": "0.00332353",
+   "role": "e0g_h200"
+  },
+  {
+   "object_id": "ap-IegVHVNT1SSY6R7lfk3UeQ",
+   "description": "pivot-eval",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "Network Egress",
+   "cost": "2.5E-7",
+   "role": "e0g_h200"
+  },
+  {
+   "object_id": "ap-IegVHVNT1SSY6R7lfk3UeQ",
+   "description": "pivot-eval",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "CPU",
+   "cost": "0.01216361",
+   "role": "e0g_h200"
+  },
+  {
+   "object_id": "ap-SxnXAV5D34gaskEeFlxUGR",
+   "description": "pivot-grpo",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "H200",
+   "cost": "0.85647241",
+   "role": "grpo_h200"
+  },
+  {
+   "object_id": "ap-SxnXAV5D34gaskEeFlxUGR",
+   "description": "pivot-grpo",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "Memory",
+   "cost": "0.00348071",
+   "role": "grpo_h200"
+  },
+  {
+   "object_id": "ap-SxnXAV5D34gaskEeFlxUGR",
+   "description": "pivot-grpo",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "CPU",
+   "cost": "0.00828052",
+   "role": "grpo_h200"
+  },
+  {
+   "object_id": "ap-TXtD1j8k27rBjHt9QCnNjt",
+   "description": "pivot-grpo",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "Memory",
+   "cost": "0.00052079",
+   "role": "grpo_cpu_preflight"
+  },
+  {
+   "object_id": "ap-TXtD1j8k27rBjHt9QCnNjt",
+   "description": "pivot-grpo",
+   "environment": "main",
+   "interval_start": "2026-12-06T00:00:00",
+   "resource": "CPU",
+   "cost": "0.00076980",
+   "role": "grpo_cpu_preflight"
+  }
+ ],
+ "by_role": {
+  "e0g_cpu_preflight": 0.000578,
+  "e0g_h200": 1.259235,
+  "grpo_h200": 0.868234,
+  "grpo_cpu_preflight": 0.001291
+ },
+ "total_usd": 2.129337,
+ "cap_usd": 3.5,
+ "under_cap": true,
+ "excluded": "leela-clean-rerun apps are not ours"
+}

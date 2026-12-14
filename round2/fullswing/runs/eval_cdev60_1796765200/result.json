@@ -1,0 +1,168 @@
+{
+ "kind": "cdev60",
+ "launch": 1796765200.3239355,
+ "run_dir": "/mnt/halo/fullswing/eval_cdev60_1796765200",
+ "spec": {
+  "adapter": "armc",
+  "arms": "trained",
+  "blocks": [
+   [
+    20000,
+    30
+   ],
+   [
+    20060,
+    30
+   ]
+  ],
+  "t_fn": 2900,
+  "cap_usd": 4.25
+ },
+ "guard_trip_s": 2751.1,
+ "blocks": [
+  {
+   "block": "block0_20000",
+   "start": 20000,
+   "n": 30,
+   "argv": [
+    "/usr/bin/python",
+    "/code/competition/interp_env/eval_interp.py",
+    "--adapter",
+    "/mnt/halo/checkpoints/interp-armc-s1-lora/checkpoint-141",
+    "--arms",
+    "trained",
+    "--target-seed-start",
+    "20000",
+    "--n-targets",
+    "30",
+    "--repeats",
+    "1",
+    "--seed",
+    "0",
+    "--rounds",
+    "4",
+    "--limit",
+    "24",
+    "--cap",
+    "2048",
+    "--temperature",
+    "1.0",
+    "--top-p",
+    "1.0",
+    "--effort",
+    "0.1",
+    "--stop-frac",
+    "0.9",
+    "--attn",
+    "eager",
+    "--loader",
+    "multimodal",
+    "--deadline-s",
+    "0",
+    "--backend",
+    "hf",
+    "--out",
+    "/tmp/fsw_eval_cdev60/block0_20000"
+   ],
+   "rc": 0,
+   "tripped": false,
+   "elapsed_s": 462.9,
+   "est_spend_usd": 0.7146,
+   "outputs_missing": [],
+   "metrics_complete": true,
+   "scores": {
+    "trained": {
+     "score": 0.1,
+     "solved_total": 3,
+     "n_total": 30,
+     "buckets_total": {
+      "distractor": 1,
+      "wrong_circuit": 25,
+      "success": 3,
+      "truncated": 1
+     }
+    }
+   }
+  },
+  {
+   "block": "block1_20060",
+   "start": 20060,
+   "n": 30,
+   "argv": [
+    "/usr/bin/python",
+    "/code/competition/interp_env/eval_interp.py",
+    "--adapter",
+    "/mnt/halo/checkpoints/interp-armc-s1-lora/checkpoint-141",
+    "--arms",
+    "trained",
+    "--target-seed-start",
+    "20060",
+    "--n-targets",
+    "30",
+    "--repeats",
+    "1",
+    "--seed",
+    "0",
+    "--rounds",
+    "4",
+    "--limit",
+    "24",
+    "--cap",
+    "2048",
+    "--temperature",
+    "1.0",
+    "--top-p",
+    "1.0",
+    "--effort",
+    "0.1",
+    "--stop-frac",
+    "0.9",
+    "--attn",
+    "eager",
+    "--loader",
+    "multimodal",
+    "--deadline-s",
+    "0",
+    "--backend",
+    "hf",
+    "--out",
+    "/tmp/fsw_eval_cdev60/block1_20060"
+   ],
+   "rc": 0,
+   "tripped": false,
+   "elapsed_s": 460.4,
+   "est_spend_usd": 0.711,
+   "outputs_missing": [],
+   "metrics_complete": true,
+   "scores": {
+    "trained": {
+     "score": 0.0667,
+     "solved_total": 2,
+     "n_total": 30,
+     "buckets_total": {
+      "distractor": 3,
+      "wrong_circuit": 23,
+      "success": 2,
+      "truncated": 2
+     }
+    }
+   }
+  }
+ ],
+ "eval_interp_sha256": "be070f743729671c08222d2e36ab938ff6e5c92d72a5b73adb56eb33d68ab789",
+ "launcher_sha256": null,
+ "script": "/code/competition/interp_env/eval_interp.py",
+ "adapter": {
+  "dir": "/mnt/halo/checkpoints/interp-armc-s1-lora/checkpoint-141",
+  "errors": [],
+  "r": 16,
+  "lora_alpha": 32,
+  "sha256": "d36ecc10530ea03d77caac455a4a6fdfd345bbf9e7805d9582c96eb2eb55daff",
+  "ok": true,
+  "kind_adapter": "armc"
+ },
+ "adapter_sha256": "d36ecc10530ea03d77caac455a4a6fdfd345bbf9e7805d9582c96eb2eb55daff",
+ "elapsed_s": 925.8,
+ "est_spend_usd": 1.369,
+ "complete": true
+}

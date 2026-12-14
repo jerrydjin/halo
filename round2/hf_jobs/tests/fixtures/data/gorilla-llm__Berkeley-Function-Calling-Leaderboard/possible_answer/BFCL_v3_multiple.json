@@ -1,0 +1,6 @@
+{"id": "multiple_0", "ground_truth": [{"weather.get": {"city": ["Paris", "Paris, France"], "days": [1, ""], "opts": ["", {"metric": [true]}], "hours": ["", [9, 17]]}}]}
+{"id": "multiple_1", "ground_truth": [{"weather.get": {"city": ["Paris", "Paris, France"], "days": [2, ""], "opts": ["", {"metric": [true]}], "hours": ["", [9, 17]]}}]}
+{"id": "multiple_2", "ground_truth": [{"weather.get": {"city": ["Paris", "Paris, France"], "days": [3, ""], "opts": ["", {"metric": [true]}], "hours": ["", [9, 17]]}}]}
+{"id": "multiple_3", "ground_truth": [{"weather.get": {"city": ["Paris", "Paris, France"], "days": [4, ""], "opts": ["", {"metric": [true]}], "hours": ["", [9, 17]]}}]}
+{"id": "multiple_4", "ground_truth": [{"weather.get": {"city": ["Paris", "Paris, France"], "days": [5, ""], "opts": ["", {"metric": [true]}], "hours": ["", [9, 17]]}}]}
+{"id": "multiple_5", "ground_truth": [{"weather.get": {"city": ["Paris", "Paris, France"], "days": [6, ""], "opts": ["", {"metric": [true]}], "hours": ["", [9, 17]]}}]}

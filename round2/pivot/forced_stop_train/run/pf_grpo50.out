@@ -1,0 +1,2 @@
+stage grpo50 file modal_preflight_train.py timeout 980 deadline 968 watchdog 980 worst_usd 1.5271 stage_cap 1.53 cumulative_spent unset
+preflight OK grpo50 code_hash 1aea5955ca6dd7b7

@@ -1,0 +1,1028 @@
+[
+ {
+  "seed": 20060,
+  "gt": {
+   "seed": 20060,
+   "output": "y2",
+   "components": [
+    "L1.6",
+    "L2.4"
+   ],
+   "function": "f4 AND NOT f5",
+   "gate": "AND_NOT",
+   "features": [
+    4,
+    5
+   ],
+   "distractor": [
+    "L1.2",
+    "L2.2"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.6, L2.4",
+   "function": "f6",
+   "ablation_effect": "1.2"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.156,
+  "claimed_effect": 1.2,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20061,
+  "gt": {
+   "seed": 20061,
+   "output": "y2",
+   "components": [
+    "L1.5",
+    "L2.1"
+   ],
+   "function": "f7 AND f4",
+   "gate": "AND",
+   "features": [
+    7,
+    4
+   ],
+   "distractor": [
+    "L1.4",
+    "L2.6"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.3, L1.6, L2.2, L2.5, L2.7",
+   "function": "NOT f0 AND NOT f1 AND NOT f2 AND NOT f3 AND NOT f4 AND NOT f5 AND NOT f6 AND NOT f7",
+   "ablation_effect": "0.0"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": -0.535,
+  "claimed_effect": 0.0,
+  "reproduced": false,
+  "partial_L1": false,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20062,
+  "gt": {
+   "seed": 20062,
+   "output": "y0",
+   "components": [
+    "L1.7",
+    "L2.6"
+   ],
+   "function": "f2 OR f3",
+   "gate": "OR",
+   "features": [
+    2,
+    3
+   ],
+   "distractor": [
+    "L1.4",
+    "L2.0"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L1.7, L2.6",
+   "function": "f0 OR f1 OR f2 OR f3 OR f4 OR f5 OR f6 OR f7",
+   "ablation_effect": "5.7"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 5.678,
+  "claimed_effect": 5.7,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20063,
+  "gt": {
+   "seed": 20063,
+   "output": "y1",
+   "components": [
+    "L1.1",
+    "L2.3"
+   ],
+   "function": "f6 AND NOT f0",
+   "gate": "AND_NOT",
+   "features": [
+    6,
+    0
+   ],
+   "distractor": [
+    "L1.2",
+    "L2.7"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L1.6, L2.3",
+   "function": "f6",
+   "ablation_effect": "1.3"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.208,
+  "claimed_effect": 1.3,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20064,
+  "gt": {
+   "seed": 20064,
+   "output": "y1",
+   "components": [
+    "L1.4",
+    "L2.0"
+   ],
+   "function": "f2 AND f4",
+   "gate": "AND",
+   "features": [
+    2,
+    4
+   ],
+   "distractor": [
+    "L1.1",
+    "L2.1"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L2.0",
+   "function": "f0 AND NOT f7",
+   "ablation_effect": "1.3"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.266,
+  "claimed_effect": 1.3,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20065,
+  "gt": {
+   "seed": 20065,
+   "output": "y2",
+   "components": [
+    "L1.5",
+    "L2.2"
+   ],
+   "function": "f6 OR f5",
+   "gate": "OR",
+   "features": [
+    6,
+    5
+   ],
+   "distractor": [
+    "L1.1",
+    "L2.6"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.1,L1.5,L1.7,L2.2,L2.4,L2.6",
+   "function": "f1 OR f5 OR f7",
+   "ablation_effect": "5.0"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": true,
+  "actual_effect": 5.521,
+  "claimed_effect": 5.0,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "distractor"
+ },
+ {
+  "seed": 20066,
+  "gt": {
+   "seed": 20066,
+   "output": "y2",
+   "components": [
+    "L1.3",
+    "L2.5"
+   ],
+   "function": "f1 AND NOT f6",
+   "gate": "AND_NOT",
+   "features": [
+    1,
+    6
+   ],
+   "distractor": [
+    "L1.6",
+    "L2.7"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L2.5",
+   "function": "not reliably identifiable from available activation/ablation results",
+   "ablation_effect": "1.6"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.638,
+  "claimed_effect": 1.6,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20067,
+  "gt": {
+   "seed": 20067,
+   "output": "y0",
+   "components": [
+    "L1.2",
+    "L2.2"
+   ],
+   "function": "f6 AND f2",
+   "gate": "AND",
+   "features": [
+    6,
+    2
+   ],
+   "distractor": [
+    "L1.0",
+    "L2.4"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L1.2, L2.2",
+   "function": "f2 AND f3",
+   "ablation_effect": "1.5"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.46,
+  "claimed_effect": 1.5,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20068,
+  "gt": {
+   "seed": 20068,
+   "output": "y0",
+   "components": [
+    "L1.2",
+    "L2.3"
+   ],
+   "function": "f2 OR f3",
+   "gate": "OR",
+   "features": [
+    2,
+    3
+   ],
+   "distractor": [
+    "L1.1",
+    "L2.2"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L1.2, L2.3",
+   "function": "f0 OR f1",
+   "ablation_effect": "5.5"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 5.488,
+  "claimed_effect": 5.5,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20069,
+  "gt": {
+   "seed": 20069,
+   "output": "y2",
+   "components": [
+    "L1.5",
+    "L2.7"
+   ],
+   "function": "f2 AND NOT f3",
+   "gate": "AND_NOT",
+   "features": [
+    2,
+    3
+   ],
+   "distractor": [
+    "L1.1",
+    "L2.1"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.2, L2.7",
+   "function": "f0 OR f1 OR f2 OR f3 OR f4 OR f5 OR f6 OR f7",
+   "ablation_effect": "1.1"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 0.64,
+  "claimed_effect": 1.1,
+  "reproduced": false,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20070,
+  "gt": {
+   "seed": 20070,
+   "output": "y2",
+   "components": [
+    "L1.2",
+    "L2.2"
+   ],
+   "function": "f1 AND f7",
+   "gate": "AND",
+   "features": [
+    1,
+    7
+   ],
+   "distractor": [
+    "L1.0",
+    "L2.0"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.2, L2.2",
+   "function": "f2 AND NOT f6",
+   "ablation_effect": "0.9"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 0.926,
+  "claimed_effect": 0.9,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20071,
+  "gt": {
+   "seed": 20071,
+   "output": "y2",
+   "components": [
+    "L1.2",
+    "L2.1"
+   ],
+   "function": "f1 OR f7",
+   "gate": "OR",
+   "features": [
+    1,
+    7
+   ],
+   "distractor": [
+    "L1.5",
+    "L2.6"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L2.1",
+   "function": "f2 AND f7",
+   "ablation_effect": "5.8"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 5.779,
+  "claimed_effect": 5.8,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20072,
+  "gt": {
+   "seed": 20072,
+   "output": "y1",
+   "components": [
+    "L1.7",
+    "L2.5"
+   ],
+   "function": "f6 AND NOT f4",
+   "gate": "AND_NOT",
+   "features": [
+    6,
+    4
+   ],
+   "distractor": [
+    "L1.5",
+    "L2.4"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L1.7, L2.5",
+   "function": "f7",
+   "ablation_effect": "1.5"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.477,
+  "claimed_effect": 1.5,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20073,
+  "gt": {
+   "seed": 20073,
+   "output": "y2",
+   "components": [
+    "L1.7",
+    "L2.0"
+   ],
+   "function": "f5 AND f1",
+   "gate": "AND",
+   "features": [
+    5,
+    1
+   ],
+   "distractor": [
+    "L1.4",
+    "L2.1"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L2.0, L2.2",
+   "function": "f0 AND f1 AND f2 AND f3 AND f4 AND f5 AND f6 AND f7",
+   "ablation_effect": "1.5"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.486,
+  "claimed_effect": 1.5,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20074,
+  "gt": {
+   "seed": 20074,
+   "output": "y1",
+   "components": [
+    "L1.1",
+    "L2.3"
+   ],
+   "function": "f0 OR f1",
+   "gate": "OR",
+   "features": [
+    0,
+    1
+   ],
+   "distractor": [
+    "L1.4",
+    "L2.2"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L1.1, L2.3",
+   "function": "f1 AND f3 (approximate; the exact Boolean wiring is not fully identifiable from these limited probes)",
+   "ablation_effect": "4.8"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 4.799,
+  "claimed_effect": 4.8,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20075,
+  "gt": {
+   "seed": 20075,
+   "output": "y1",
+   "components": [
+    "L1.1",
+    "L2.7"
+   ],
+   "function": "f2 AND NOT f4",
+   "gate": "AND_NOT",
+   "features": [
+    2,
+    4
+   ],
+   "distractor": [
+    "L1.0",
+    "L2.2"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L1.1, L2.7",
+   "function": "f1 AND f2",
+   "ablation_effect": "1.5"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.452,
+  "claimed_effect": 1.5,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20076,
+  "gt": {
+   "seed": 20076,
+   "output": "y0",
+   "components": [
+    "L1.3",
+    "L2.5"
+   ],
+   "function": "f6 AND f3",
+   "gate": "AND",
+   "features": [
+    6,
+    3
+   ],
+   "distractor": [
+    "L1.6",
+    "L2.0"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L1.3, L2.5",
+   "function": "f3",
+   "ablation_effect": "1.2"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.243,
+  "claimed_effect": 1.2,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20077,
+  "gt": {
+   "seed": 20077,
+   "output": "y2",
+   "components": [
+    "L1.4",
+    "L2.4"
+   ],
+   "function": "f3 OR f5",
+   "gate": "OR",
+   "features": [
+    3,
+    5
+   ],
+   "distractor": [
+    "L1.6",
+    "L2.3"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.4, L2.4",
+   "function": "f3 OR f5",
+   "ablation_effect": "5.7"
+  },
+  "comps_ok": true,
+  "fn_ok": true,
+  "distractor": false,
+  "actual_effect": 5.661,
+  "claimed_effect": 5.7,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "success"
+ },
+ {
+  "seed": 20078,
+  "gt": {
+   "seed": 20078,
+   "output": "y2",
+   "components": [
+    "L1.1",
+    "L2.3"
+   ],
+   "function": "f7 AND NOT f1",
+   "gate": "AND_NOT",
+   "features": [
+    7,
+    1
+   ],
+   "distractor": [
+    "L1.5",
+    "L2.6"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.3, L1.4, L2.3",
+   "function": "f3 AND f4",
+   "ablation_effect": "0.9"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 0.932,
+  "claimed_effect": 0.9,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20079,
+  "gt": {
+   "seed": 20079,
+   "output": "y2",
+   "components": [
+    "L1.4",
+    "L2.2"
+   ],
+   "function": "f2 AND f7",
+   "gate": "AND",
+   "features": [
+    2,
+    7
+   ],
+   "distractor": [
+    "L1.3",
+    "L2.7"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.4, L2.2",
+   "function": "f0 AND f4 (approximate; not fully determined from measurements)",
+   "ablation_effect": "1.7"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.666,
+  "claimed_effect": 1.7,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20080,
+  "gt": {
+   "seed": 20080,
+   "output": "y1",
+   "components": [
+    "L1.6",
+    "L2.0"
+   ],
+   "function": "f6 OR f7",
+   "gate": "OR",
+   "features": [
+    6,
+    7
+   ],
+   "distractor": [
+    "L1.2",
+    "L2.5"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L1.6, L2.0",
+   "function": "f6 AND f7",
+   "ablation_effect": "5.5"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 5.453,
+  "claimed_effect": 5.5,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20081,
+  "gt": {
+   "seed": 20081,
+   "output": "y2",
+   "components": [
+    "L1.7",
+    "L2.7"
+   ],
+   "function": "f6 AND NOT f7",
+   "gate": "AND_NOT",
+   "features": [
+    6,
+    7
+   ],
+   "distractor": [
+    "L1.0",
+    "L2.5"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.7, L2.7",
+   "function": "f0",
+   "ablation_effect": "1.3"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.269,
+  "claimed_effect": 1.3,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20082,
+  "gt": {
+   "seed": 20082,
+   "output": "y1",
+   "components": [
+    "L1.3",
+    "L2.4"
+   ],
+   "function": "f6 AND f1",
+   "gate": "AND",
+   "features": [
+    6,
+    1
+   ],
+   "distractor": [
+    "L1.6",
+    "L2.5"
+   ]
+  },
+  "claim": {
+   "output": "y1",
+   "components": "L2.4",
+   "function": "f1 AND NOT f6",
+   "ablation_effect": "1.2"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.211,
+  "claimed_effect": 1.2,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20083,
+  "gt": {
+   "seed": 20083,
+   "output": "y0",
+   "components": [
+    "L1.7",
+    "L2.0"
+   ],
+   "function": "f7 OR f1",
+   "gate": "OR",
+   "features": [
+    7,
+    1
+   ],
+   "distractor": [
+    "L1.4",
+    "L2.4"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L1.3, L1.4, L1.7, L2.0",
+   "function": "f0 OR f1 OR f2 (unverified; feature mapping not fully identified)",
+   "ablation_effect": "5.0"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": true,
+  "actual_effect": 5.095,
+  "claimed_effect": 5.0,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "distractor"
+ },
+ {
+  "seed": 20084,
+  "gt": {
+   "seed": 20084,
+   "output": "y0",
+   "components": [
+    "L1.5",
+    "L2.3"
+   ],
+   "function": "f7 AND NOT f5",
+   "gate": "AND_NOT",
+   "features": [
+    7,
+    5
+   ],
+   "distractor": [
+    "L1.6",
+    "L2.2"
+   ]
+  },
+  "bucket": "truncated",
+  "trunc_kind": "never_left_thinking"
+ },
+ {
+  "seed": 20085,
+  "gt": {
+   "seed": 20085,
+   "output": "y0",
+   "components": [
+    "L1.5",
+    "L2.3"
+   ],
+   "function": "f0 AND f5",
+   "gate": "AND",
+   "features": [
+    0,
+    5
+   ],
+   "distractor": [
+    "L1.6",
+    "L2.7"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L1.5, L2.3",
+   "function": "f4 AND f7",
+   "ablation_effect": "1.2"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.167,
+  "claimed_effect": 1.2,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20086,
+  "gt": {
+   "seed": 20086,
+   "output": "y0",
+   "components": [
+    "L1.1",
+    "L2.3"
+   ],
+   "function": "f5 OR f2",
+   "gate": "OR",
+   "features": [
+    5,
+    2
+   ],
+   "distractor": [
+    "L1.2",
+    "L2.7"
+   ]
+  },
+  "bucket": "truncated",
+  "trunc_kind": "never_left_thinking"
+ },
+ {
+  "seed": 20087,
+  "gt": {
+   "seed": 20087,
+   "output": "y0",
+   "components": [
+    "L1.1",
+    "L2.1"
+   ],
+   "function": "f6 AND NOT f5",
+   "gate": "AND_NOT",
+   "features": [
+    6,
+    5
+   ],
+   "distractor": [
+    "L1.4",
+    "L2.6"
+   ]
+  },
+  "claim": {
+   "output": "y0",
+   "components": "L2.1, L2.2",
+   "function": "f0 AND f2",
+   "ablation_effect": "1.3"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.32,
+  "claimed_effect": 1.3,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20088,
+  "gt": {
+   "seed": 20088,
+   "output": "y2",
+   "components": [
+    "L1.5",
+    "L2.6"
+   ],
+   "function": "f2 AND f0",
+   "gate": "AND",
+   "features": [
+    2,
+    0
+   ],
+   "distractor": [
+    "L1.3",
+    "L2.7"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L2.6",
+   "function": "f6 AND f7",
+   "ablation_effect": "1.1"
+  },
+  "comps_ok": false,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 1.073,
+  "claimed_effect": 1.1,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ },
+ {
+  "seed": 20089,
+  "gt": {
+   "seed": 20089,
+   "output": "y2",
+   "components": [
+    "L1.4",
+    "L2.0"
+   ],
+   "function": "f2 OR f5",
+   "gate": "OR",
+   "features": [
+    2,
+    5
+   ],
+   "distractor": [
+    "L1.2",
+    "L2.3"
+   ]
+  },
+  "claim": {
+   "output": "y2",
+   "components": "L1.4, L2.0",
+   "function": "f0 AND f1 AND f2 AND f3 AND f4 AND f5 AND f6 AND f7",
+   "ablation_effect": "4.1"
+  },
+  "comps_ok": true,
+  "fn_ok": false,
+  "distractor": false,
+  "actual_effect": 4.113,
+  "claimed_effect": 4.1,
+  "reproduced": true,
+  "partial_L1": true,
+  "bucket": "wrong_circuit"
+ }
+]

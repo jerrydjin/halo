@@ -1,0 +1,18 @@
+{
+ "verdict": "STRENGTH_MATCH",
+ "n": 1024,
+ "block": 64,
+ "seed": 0,
+ "mean_effect_hf": 0.01885799084579367,
+ "mean_effect_vllm": 0.01727625506639597,
+ "mean_abs_vllm_vs_hf_lora": 0.049349777348978316,
+ "mean_abs_vllm_vs_hf_base": 0.0758385842251258,
+ "r": 0.9161238441394985,
+ "ci95": [
+  0.569590088280792,
+  2.290413637740255
+ ],
+ "n_boot": 3993,
+ "pass": true,
+ "stage": 1
+}

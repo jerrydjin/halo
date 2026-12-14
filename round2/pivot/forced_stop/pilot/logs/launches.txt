@@ -1,0 +1,2 @@
+launch_utc 2026-12-06T13:13:37Z forced_pilot deadline_s 558 watchdog_s 570 cap 0.99
+app ap-hdR0EPyqRHHwThIJeepCEa 2026-12-06T13:13:40Z spawned=1

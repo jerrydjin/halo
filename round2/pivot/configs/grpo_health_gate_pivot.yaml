@@ -1,0 +1,8 @@
+# Fail-fast gate for offline GRPO (competition/interp_env/sft_health_gate.py semantics), checked after the first 3 logged steps.
+# Thresholds are the preregistered Health gate: <= 36 s/step, peak memory <= 120 GiB, loss finite.
+# max_loss_increase is set huge on purpose: an offline-GRPO loss is a zero-mean advantage-weighted objective, so "first loss > third loss"
+# is noise, not a divergence signal. The LOSS/REWARD TREND criterion is evaluated post hoc over the whole run (grpo_callbacks.grpo_health_verdict).
+check_after_steps: 3
+max_seconds_per_step: 36
+max_peak_mem_gib: 120
+max_loss_increase: 1.0e+6

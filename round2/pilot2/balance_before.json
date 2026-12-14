@@ -1,0 +1,12 @@
+{
+ "credits": {
+  "total_credits": 0,
+  "total_usage": 0
+ },
+ "key": {
+  "usage": 0.147709442,
+  "limit": 50,
+  "limit_remaining": 49.852290558,
+  "is_free_tier": true
+ }
+}

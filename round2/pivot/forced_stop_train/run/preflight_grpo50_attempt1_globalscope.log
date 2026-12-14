@@ -1,0 +1,28 @@
+╭───────────────────── Traceback (most recent call last) ──────────────────────╮
+│ /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/modal_preflight_trai │
+│ n.py:207 in <module>                                                         │
+│                                                                              │
+│   206 # round2/pivot/modal/ is a plain folder: run from round2/pivot it impo │
+│ ❱ 207 app = _build_app() if modal is not None and hasattr(modal, "App") and  │
+│   208                                                                        │
+│                                                                              │
+│ /workspace/halo-pkg/repo/round2/pivot/forced_stop_train/modal_preflight_trai │
+│ n.py:161 in _build_app                                                       │
+│                                                                              │
+│   160 │                                                                      │
+│ ❱ 161 │   @app.function(timeout=420, cpu=2.0, memory=8192, **KW)             │
+│   162 │   def preflight_fs(expect: dict, arm: str) -> dict:                  │
+│                                                                              │
+│ /workspace/modal-venv/lib/python3.13/site-packages/modal/app.py:1059 in      │
+│ wrapped                                                                      │
+│                                                                              │
+│   1058 │   │   │   │   if not is_global_object(f.__qualname__) and not seria │
+│ ❱ 1059 │   │   │   │   │   raise InvalidError(                               │
+│   1060 │   │   │   │   │   │   dedent(                                       │
+╰──────────────────────────────────────────────────────────────────────────────╯
+InvalidError: 
+The `@app.function` decorator must apply to functions in global scope,
+unless `serialized=True` is set.
+If trying to apply additional decorators, they may need to use 
+`functools.wraps`.
+

@@ -1,0 +1,206 @@
+{
+ "options": {
+  "tail_tokens": 64,
+  "natural_reward": 0.0,
+  "reward_mode": "binary",
+  "length_bonus": 0.0,
+  "min_correct": 1,
+  "max_groups_per_trace": null,
+  "seed": 0,
+  "max_prompt_length": 3712,
+  "max_completion_length": 64,
+  "cuts": [
+   1600,
+   1800
+  ],
+  "tiers": "all"
+ },
+ "n_traces_considered": 447,
+ "n_groups": 357,
+ "n_rows": 1784,
+ "totals": {
+  "trace_cuts": 894,
+  "forced_sampled": 3576,
+  "forced_finished": 3573,
+  "forced_correct": 1173,
+  "skip_degenerate_lt_min_correct": 537,
+  "groups_built": 357,
+  "groups_all_forced_correct": 247,
+  "forced_dropped_length": 2,
+  "forced_dropped_too_long": 1
+ },
+ "rescue_rate_overall": 0.3283,
+ "per_tier_cut": {
+  "L3-full@1000": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-full@1200": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-full@1400": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-full@1600": {
+   "trace_cuts": 327,
+   "forced_sampled": 1308,
+   "forced_finished": 1307,
+   "forced_correct": 415,
+   "skip_degenerate_lt_min_correct": 197,
+   "groups_built": 130,
+   "groups_all_forced_correct": 87,
+   "forced_dropped_too_long": 1,
+   "rescue_rate(correct/finished)": 0.3175
+  },
+  "L3-full@1800": {
+   "trace_cuts": 327,
+   "forced_sampled": 1308,
+   "forced_finished": 1307,
+   "forced_correct": 519,
+   "skip_degenerate_lt_min_correct": 175,
+   "groups_built": 152,
+   "groups_all_forced_correct": 112,
+   "forced_dropped_length": 1,
+   "rescue_rate(correct/finished)": 0.3971
+  },
+  "L3-mid@1000": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-mid@1200": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-mid@1400": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-mid@1600": {
+   "trace_cuts": 60,
+   "forced_sampled": 240,
+   "forced_finished": 240,
+   "forced_correct": 46,
+   "groups_built": 17,
+   "groups_all_forced_correct": 6,
+   "skip_degenerate_lt_min_correct": 43,
+   "rescue_rate(correct/finished)": 0.1917
+  },
+  "L3-mid@1800": {
+   "trace_cuts": 60,
+   "forced_sampled": 240,
+   "forced_finished": 240,
+   "forced_correct": 65,
+   "skip_degenerate_lt_min_correct": 41,
+   "groups_built": 19,
+   "groups_all_forced_correct": 15,
+   "rescue_rate(correct/finished)": 0.2708
+  },
+  "L3-mini@1000": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-mini@1200": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-mini@1400": {
+   "rescue_rate(correct/finished)": null
+  },
+  "L3-mini@1600": {
+   "trace_cuts": 60,
+   "forced_sampled": 240,
+   "forced_finished": 239,
+   "forced_correct": 45,
+   "skip_degenerate_lt_min_correct": 46,
+   "groups_built": 14,
+   "groups_all_forced_correct": 9,
+   "forced_dropped_length": 1,
+   "rescue_rate(correct/finished)": 0.1883
+  },
+  "L3-mini@1800": {
+   "trace_cuts": 60,
+   "forced_sampled": 240,
+   "forced_finished": 240,
+   "forced_correct": 83,
+   "groups_built": 25,
+   "groups_all_forced_correct": 18,
+   "skip_degenerate_lt_min_correct": 35,
+   "rescue_rate(correct/finished)": 0.3458
+  }
+ },
+ "mean_n_correct": 3.286,
+ "groups_all_forced_correct": 247,
+ "prompt_tokens": {
+  "n": 357,
+  "min": 2176,
+  "median": 3387,
+  "max": 3594,
+  "mean": 3288.182
+ },
+ "completion_tokens": {
+  "forced": {
+   "n": 1427,
+   "min": 38,
+   "median": 41,
+   "max": 57,
+   "mean": 41.458
+  },
+  "natural": {
+   "n": 357,
+   "min": 64,
+   "median": 64,
+   "max": 64,
+   "mean": 64
+  }
+ },
+ "max_prompt_length_ok": true,
+ "seeds": {
+  "n": 159,
+  "min": 300000,
+  "max": 300935,
+  "leak_guard": "all in [300000, 400000) and none in ((20000, 20100), (7700, 7736), (400000, 400120)) (asserted)"
+ },
+ "quantile_norm_stop_token_mass(first 200 groups)": {
+  "n": 200,
+  "min": 0.5215,
+  "median": 1.0134,
+  "max": 1.0134,
+  "mean": 0.883
+ },
+ "natural_reward_justification": "every pilot trace was truncated at the 2,048 cap in S1, so under the E0/screen budget continuing to think scores 0 in every case; forced-wrong is also 0, so a group is non-degenerate iff >= 1 forced answer is correct. Under z_norm advantages sum to zero in a group, so sum_forced A = -A_natural > 0 on the first completion token (<|end_message|> vs the next thinking token). quantile_norm is not zero-sum under ties, see advantage_probe.",
+ "reward_mode_note": "frac leaves rewards binary (kept for symmetry); no other mode exists",
+ "scoring": "precomputed ../forced_stop/pilot/out/scored_samples.jsonl",
+ "inputs": {
+  "pilot_dir": "../forced_stop/pilot",
+  "s1": "/workspace/halo-staging/proof/real/pivot/s1_sample/sample/filtered/merged_samples.jsonl",
+  "pilot_meta": {
+   "built_from": "S1 merged_samples.jsonl (truncated L3, finish_reason length)",
+   "design_traces": 327,
+   "ext_traces": {
+    "L3-mid": 60,
+    "L3-mini": 60
+   },
+   "required_cuts": [
+    1800,
+    1600
+   ],
+   "optional_cuts": [
+    1400,
+    1200,
+    1000
+   ],
+   "end_triple_ids": [
+    200010,
+    200001,
+    200004
+   ],
+   "header_ids": [
+    200001,
+    200008
+   ],
+   "design_cuts_regenerated": 481,
+   "design_p2_true_cuts": 181,
+   "distinct_seeds": 291,
+   "seed_min": 300000,
+   "seed_max": 300937,
+   "leak_pass": true,
+   "split_pass": true,
+   "reserved_400000_400119_present": false
+  }
+ },
+ "groups_sha256": "4b49337e06bcf174dbef8fac8f5de2008e2bb52ae285b4c452d67464484bd33b"
+}

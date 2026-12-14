@@ -1,0 +1,65 @@
+# ARM C (curriculum GRPO), stage training config: a copy of round2/pivot/forced_stop_train/configs/fs-grpo-r2-from-ckpt50.yaml (grpo_r2).
+# Loss settings, LoRA, optimizer and schedule are byte-for-byte grpo_r2's. Per stage, modal_armc_train.stage_config rewrites only: init_adapter
+# (stage 1 = ckpt-50; stage s >= 2 = stage s-1's adapter), max_steps = save_steps = min(30, groups // 8), output_dir
+# /mnt/halo/checkpoints/interp-armc-s<stage>-lora; fs_stage.run_fs rewrites dataset to the stage's rows.
+# DEVIATION from the r2 copy (stated in the commit): max_prompt_length 2048 -> 14336. A FULL branch state is a multi-turn prefix (up to 4
+# assistant turns x 2048 + tool results), so r2's 2048 would cut it; prompt + completion stays <= 16384. train_body refuses rows longer than this.
+init_adapter: /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50
+
+# --- Model ---
+model_name_or_path: thinkingmachines/Inkling-2-Mini
+pad_token: "<|endoftext|>"
+moe_balancing: none            # experts frozen
+
+# --- LoRA (r16 / alpha 32 / dropout 0 are Halo defaults; stated explicitly) ---
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules: '.*language_model\.layers\.\d+\.self_attn\.(q_proj|k_proj|v_proj|relative_position_bias|o_proj)\.linear'
+
+# --- Dataset: one PRE-RENDERED group per row (prompt: str, completions: [str], rewards: [float], meta) ---
+dataset:
+- round2/fullswing/armc/out/ARMC_ROWS_PLACEHOLDER.jsonl    # rewritten by fs_stage.prepare_config to the stage's rows
+dataset_num_proc: 1                      # patches do not cross processes: must stay 1
+generate_eval_examples: false            # MUST be false: otherwise offline.py builds a generation dataset by chat-templating the (str) prompt and crashes
+
+# --- Offline GRPO objective ---
+loss_type: dapo                          # round 1
+advantage_method: quantile_norm          # rank based; NOT zero-sum under tied rewards (see build_groups.advantage_probe); the <|end_message|> push stays > 0
+policy_gradient_formulation: prob_weighted   # round 1
+kl_beta: 0.0                             # no live adapter-disabled reference forward (~2x step cost); the clamp + short run + small LoRA bound drift
+min_log_prob: -3.0                       # floor for negative-advantage tokens: wrong forced rows stop pushing <|end_message|> down once logp < -3
+drop_degenerate_groups: true
+use_chunked_grpo_logprobs: true
+
+# --- Sequence & batching (bsz 1: no padding on Mini's relative-position/conv path) ---
+max_prompt_length: 14336                 # arm C: multi-turn state prefixes (see header); train_body refuses any longer prompt (never left-truncated)
+max_completion_length: 2048             # = E0 cap for the GRPO rows; forced rows <= ~42, natural tails 64
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+
+# --- Optimizer & schedule (time-boxed run: max_steps, cosine) ---
+learning_rate: 5.0e-05                   # amendment A2 (was 1.0e-04 in the first two stage-1 runs and in grpo_r2)
+weight_decay: 0.0
+lr_scheduler_type: cosine
+warmup_steps: 3
+max_steps: 30
+num_train_epochs: 1.0
+seed: 42
+
+# --- Checkpointing & logging ---
+output_dir: /mnt/halo/checkpoints/interp-armc-s1-lora
+save_strategy: steps
+save_steps: 30
+save_total_limit: 2
+save_only_model: true
+eval_strategy: "no"
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+remove_unused_columns: false

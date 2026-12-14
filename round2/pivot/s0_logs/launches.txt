@@ -1,0 +1,7 @@
+launch_utc 2026-12-05T19:01:02Z probe deadline_s 700 watchdog_s 712 cap 1.05
+app-probe ap-PUSWFte5MYIUQOrnsrN2df 2026-12-05T19:06:25Z spawned=0
+no-spawn
+launch_utc 2026-12-05T20:09:57Z probe deadline_s 690 watchdog_s 702 cap 1.05
+app-probe ap-06wLdwUDk423OlInJJfPLs 2026-12-05T20:10:01Z spawned=1
+launch_utc 2026-12-05T20:25:54Z sample deadline_s 2993 watchdog_s 3005 cap 4.40
+app-sample ap-8mAFUwBqvvAv6t6l5fX9vb 2026-12-05T20:25:58Z spawned=1

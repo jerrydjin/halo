@@ -1,0 +1,2 @@
+stage grpo file modal_pivot_grpo.py fn_timeout 1040 deadline_s 1028 watchdog_s 1040 worst_case_usd 1.612 already_spent_usd 1.84 approved_cap_usd 3.50
+preflight OK grpo code_hash 19677d74034bbf13 (log /workspace/halo-staging/proof/real/pivot/preflight_grpo.log)

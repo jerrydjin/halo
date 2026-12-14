@@ -1,0 +1,182 @@
+
+######## 0 code pack identity (built by eff_pack.py from commit 5cf24dbe3a75e53f80275715a0dfab9d541fffc3; nothing uploaded) ########
+commit: 5cf24dbe3a75e53f80275715a0dfab9d541fffc3
+files in pack: 300 | PACK_MANIFEST.json sha256 86576274068bc551132ce16e8fa4e4216f6a0160cdcab07c2a6a863e1f079ac1
+  round2/hf_jobs/general_check.py  72707b3b3a82ff58cce963050a18f26163f0925611426eadd0280b626138d851
+  round2/hf_jobs/job_entry.sh  07741cd83fd5440c7efa20167926f1dcd6838264754b27894871e4c9f00c0358
+  round2/hf_jobs/eff/eff_job_entry.sh  a344f8cc4fa8036bc9810b709384e49255f5597585bebfa12625e54d1ec33f83
+  round2/hf_jobs/eff/eff_target_job.py  1de98f2a493bce2c88527235b4e1738298ca88dc021921355d66215afbd4de9f
+  round2/hf_jobs/eff/eff_c3040_stats.py  50f86c0f3172e9d33c0576a528e00f37f74c96d21e250d78a49739d7742cc998
+  round2/hf_jobs/eff/adapter_select.sh  f0366f74233b3949b9e414bec03e53b5cc6bab97673680e09c0702ed78df0df9
+ckpt3040 docs/analysis scripts in pack: []
+
+######## 1 unit tests from the pack tree (eff/tests: stats, McNemar, target-job guards, adapter pins, entries, launcher presets, ship rule) ########
+........s..............                                                  [100%]
+22 passed, 1 skipped in 0.76s
+-- from the repo tree (analysis scripts are not in a pack): the same tests plus the ship-rule test, and the general_check tests. One environment-only failure is excluded: test_cli_dry_run_on_fixtures runs with a stripped env and no punkt_tab, and fails identically on the unmodified file.
+....................................................................     [100%]
+68 passed, 1 deselected in 4.00s
+
+######## 2 adapter pins (adapter_select.sh from the pack, bucket root = sandbox holding the real bucket copies) ########
+-- eff_verify_adapter ckpt50
+[entry] OK ckpt50 sha256 adapter_model.safetensors 11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598
+[entry] OK ckpt50 sha256 adapter_config.json 878cb94d95aedad04868047feb2cb860f87d60421d9f028c4b997a220bc653b0
+exit 0
+-- eff_verify_adapter ckpt40
+[entry] OK ckpt40 sha256 adapter_model.safetensors cbba8c93e0d4c3d3d0c1592d1bef361057f6fa033432487a5e9e5320d52a19ea
+[entry] OK ckpt40 sha256 adapter_config.json 878cb94d95aedad04868047feb2cb860f87d60421d9f028c4b997a220bc653b0
+exit 0
+-- eff_verify_adapter ckpt30
+FATAL: adapter must be ckpt50 or ckpt40 (got: ckpt30)
+-- tampered ckpt40 weights (one byte appended in the sandbox copy)
+FATAL: /workspace/eff_work/ckpt3040/sandbox_bucket/adapter/ckpt40/adapter_model.safetensors sha256 499105c9617b90ff22b500a2239405b7c9bfc0c54cb06e26fe8e044499b4c763 != cbba8c93e0d4c3d3d0c1592d1bef361057f6fa033432487a5e9e5320d52a19ea
+
+######## 3 launcher: argv, timeout, cap, guard verdict (dry; launch() is not called). The REFUSED line is the guard's own gate for the autorecharge confirmation. ########
+guard state: 0 open jobs, committed caps $0.0000
+
+--- c40-target ---
+argv: hf jobs run --detach --flavor h200 --timeout 2400s --name eff-c40-target --label eff=1 -e CODE_SHA=5cf24dbe3a75e53f80275715a0dfab9d541fffc3 -e HF_HOME=/tmp/hf -e HF_XET_HIGH_PERFORMANCE=1 -e PYTHONUNBUFFERED=1 -v hf://buckets/jerrydjin/halo-tl20-eval:/bucket vllm/vllm-openai:nightly-f8d35134050854e7f3fabae9d16a070d98132e05 -- bash /bucket/code/5cf24dbe3a75e53f80275715a0dfab9d541fffc3/round2/hf_jobs/eff/eff_job_entry.sh target eff-c40-target --timeout-s 2400 --seeds 440000-440299 --arms ckpt50,ckpt40,base
+preset c40-target: tag eff-c40-target, flavor h200, timeout 2400s, cap $3.4153
+  job tag:        eff-c40-target  flavor h200  timeout 2400s
+  balance:        $79.1660
+  credit: Free coupon fkdX3HAIMfeunYMRrFPR (expires 2027-12-02T20:00:00.000Z)
+  baseline:       $156.6657
+  spent so far:   $77.4997
+  committed caps: $0.0000  (0 open job(s))
+  this cap:       $3.4153
+  total cap:      $110.0000
+  headroom after: $29.0850
+  CONFIRM with Jerry that HF auto-recharge is OFF: the billing API may not show it
+  floor check:    balance - open caps - this cap = $75.7507 (floor $46.67)
+  verdict: REFUSED ['--autorecharge-off-confirmed "<who/when>" is missing']
+
+--- c40-general-a ---
+argv: hf jobs run --detach --flavor h200 --timeout 6300s --name eff-c40-general-a --label eff=1 -e EFF_ADAPTER=ckpt40 -e CODE_SHA=5cf24dbe3a75e53f80275715a0dfab9d541fffc3 -e HF_HOME=/tmp/hf -e HF_XET_HIGH_PERFORMANCE=1 -e PYTHONUNBUFFERED=1 -v hf://buckets/jerrydjin/halo-tl20-eval:/bucket public.ecr.aws/whitecircle/halo:hopper-1.3.0 -- bash /bucket/code/5cf24dbe3a75e53f80275715a0dfab9d541fffc3/round2/hf_jobs/job_entry.sh general --tasks ifeval,gsm8k --n ifeval=240,gsm8k=96 --select-seed 20261210 --arms adapter
+preset c40-general-a: tag eff-c40-general-a, flavor h200, timeout 6300s, cap $8.8298
+  job tag:        eff-c40-general-a  flavor h200  timeout 6300s
+  balance:        $79.1660
+  credit: Free coupon fkdX3HAIMfeunYMRrFPR (expires 2027-12-02T20:00:00.000Z)
+  baseline:       $156.6657
+  spent so far:   $77.4997
+  committed caps: $0.0000  (0 open job(s))
+  this cap:       $8.8298
+  total cap:      $110.0000
+  headroom after: $23.6705
+  CONFIRM with Jerry that HF auto-recharge is OFF: the billing API may not show it
+  floor check:    balance - open caps - this cap = $70.3362 (floor $46.67)
+  verdict: REFUSED ['--autorecharge-off-confirmed "<who/when>" is missing']
+
+--- c40-general-b ---
+argv: hf jobs run --detach --flavor h200 --timeout 3600s --name eff-c40-general-b --label eff=1 -e EFF_ADAPTER=ckpt40 -e CODE_SHA=5cf24dbe3a75e53f80275715a0dfab9d541fffc3 -e HF_HOME=/tmp/hf -e HF_XET_HIGH_PERFORMANCE=1 -e PYTHONUNBUFFERED=1 -v hf://buckets/jerrydjin/halo-tl20-eval:/bucket public.ecr.aws/whitecircle/halo:hopper-1.3.0 -- bash /bucket/code/5cf24dbe3a75e53f80275715a0dfab9d541fffc3/round2/hf_jobs/job_entry.sh general --tasks mmlu,tooluse --n mmlu=192,tooluse=96 --select-seed 20261210 --arms adapter
+preset c40-general-b: tag eff-c40-general-b, flavor h200, timeout 3600s, cap $5.0813
+  job tag:        eff-c40-general-b  flavor h200  timeout 3600s
+  balance:        $79.1660
+  credit: Free coupon fkdX3HAIMfeunYMRrFPR (expires 2027-12-02T20:00:00.000Z)
+  baseline:       $156.6657
+  spent so far:   $77.4997
+  committed caps: $0.0000  (0 open job(s))
+  this cap:       $5.0813
+  total cap:      $110.0000
+  headroom after: $27.4190
+  CONFIRM with Jerry that HF auto-recharge is OFF: the billing API may not show it
+  floor check:    balance - open caps - this cap = $74.0847 (floor $46.67)
+  verdict: REFUSED ['--autorecharge-off-confirmed "<who/when>" is missing']
+
+sum of the three caps: $17.3264
+
+######## 4 general_check.py --dry-run, one-arm presets, full n, real datasets, real tokenizer (job A then job B) ########
+-- --tasks ifeval,gsm8k --n ifeval=240,gsm8k=96 --select-seed 20261210 --arms adapter
+OK:   selection is deterministic (items.json sha256 bd071713854e...)
+OK:   ifeval: 240 of 541 items selected, distinct
+OK:   ifeval: full set has 541 items (prereg 541)
+OK:   gsm8k: 96 of 1319 items selected, distinct
+OK:   gsm8k: full set has 1319 items (prereg 1319)
+OK:   rendered 336/336 prompts with /workspace/halo-staging/round2/pivot/tok; max 388 tokens
+batch plan: [48, 48, 48, 48, 48, 48, 48] rows, seeds [7000, 7001, 7002, 7003, 7004, 7005, 7006]
+OK:   scorers give the expected verdicts on canned outputs
+OK:   statistics on synthetic records
+GENERAL_DRYRUN_OK
+-- --tasks mmlu,tooluse --n mmlu=192,tooluse=96 --select-seed 20261210 --arms adapter
+OK:   selection is deterministic (items.json sha256 60425b60b373...)
+OK:   mmlu: 192 of 14042 items selected, distinct
+OK:   mmlu: full set has 14042 items (prereg 14042)
+OK:   tooluse: 96 of 600 items selected, distinct
+OK:   rendered 288/288 prompts with /workspace/halo-staging/round2/pivot/tok; max 909 tokens
+batch plan: [48, 48, 48, 48, 48, 48] rows, seeds [7000, 7001, 7002, 7003, 7004, 7005]
+OK:   scorers give the expected verdicts on canned outputs
+OK:   statistics on synthetic records
+GENERAL_DRYRUN_OK
+
+######## 5 general_check.real_run, one arm (adapter), replaying stored ckpt-50 texts: the exact job output files, then the analyzer on them (ckpt-50 standing in for ckpt-40) ########
+general_check imported from /workspace/eff_work/ckpt3040/pack/code/5cf24dbe3a75e53f80275715a0dfab9d541fffc3/round2/hf_jobs/general_check.py
+
+===== job A: real_run, --arms adapter, tasks ifeval,gsm8k, n ifeval=240,gsm8k=96, replaying stored ckpt-50 texts as the generator =====
+[general] batch 0 arm adapter seed 7000 n 48 secs 0.0 finished 46
+one arm only (adapter): records and scored_items.jsonl written (336 rows), no paired summary
+GENERAL_ONE_ARM_DONE
+real_run returned 0
+files: {'items.json': 4518, 'items_sha256.txt': 77, 'plan.json': 6050, 'records_adapter.jsonl': 831566, 'run_meta.json': 1090, 'scored_items.jsonl': 56605}
+run_meta.json: {"items_sha256": "bd071713854ee9b89d9d08a7cb2d1bf3597c88134ee3ccfe8e3c0645236073bc", "harness_sha256": "72707b3b3a82ff58cce963050a18f26163f0925611426eadd0280b626138d851"} arms ['adapter'] adapter x code_sha None
+plan.json: 7 batches, rows [48, 48, 48, 48, 48, 48, 48] seeds [7000, 7001, 7002, 7003, 7004, 7005, 7006]
+batch plan identical to the add-on's plan.json: True
+items.json byte-identical to the add-on's: True
+records_adapter.jsonl line 1: {"key": "ifeval:3091", "id": "3091", "task": "ifeval", "text": "<|message_model|><|content_thinking|>The user want...", "n_tokens": 620, "finished": true, "batch": 0, "seed": 7000, "secs": 0.0}
+scored_items.jsonl: 336 rows, arms ['adapter'], line 1: {"key": "ifeval:1000", "task": "ifeval", "arm": "adapter", "correct": true, "finished": true, "n_tokens": 1278, "prompt_loose": true, "inst_strict": [true, true, true], "inst_loose": [true, true, true]}
+replayed ckpt-50 vs committed scored_items (arm adapter): 336/336 rows identical in correct+n_tokens; same row keys: True; differing: [] 0 (stand-in sentence splitter)
+row field sets equal (job vs add-on): True
+
+===== job B: real_run, --arms adapter, tasks mmlu,tooluse, n mmlu=192,tooluse=96, replaying stored ckpt-50 texts as the generator =====
+[general] batch 0 arm adapter seed 7000 n 48 secs 0.0 finished 48
+one arm only (adapter): records and scored_items.jsonl written (288 rows), no paired summary
+GENERAL_ONE_ARM_DONE
+real_run returned 0
+files: {'items.json': 5075, 'items_sha256.txt': 77, 'plan.json': 5758, 'records_adapter.jsonl': 293188, 'run_meta.json': 1238, 'scored_items.jsonl': 39155}
+run_meta.json: {"items_sha256": "60425b60b3730d22ca7ba683bdfd7fe0530c4061374885322b0f614dbd9cd2c6", "harness_sha256": "72707b3b3a82ff58cce963050a18f26163f0925611426eadd0280b626138d851"} arms ['adapter'] adapter x code_sha None
+plan.json: 6 batches, rows [48, 48, 48, 48, 48, 48] seeds [7000, 7001, 7002, 7003, 7004, 7005]
+batch plan identical to the add-on's plan.json: True
+items.json byte-identical to the add-on's: True
+records_adapter.jsonl line 1: {"key": "mmlu:4961", "id": "4961", "task": "mmlu", "text": "<|message_model|><|content_thinking|>The user asks...", "n_tokens": 87, "finished": true, "batch": 0, "seed": 7000, "secs": 0.0}
+scored_items.jsonl: 288 rows, arms ['adapter'], line 1: {"key": "mmlu:3", "task": "mmlu", "arm": "adapter", "correct": false, "finished": true, "n_tokens": 184, "extracted": "D"}
+replayed ckpt-50 vs committed scored_items (arm adapter): 288/288 rows identical in correct+n_tokens; same row keys: True; differing: [] 0 (stand-in sentence splitter)
+row field sets equal (job vs add-on): True
+
+-- analyze_general.py on the stand-in dirs (expect: vs ckpt-50 exactly 0; vs base reproduces the add-on's macro -3.96 pp)
+items 624, ckpt-40 records missing 0
+  ckpt-40 minus base
+    ifeval   n=240 diff  -3.33 pp  95% CI [-7.08, +0.42]  McNemar p 0.1338  
+    gsm8k    n= 96 diff  +0.00 pp  95% CI [+0.00, +0.00]  McNemar p 1.0000  
+    mmlu     n=192 diff  -3.12 pp  95% CI [-6.25, -0.52]  McNemar p 0.0703  
+    tooluse  n= 96 diff  -9.38 pp  95% CI [-15.62, -4.17]  McNemar p 0.0039  
+    macro    ckpt40 0.8924 vs 0.9320  diff -3.96 pp  95% CI [-5.89, -2.16]  
+  ckpt-40 minus ckpt-50
+    ifeval   n=240 diff  +0.00 pp  95% CI [+0.00, +0.00]  McNemar p 1.0000  
+    gsm8k    n= 96 diff  +0.00 pp  95% CI [+0.00, +0.00]  McNemar p 1.0000  
+    mmlu     n=192 diff  +0.00 pp  95% CI [+0.00, +0.00]  McNemar p 1.0000  
+    tooluse  n= 96 diff  +0.00 pp  95% CI [+0.00, +0.00]  McNemar p 1.0000  
+    macro    ckpt40 0.8924 vs 0.8924  diff +0.00 pp  95% CI [+0.00, +0.00]  
+decision: {"general_ok": false, "flags": [], "macro_vs_ckpt50_ci_lower_pp": 0.0, "target_ok": null, "ship": "ckpt50 (target missing)", "reason": "general macro CI vs ckpt-50 not entirely above 0 or a flagged task: ckpt-50 stays"}
+
+######## 6 target job: items check (pack code), seed-block check, then the twin (real arm loop, merge skipped, fake server, 8 items) ########
+items 300 seeds 440000-440299 stratum 'L3-full' distinct ids 300; ids shared with block 420000-420299: 0; identical prompts shared: 0
+max prompt tokens 1798 max_tokens 2048 context fit {"ok": true, "max_model_len": 8192} | frozen scorer on fake text: {"n": 300, "solved": 0, "finished": 300}
+TARGET_ITEMS_OK
+-- seed-block check, committed result of seed_check.py (clean export of the committed tree against every ledger):
+{"block": "440000-440299", "n": 300, "tree": "git archive HEAD (round2, competition)", "json_files_scanned": 421, "text_files_scanned": 932, "repo_seed_ints": 19947, "structured_hits": [], "text_hits_outside_this_task": [], "known_block_overlaps": {"screen 400000-400099": 0, "a2 fresh screen 400120-400219 (+ spare to 400319)": 0, "ship300 360000-360299": 0, "dev/heldout 20000-20099": 0, "FULL dev60 20060+": 0, "train >=300000 below 360000": 0, "FULL arms 500000-510099": 0, "600000+": 0, "frozen 7700-7735": 0}, "used_block_overlaps": {"confirm 420000-420299 (ckpt50 vs base tokens run)": 0, "ret
+EFF_TARGET_ARM ckpt50 {"n": 8, "solved": 8, "finished": 8, "errors": 0, "missing": 0, "total_tokens": 304, "mean_tokens_all": 38.0, "tokens_per_solved": 38.0, "mean_tokens_solved_items": 38.0, "tokens_p50": 38, "tokens_p90": 44, "verdict": "DONE", "wall_s": 0.0, "job_s": 2.7, "completion_tokens": 304, "steady_tok_per_s": 304000000000.0, "steady_basis": "overall", "overall_tok_per_s": null, "server_ready_since_launch"
+EFF_TARGET_ARM ckpt40 {"n": 8, "solved": 8, "finished": 8, "errors": 0, "missing": 0, "total_tokens": 304, "mean_tokens_all": 38.0, "tokens_per_solved": 38.0, "mean_tokens_solved_items": 38.0, "tokens_p50": 38, "tokens_p90": 44, "verdict": "DONE", "wall_s": 0.0, "job_s": 0.8, "completion_tokens": 304, "steady_tok_per_s": 304000000000.0, "steady_basis": "overall", "overall_tok_per_s": null, "server_ready_since_launch"
+EFF_TARGET_ARM base {"n": 8, "solved": 8, "finished": 8, "errors": 0, "missing": 0, "total_tokens": 304, "mean_tokens_all": 38.0, "tokens_per_solved": 38.0, "mean_tokens_solved_items": 38.0, "tokens_p50": 38, "tokens_p90": 44, "verdict": "DONE", "wall_s": 0.0, "job_s": 0.7, "completion_tokens": 304, "steady_tok_per_s": 304000000000.0, "steady_basis": "overall", "overall_tok_per_s": null, "server_ready_since_launch": 
+EFF_TARGET {"arms": {"ckpt50": {"solved": 8, "finished": 8, "total_tokens": 304, "tokens_per_solved": 38.0, "wall_s": 0.0, "verdict": "DONE"}, "ckpt40": {"solved": 8, "finished": 8, "total_tokens": 304, "tokens_per_solved": 38.0, "wall_s": 0.0, "verdict": "DONE"}, "base": {"solved": 8, "finished": 8, "total_tokens": 304, "tokens_per_solved": 38.0, "wall_s": 0.0, "verdict": "DONE"}}, "skipped": {}, "rule": {"pair": "c
+-- refusal of a used seed block
+EFF_TARGET STOP_seed_block [420000, 420001, 420002, 420003, 420004]
+
+######## 7 ship rule on synthetic inputs (analyze_general.decide) ########
+macro CI vs ckpt50 above 0, no flags, target ok         -> ship ckpt40                   flags []
+same, target significantly worse                        -> ship ckpt50                   flags []
+macro CI lower bound exactly 0                          -> ship ckpt50                   flags []
+a task at -10.0 pp vs base                              -> ship ckpt50                   flags ['tooluse vs base -10.0 pp']
+a task at -11 pp vs ckpt-50                             -> ship ckpt50                   flags ['gsm8k vs ckpt50 -11.0 pp']
+macro -5.0 vs base                                      -> ship ckpt50                   flags ['macro vs base -5.0 pp']
+3 items missing                                         -> ship ckpt50                   flags []
+target job missing                                      -> ship ckpt50 (target missing)  flags []
+
+DRYRUN_C3040_DONE

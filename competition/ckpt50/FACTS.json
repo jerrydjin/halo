@@ -1,0 +1,612 @@
+{
+  "schema": 1,
+  "title": "ckpt-50 writeup facts (numbers only)",
+  "status": "alternative_candidate_to_r1_lock",
+  "r1_lock_commit": "c064aa9ce5ccb911ace95c5b6c60ce6a0a4fb513",
+  "r1_lock_intact": "competition/LOCK.md and competition/repro/r1_pins.json are not modified by this package. Snapshots: competition/submission.r1.lock.yaml, competition/SUBMISSION.r1.lock.md.",
+  "timezone": "Europe/London (UTC+0 on 2026-12-06). Source reports use GMT/UTC.",
+  "builds_on": {
+    "credit": "tolani007/halo branch work (https://github.com/tolani007/halo/tree/work): public read of Mini offline-GRPO knobs (offline GRPO, LoRA r16/\u03b132). No code was copied.",
+    "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+    "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126",
+    "also": "round2/pivot/GRPO_PLAN.md commit b9df7c01bcecd7e2d3935ab7eefa4f49b5bce5fa; mandated for the ckpt-50 candidate manifest builds_on field."
+  },
+  "numbers": [
+    {
+      "id": "screen100.n",
+      "value": 100,
+      "unit": "paired seeds",
+      "detail": "seeds 400000-400099, one sample per seed per arm",
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_sha256": "bfedb9e14b275dffe96d992490dacb3d6f8d03a4cfa6889d655685cabc37f0e5",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33",
+      "also": "round2/pivot/SCREEN100_REPORT.md"
+    },
+    {
+      "id": "screen100.adapter.finished",
+      "value": 46,
+      "n": 100,
+      "rate": 0.46,
+      "wilson95": [
+        0.366,
+        0.557
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.adapter.success",
+      "value": 35,
+      "n": 100,
+      "rate": 0.35,
+      "wilson95": [
+        0.264,
+        0.447
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.adapter.correct_when_finished",
+      "value": [
+        35,
+        46
+      ],
+      "rate": 0.7609,
+      "wilson95": [
+        0.621,
+        0.861
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.adapter.median_finished_len",
+      "value": 1221.0,
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.adapter.p90_finished_len",
+      "value": 1763.5,
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.adapter.buckets",
+      "value": {
+        "success": 35,
+        "wrong_circuit": 11,
+        "truncated": 53,
+        "not_reproduced": 1
+      },
+      "note": "not_reproduced row L3-full-400058 is unfinished at 2048 tokens; all unfinished samples hit the cap.",
+      "source_file": "round2/pivot/SCREEN100_REPORT.md",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.base.finished",
+      "value": 29,
+      "n": 100,
+      "rate": 0.29,
+      "wilson95": [
+        0.21,
+        0.385
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.base.success",
+      "value": 24,
+      "n": 100,
+      "rate": 0.24,
+      "wilson95": [
+        0.167,
+        0.332
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.base.correct_when_finished",
+      "value": [
+        24,
+        29
+      ],
+      "rate": 0.8276,
+      "wilson95": [
+        0.655,
+        0.924
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.base.median_finished_len",
+      "value": 1564.0,
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.base.p90_finished_len",
+      "value": 1954.6,
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.paired_finish",
+      "value": {
+        "both": 23,
+        "adapter_only_c": 23,
+        "base_only_b": 6,
+        "neither": 48
+      },
+      "diff_pp": 17.0,
+      "mcnemar_exact_p_two_sided": 0.002316,
+      "mcnemar_report_rounded": 0.0023,
+      "paired_newcombe95_pp": [
+        6.84,
+        26.6
+      ],
+      "paired_newcombe95_pp_as_written_in_report": [
+        6.84,
+        26.6
+      ],
+      "unpaired_newcombe95_pp": [
+        3.58,
+        29.59
+      ],
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.paired_success",
+      "value": {
+        "both": 17,
+        "adapter_only_c": 18,
+        "base_only_b": 7,
+        "neither": 58
+      },
+      "diff_pp": 11.0,
+      "mcnemar_exact_p_two_sided": 0.043285,
+      "mcnemar_report_rounded": 0.0433,
+      "paired_newcombe95_pp": [
+        1.38,
+        20.39
+      ],
+      "unpaired_newcombe95_pp": [
+        -1.64,
+        23.18
+      ],
+      "note": "unpaired success interval includes 0; the design is paired.",
+      "source_file": "round2/pivot/screen100/out/SCREEN100_SCORED.json",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.time_cuts",
+      "value": 0,
+      "note": "all 200 generations completed; every unfinished sample hit the 2048 cap",
+      "source_file": "round2/pivot/SCREEN100_REPORT.md",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "screen100.spend_usd",
+      "value": 3.942478,
+      "cap": 5.08,
+      "currency": "USD",
+      "detail": {
+        "cpu_preflight_ap-BSpmZk36zQMyefCczDir7T": 0.001725,
+        "gpu_ap-vznc7hj7cRXPQv5IhKQraJ": 3.940752
+      },
+      "wall_since_launch_s": 2799.8,
+      "status": "provisional until the billing hour closed",
+      "source_file": "round2/pivot/SCREEN100_REPORT.md",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33",
+      "also": "round2/pivot/screen100/out/SPEND.json"
+    },
+    {
+      "id": "screen100.params",
+      "value": {
+        "items": "L3-full",
+        "max_new_tokens": 2048,
+        "effort": 0.1,
+        "temperature": 1.0,
+        "stop_frac": null
+      },
+      "source_file": "round2/pivot/SCREEN100_REPORT.md",
+      "source_commit": "6238e931857e6920086209c5370b7e601d0f9d33"
+    },
+    {
+      "id": "e0g.n",
+      "value": 30,
+      "unit": "L3-full items",
+      "detail": "seeds 20000-20029, greedy T=0, 2048 tokens, effort 0.1",
+      "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.adapter.finished",
+      "value": 15,
+      "n": 30,
+      "rate": 0.5,
+      "wilson95": [
+        0.332,
+        0.668
+      ],
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_sha256": "2df209333b63b1033e7d318302114b8ba1733fa8cbc4751ce7a058827648b13a",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.adapter.success",
+      "value": 10,
+      "n": 30,
+      "rate": 0.333,
+      "wilson95": [
+        0.192,
+        0.512
+      ],
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.adapter.correct_when_finished",
+      "value": [
+        10,
+        15
+      ],
+      "rate": 0.6667,
+      "wilson95": [
+        0.417,
+        0.848
+      ],
+      "median_finished_len": 980,
+      "p90_finished_len_report": 1357,
+      "p90_finished_len_json": 1356.6,
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126",
+      "also": "round2/pivot/GRPO_E0_REPORT.md"
+    },
+    {
+      "id": "e0g.base.finished",
+      "value": 11,
+      "n": 30,
+      "rate": 0.367,
+      "wilson95": [
+        0.219,
+        0.545
+      ],
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.base.success",
+      "value": 8,
+      "n": 30,
+      "rate": 0.267,
+      "wilson95": [
+        0.142,
+        0.444
+      ],
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.base.correct_when_finished",
+      "value": [
+        8,
+        11
+      ],
+      "rate": 0.7273,
+      "wilson95": [
+        0.434,
+        0.903
+      ],
+      "median_finished_len": 1565,
+      "p90_finished_len": 2029,
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.paired_finish",
+      "value": {
+        "both": 9,
+        "adapter_only_c": 6,
+        "base_only_b": 2,
+        "neither": 13
+      },
+      "diff_pp": 13.33,
+      "mcnemar_exact_p_two_sided": 0.289062,
+      "paired_newcombe95_pp": [
+        -4.29,
+        29.5
+      ],
+      "unpaired_newcombe95_pp": [
+        -11.19,
+        35.75
+      ],
+      "report_writes_newcombe": "Newcombe 95% [\u221211.2, +35.8] pp (this is the unpaired interval, includes 0)",
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126",
+      "also": "round2/pivot/GRPO_E0_REPORT.md"
+    },
+    {
+      "id": "e0g.paired_success",
+      "value": {
+        "both": 5,
+        "adapter_only_c": 5,
+        "base_only_b": 3,
+        "neither": 17
+      },
+      "diff_pp": 6.67,
+      "mcnemar_exact_p_two_sided": 0.726562,
+      "paired_newcombe95_pp": [
+        -11.44,
+        24.25
+      ],
+      "unpaired_newcombe95_pp": [
+        -16.03,
+        28.48
+      ],
+      "source_file": "round2/pivot/grpo/e0g/E0G_SCORED.json",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "e0g.verdict",
+      "value": "NO-GO",
+      "detail": "prereg needed adapter finished >=16/30 and success >=8/30 and >= same-run base success. Got 15, 10, and 10>=8. Finished missed by one.",
+      "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126",
+      "prereg": "round2/pivot/PIVOT_PREREG_AMENDMENT_GRPO_20261205T235700Z.md commit 97443e821036b76286849fe772d48ff9db1a0b9f"
+    },
+    {
+      "id": "e0g.same_run_base_matches_s2_rerun_base",
+      "value": true,
+      "detail": "11/30 finished, 8/30 success, median finished 1565",
+      "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "grpo.train",
+      "value": {
+        "verdict": "TRAINED_HEALTHY",
+        "train_runtime_s": 514.5,
+        "train_loss": 0.06653,
+        "peak_mem_gib": 60.15,
+        "mean_s_per_step_first_excluded": 9.6,
+        "wall_since_launch_s": 613.2,
+        "steps": 50,
+        "groups_kept": 311,
+        "rows": 1244,
+        "unmasked_completion_tokens": 743160,
+        "app": "ap-SxnXAV5D34gaskEeFlxUGR"
+      },
+      "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "grpo_e0.spend_usd",
+      "value": 2.129337,
+      "cap": 3.5,
+      "currency": "USD",
+      "detail": {
+        "ap-TXtD1j8k27rBjHt9QCnNjt": 0.001291,
+        "ap-3n0oXf2IgESLxesQ4smRTG": 0.000578,
+        "ap-SxnXAV5D34gaskEeFlxUGR": 0.868234,
+        "ap-IegVHVNT1SSY6R7lfk3UeQ": 1.259235
+      },
+      "note": "This spend is from 00:10\u201300:37 UK on 2026-12-06, before the SPEND_LEDGER.md window that starts 13:23 UK. It is not in that ledger's cumulative.",
+      "source_file": "round2/pivot/GRPO_E0_REPORT.md",
+      "source_commit": "9fde8c23ddfe1fbe87a30b7a07218e8523252126"
+    },
+    {
+      "id": "s2.first_attempt",
+      "value": "FAILED before any optimizer step",
+      "detail": "No loss curve, no adapter. E0 not started. No retry of this attempt.",
+      "source_file": "round2/pivot/S2_REPORT.md",
+      "source_commit": "034c3671d594d3dde53c23965d368103e64165e3"
+    },
+    {
+      "id": "s2.rerun.train",
+      "value": "TRAINED",
+      "steps": 42,
+      "train_runtime_s": 1032,
+      "train_loss": 0.2566,
+      "adapter_volume_path": "checkpoints/interp-pivot-mini-lora/checkpoint-42",
+      "adapter_safetensors_sha256": "a06010c3c865d2ca53cbb5d1c58e26fccd8bc17ab38e85e088ee69e48cda11d6",
+      "app": "ap-Us9bYWV57S8nbh4FiLsIjT",
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "s2.rerun.e0.adapter.finished",
+      "value": 10,
+      "n": 30,
+      "rate": 0.333,
+      "wilson95": [
+        0.192,
+        0.512
+      ],
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "s2.rerun.e0.adapter.success",
+      "value": 6,
+      "n": 30,
+      "rate": 0.2,
+      "wilson95": [
+        0.095,
+        0.373
+      ],
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "s2.rerun.e0.base.finished",
+      "value": 11,
+      "n": 30,
+      "rate": 0.367,
+      "wilson95": [
+        0.219,
+        0.545
+      ],
+      "note": "frozen greedy base row",
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "s2.rerun.e0.base.success",
+      "value": 8,
+      "n": 30,
+      "rate": 0.267,
+      "wilson95": [
+        0.142,
+        0.444
+      ],
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "s2.rerun.e0.screen",
+      "value": "FAILED",
+      "detail": "adapter finished 10/30; prereg needed >=16/30",
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "s2.rerun.scope_spend_usd_approx",
+      "value": 2.75,
+      "cap": 3.64,
+      "currency": "USD",
+      "note": "report says scope total ~ $2.75 of $3.64 (provisional, read 23:01 UTC). Component apps listed in that report.",
+      "source_file": "round2/pivot/S2_RERUN_E0_REPORT.md",
+      "source_commit": "c4cb5155de1883b7f5aabddaaa6ec83c7ec4327c"
+    },
+    {
+      "id": "effort0.2.finished",
+      "value": 0,
+      "n": 30,
+      "wilson95": [
+        0.0,
+        0.114
+      ],
+      "note": "All 30 were time-cuts at 561 tokens; 0 length-cuts. Not a like-for-like 2048-budget comparison. 0.1 was skipped (2.0 s left).",
+      "source_file": "round2/pivot/EFFORT_AND_GRPO_PRECHECK.md",
+      "source_commit": "89850ae0097c0716b542b61e37c35a8cef3c5eda"
+    },
+    {
+      "id": "effort0.2.success",
+      "value": 0,
+      "n": 30,
+      "wilson95": [
+        0.0,
+        0.114
+      ],
+      "source_file": "round2/pivot/EFFORT_AND_GRPO_PRECHECK.md",
+      "source_commit": "89850ae0097c0716b542b61e37c35a8cef3c5eda"
+    },
+    {
+      "id": "effort0.2.spend_usd",
+      "value": 0.31712,
+      "cap": 0.5,
+      "currency": "USD",
+      "status": "provisional",
+      "source_file": "round2/pivot/EFFORT_AND_GRPO_PRECHECK.md",
+      "source_commit": "89850ae0097c0716b542b61e37c35a8cef3c5eda"
+    },
+    {
+      "id": "mistral_probe.verdict",
+      "value": "NO-GO",
+      "gates": "solve >= 50% AND median Mini tokens-to-answer on correct outputs <= 900",
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.model",
+      "value": "mistralai/mistral-large-4-0",
+      "canonical": "mistralai/mistral-large-4-0-20261006",
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.started",
+      "value": 15,
+      "planned": 20,
+      "note": "cap stopped the run; seeds 100715-100719 never started",
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.solve",
+      "value": 2,
+      "n": 15,
+      "rate": 0.133,
+      "wilson95": [
+        0.037,
+        0.379
+      ],
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.finished",
+      "value": 3,
+      "n": 15,
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.accepted",
+      "value": 1,
+      "n": 15,
+      "detail": "seed 100711 only; seed 100705 was correct but had an earlier length turn",
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.mini_median_correct_tokens",
+      "value": 4093,
+      "n": 2,
+      "min": 2825,
+      "max": 5361,
+      "gate_max": 900,
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "mistral_probe.spend_usd",
+      "value": 0.24737,
+      "cap": 0.25,
+      "currency": "USD",
+      "channel": "OpenRouter, not Modal",
+      "api_calls": 73,
+      "http_errors": 0,
+      "source_file": "round2/pivot/TEACHER_PROBE_REPORT.md",
+      "source_commit": "2fe3f3df20e8a83b9ae3e98a1657a89fa5ba1568"
+    },
+    {
+      "id": "r1.heldout.solve",
+      "value": {
+        "baseline": 1,
+        "adapter": 0,
+        "n": 30
+      },
+      "note": "Round-1 lock, one pass each. Not the ckpt-50 headline.",
+      "source_file": "competition/LOCK.md",
+      "source_commit": "c064aa9ce5ccb911ace95c5b6c60ce6a0a4fb513"
+    },
+    {
+      "id": "spend_ledger.cumulative_since_2026-12-06_13:23_UK",
+      "value": 7.934223,
+      "currency": "USD",
+      "status": "provisional",
+      "window": "Standing limits from Jerry (relayed 6 Dec 13:23 UK): up to $10 cap per run, $50 cumulative from 2026-12-06 13:23 UK.",
+      "includes": "forced-stop pilot, n=100 screen ($3.942478 of $5.08), later forced-stop train/dev (including DEV PICK $1.580696).",
+      "does_not_include": "GRPO+E0 $2.129337 (00:10\u201300:37 UK, before this window); S2 rerun scope ~$2.75; effort probe $0.31712; Mistral OpenRouter $0.24737; earlier R1 / ladder spend.",
+      "source_file": "round2/pivot/SPEND_LEDGER.md",
+      "source_commit": "033b28834a7354fb7ae96edae7a6685f9f538604"
+    }
+  ]
+}

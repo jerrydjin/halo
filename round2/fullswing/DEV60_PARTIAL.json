@@ -1,0 +1,60 @@
+{
+ "base": {
+  "n": 30,
+  "success": 1,
+  "finish": 27,
+  "malformed": 0,
+  "comps_ok": 16,
+  "fn_ok_given_comps_ok": 1,
+  "probe_read": 7,
+  "probe_any": 10,
+  "evidence_determined": 2,
+  "buckets": {
+   "wrong_circuit": 25,
+   "distractor": 1,
+   "truncated": 3,
+   "success": 1
+  }
+ },
+ "ckpt50": {
+  "n": 30,
+  "success": 1,
+  "finish": 27,
+  "malformed": 0,
+  "comps_ok": 16,
+  "fn_ok_given_comps_ok": 1,
+  "probe_read": 7,
+  "probe_any": 9,
+  "evidence_determined": 3,
+  "buckets": {
+   "wrong_circuit": 23,
+   "distractor": 3,
+   "truncated": 3,
+   "success": 1
+  }
+ },
+ "sft": {
+  "n": 30,
+  "success": 0,
+  "finish": 24,
+  "malformed": 0,
+  "comps_ok": 2,
+  "fn_ok_given_comps_ok": 0,
+  "probe_read": 5,
+  "probe_any": 8,
+  "evidence_determined": 1,
+  "buckets": {
+   "distractor": 6,
+   "wrong_circuit": 18,
+   "truncated": 6
+  }
+ },
+ "rule": {
+  "base_dev60": 4,
+  "ckpt50_dev60": 3,
+  "sft_block0": 0,
+  "sft_needs_on_20060_20089": 8,
+  "sft_best_case_dev60": 30,
+  "mathematically_possible": true
+ }
+}

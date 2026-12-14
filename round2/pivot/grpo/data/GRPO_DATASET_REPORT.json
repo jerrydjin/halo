@@ -1,0 +1,97 @@
+{
+ "source": "/workspace/halo-staging/proof/real/pivot/s1_sample/sample/filtered/merged_samples.jsonl",
+ "n_groups": 311,
+ "n_rows": 1244,
+ "by_stratum_kept": {
+  "L1-full": 104,
+  "L3-mini": 61,
+  "L3-mid": 55,
+  "L3-full": 91
+ },
+ "by_level_kept": {
+  "L1": 104,
+  "L3": 207
+ },
+ "per_stratum_stats": {
+  "L3-full": {
+   "groups": 248,
+   "samples": 992,
+   "accepted": 265,
+   "truncated": 694,
+   "second_pass_correct": 97,
+   "all_zero_dropped": 134,
+   "nondegenerate_kept": 91,
+   "all_accepted_dropped": 23
+  },
+  "L2-mid": {
+   "groups": 40,
+   "dropped_stratum": 40
+  },
+  "L2-full": {
+   "groups": 40,
+   "dropped_stratum": 40
+  },
+  "L1-full": {
+   "groups": 180,
+   "samples": 720,
+   "accepted": 336,
+   "truncated": 380,
+   "second_pass_correct": 255,
+   "nondegenerate_kept": 104,
+   "all_accepted_dropped": 34,
+   "all_zero_dropped": 42
+  },
+  "L3-mini": {
+   "groups": 140,
+   "samples": 558,
+   "accepted": 134,
+   "truncated": 416,
+   "second_pass_correct": 61,
+   "all_zero_dropped": 73,
+   "nondegenerate_kept": 61,
+   "all_accepted_dropped": 6
+  },
+  "L3-mid": {
+   "groups": 133,
+   "samples": 532,
+   "accepted": 120,
+   "truncated": 394,
+   "second_pass_correct": 40,
+   "all_zero_dropped": 71,
+   "nondegenerate_kept": 55,
+   "all_accepted_dropped": 7
+  }
+ },
+ "reward_formula": "0 if not (finished by EOS within 2048 and frozen scorer ok) else 1 + 0.10*b (b = in-group min-max shorter-is-better over accepted; 0.5 if <2 accepted or tie); second-pass-correct samples ARE accepted (bonus prefers shorter)",
+ "len_bonus_weight": 0.1,
+ "reward_mean": 0.4853,
+ "frac_zero_reward": 0.5378,
+ "n_accepted": 575,
+ "n_truncated": 652,
+ "strict_s1_acceptance_nondegenerate_groups_for_comparison": {
+  "L1-full": 60,
+  "L3-mini": 48,
+  "L3-mid": 45,
+  "L3-full": 82
+ },
+ "prompt_tokens": {
+  "min": 339,
+  "median": 622,
+  "max": 1800
+ },
+ "completion_tokens_rendered": {
+  "min": 523,
+  "median": 2049,
+  "max": 2050,
+  "n_over_2048": 649
+ },
+ "truncated_rows": 652,
+ "truncated_rows_whose_template_end_tags_survive_2048_cut": 0,
+ "seeds": {
+  "min": 300005,
+  "max": 300939,
+  "n": 311
+ },
+ "assertions": "train seeds >=300000; zero overlap with E0 20000-20029, HELDOUT 20000-20099, FROZEN 7700-7735, ladder items, interp first prompts; k in 2..4; >=1 accepted and >=1 rejected",
+ "dataset_sha256": "161305c08fec7fdedef945b8325e22ef525259da325294afd9e56625d6935e8a"
+}

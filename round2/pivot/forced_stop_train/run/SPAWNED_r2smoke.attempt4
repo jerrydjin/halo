@@ -1,0 +1,63 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-XuZFxgVyGKawGSpHoCe85B
+✓ Created objects.
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_sample.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/halo-staging/round2/r2_second_pass.py
+├── ✓ Uploaded /workspace/halo-staging/round2/pivot/tok
+├── ✓ Uploaded /workspace/r2push/round2/pivot/deps/interp_splits.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/deps/items.json
+├── ✓ Uploaded /workspace/r2push/round2/pivot/pivot_seeds.json
+├── ✓ Uploaded /workspace/r2push/round2/pivot/import_closure.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/pivot_cost.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/pivot_filter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/pivot_items.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/pivot_sample.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/pivot_seeds.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/s1_checks.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/s1_checks_v1_initial.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/teacher_probe.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_eval_train.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_import_closure.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_pivot.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_preflight.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_real_preflight.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_s1_checks.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/test_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/modal_pivot_eval.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/modal_pivot_grpo.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/modal_pivot_screen.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/modal_pivot_train.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/modal_pivot_vllm.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded 
+│   /workspace/r2push/round2/pivot/modal/pivot_real_effort_preflight.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_real_eval_preflight.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_real_preflight.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_grpo.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_screen.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_train.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_vllm.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_tiny_model.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/build_r2_groups.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/compare_lp.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/convert_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/fresh_seeds_r2.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/hf_score_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/merge_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_hfscore.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_merge.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_sample.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/r2_sample_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/test_convert_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/test_merge_adapter.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/test_r2_sample.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/out/hf_ref.json
+├── ✓ Created Function remote_smoke.
+├── ✓ Created Function remote_sample.
+└── ✓ Created Function preflight.
+[pivot] spawned r2 kind=smoke call_id fc-01M9AXC0BCW17XP59SQBYQ5HDP

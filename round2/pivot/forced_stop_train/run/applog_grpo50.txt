@@ -1,0 +1,6 @@
+[fs] 0.3 fs_offline_grpo: dataset /workspace/fs_data/groups.jsonl pre-rendered rows=357
+[fs] 35.3 fs_offline_grpo: patches {'render_patched': True, 'close_patched': True} init_adapter=/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50
+[fs] 35.3 fs_offline_grpo: health_gate=GateConfig(check_after_steps=3, max_seconds_per_step=20, max_peak_mem_gib=120, max_loss_increase=1000000.0)
+[fs] 61.0 [fs] init_adapter /mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50 mode=peft_model lora_B={'n_lora_B': 120, 'sha16': '280907f7f06ac373', 'abs_sum': 1267.076570034027} trainable_params=7716864
+[fs] 68.2 12/06/2026 14:31:35 - INFO - halo.trainers.grpo.offline.group_rows - drop_degenerate_groups: kept 357/357 training groups (dropped groups scored all-alike or held < 2 completions)
+[fs] 70.1 12/06/2026 14:31:37 - INFO - halo.trainers.grpo.offline.group_rows - drop_degenerate_groups: kept 100/100 evaluation groups (dropped groups scored all-alike or held < 2 completions)

@@ -1,0 +1,94 @@
+{
+ "schema": 1,
+ "note": "Content sha256s for the adapter were not taken: modal volume ls has sizes and mtimes only, and the weights were not downloaded (egress). Data sha256s are of local files byte-identical to the R1 train set.",
+ "model": "thinkingmachines/Inkling-2-Mini",
+ "model_revision": "fcd43a4241eb71e9f56f5f4d4bb125438cc613d9",
+ "halo_base_commit": "12fac07e14228bdd873c2dd06283f4f0325bb36f",
+ "r1_trained_at_commit": "db5cca3f2f52",
+ "adapter": {
+  "volume": "halo-runs",
+  "workspace": "jerrydjin",
+  "path": "/mnt/halo/checkpoints/interp-round1-mini-lora/checkpoint-52",
+  "steps": 52,
+  "train_loss": 0.5797,
+  "sft_wall_s": 2474,
+  "listing_source": "modal volume ls --json (2026-12-05, metadata only, no get)",
+  "files": [
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/README.md",
+    "bytes": 5235,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/adapter_config.json",
+    "bytes": 1249,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/adapter_model.safetensors",
+    "bytes": 15471984,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/chat_template.jinja",
+    "bytes": 6868,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/processor_config.json",
+    "bytes": 461,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/scheduler.pt",
+    "bytes": 1465,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/tokenizer.json",
+    "bytes": 26178678,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/tokenizer_config.json",
+    "bytes": 2925,
+    "modified_utc": "2026-12-04 16:53:18+00:00",
+    "sha256": null
+   },
+   {
+    "path": "checkpoints/interp-round1-mini-lora/checkpoint-52/trainer_state.json",
+    "bytes": 29373,
+    "modified_utc": "2026-12-04 16:53:21+00:00",
+    "sha256": null
+   }
+  ]
+ },
+ "data": {
+  "name": "interp_round1.jsonl",
+  "generator": "competition/interp_env/build_round1.py (solver_r1, 560 seeds, 552 kept)",
+  "rows": 2322,
+  "bytes": 14002481,
+  "sha256": "a61864e17924d9497b513be48d4fcf5a4889e575a49bdbdc1ea40272f4a5bffc",
+  "local_copy": "/workspace/halo-staging/sft/interp_round1.jsonl",
+  "hf_id": null
+ },
+ "heldout_targets": {
+  "seeds": "20000-20029",
+  "regenerated_from": "competition/interp_env/toy.py make_target(seed)",
+  "gt_sha256_json_dumps_sort_keys": "9c538a557a2916cf392b10dae503c8e5168008604c5ecd91c157e1b2677b3cfe",
+  "params_sha256_json_dumps_sort_keys": "eff20f70f0e879c7cf36be14e6b57b3acbe56b9b0652919c155a1b6ea5dcf7e8",
+  "pinned_in": "competition/interp_env/tests/test_determinism.py"
+ },
+ "tokenized_rows_at_tip": {
+  "unpacked_ids_labels_sha256": "c6148422b0a92a36294819128b0ec52b67791768d75d72946d03e899c502d470",
+  "identical_to_db5cca3f": true,
+  "source": "competition/repro/cpu_dryrun_results.json"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "kind": "dagsample",
+ "launch": 1796747219.2976446,
+ "run_dir": "/mnt/halo/fullswing/eval_dagsample_1796747219",
+ "spec": {
+  "adapter": "ckpt50",
+  "arms": "trained",
+  "blocks": [
+   [
+    610013,
+    60
+   ]
+  ],
+  "t_fn": 1500,
+  "cap_usd": 2.27
+ },
+ "guard_trip_s": 1350.8,
+ "blocks": [
+  {
+   "block": "block0_610013",
+   "start": 610013,
+   "n": 60,
+   "argv": [
+    "/usr/bin/python",
+    "/code/eval_interp_anyseed.py",
+    "--adapter",
+    "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+    "--arms",
+    "trained",
+    "--target-seed-start",
+    "610013",
+    "--n-targets",
+    "60",
+    "--repeats",
+    "1",
+    "--seed",
+    "0",
+    "--rounds",
+    "4",
+    "--limit",
+    "24",
+    "--cap",
+    "2048",
+    "--temperature",
+    "1.0",
+    "--top-p",
+    "1.0",
+    "--effort",
+    "0.1",
+    "--stop-frac",
+    "0.9",
+    "--attn",
+    "eager",
+    "--loader",
+    "multimodal",
+    "--deadline-s",
+    "0",
+    "--backend",
+    "hf",
+    "--out",
+    "/tmp/fsw_eval_dagsample/block0_610013"
+   ],
+   "rc": 0,
+   "tripped": false,
+   "elapsed_s": 806.0,
+   "est_spend_usd": 1.1997,
+   "outputs_missing": [],
+   "metrics_complete": true,
+   "scores": {
+    "trained": {
+     "score": 0.05,
+     "solved_total": 3,
+     "n_total": 60,
+     "buckets_total": {
+      "wrong_circuit": 43,
+      "success": 3,
+      "distractor": 10,
+      "truncated": 4
+     }
+    }
+   }
+  }
+ ],
+ "eval_interp_sha256": "be070f743729671c08222d2e36ab938ff6e5c92d72a5b73adb56eb33d68ab789",
+ "launcher_sha256": "2441e6b6faa8fa0c477ecef8a687907fc3d95a15ddbbb8d5f6215635931d7a5e",
+ "script": "/code/eval_interp_anyseed.py",
+ "adapter": {
+  "dir": "/mnt/halo/checkpoints/interp-pivot-grpo-lora/checkpoint-50",
+  "errors": [],
+  "r": 16,
+  "lora_alpha": 32,
+  "sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+  "ok": true,
+  "kind_adapter": "ckpt50"
+ },
+ "adapter_sha256": "11c18727043533bd90ef3ed92e638e2a81a57394de0b8ba4a722b991e7832598",
+ "elapsed_s": 807.1,
+ "est_spend_usd": 1.2013,
+ "complete": true
+}

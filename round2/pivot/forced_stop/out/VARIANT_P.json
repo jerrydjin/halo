@@ -1,0 +1,31 @@
+{
+ "prompt_prefix_max_prompt_length": 3456,
+ "max_completion_length": 64,
+ "groups_kept": 57,
+ "rows": 285,
+ "prompt_len(min,median,max)": [
+  1600,
+  2279,
+  3191
+ ],
+ "prompt_rows_at_cap(left-truncated)": 0,
+ "forced_rows": 228,
+ "forced_completion_len(min,max)": [
+  41,
+  42
+ ],
+ "forced_rows_start_with_END_TRIPLE": 228,
+ "forced_rows_end_with_EOS": 228,
+ "natural_rows": 57,
+ "natural_len(min,max)": [
+  64,
+  64
+ ],
+ "natural_rows_with_any_end_tag_or_eos": 0,
+ "natural_tail_retokenizes_identically": "60/60",
+ "advantage(min,max)": [
+  -1.282,
+  1.282
+ ],
+ "prompt_sequence_tokens_per_row(prompt+completion, max)": 3255
+}

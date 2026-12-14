@@ -1,0 +1,76 @@
+{
+ "kind": "e0_effort",
+ "arm": "base",
+ "efforts": [
+  0.2,
+  0.1
+ ],
+ "boot_s_since_launch": 11.9,
+ "passes": [
+  {
+   "arm": "base",
+   "effort": 0.2,
+   "seed": 0,
+   "chunks": [
+    {
+     "chunk": 0,
+     "n": 30,
+     "max_len": 1800,
+     "secs": 144.6,
+     "finished": 0
+    }
+   ],
+   "since_launch": 211.2
+  }
+ ],
+ "summaries": {
+  "0.2": {
+   "n": 30,
+   "finished": 0,
+   "ok": 0,
+   "finish_rate": 0.0,
+   "ok_rate": 0.0,
+   "ok_given_finished": [
+    0,
+    0
+   ],
+   "ok_given_finished_rate": null,
+   "wilson_finish": [
+    0.0,
+    0.114
+   ],
+   "wilson_ok": [
+    0.0,
+    0.114
+   ],
+   "wilson_ok_given_finished": null,
+   "median_tokens_finished": null,
+   "p90_tokens_finished": null,
+   "n_length_cut": 0,
+   "n_time_cut": 30,
+   "go_finished_ge_16": false,
+   "go_ok_given_finished_ge_70": false,
+   "go": false
+  }
+ },
+ "render_check": [
+  {
+   "effort": 0.2,
+   "ok": true,
+   "line": "Thinking effort level: 0.2",
+   "id": "L3-full-20000",
+   "n_prompt_tokens": 1784
+  }
+ ],
+ "skipped": [
+  {
+   "effort": 0.1,
+   "reason": "deadline",
+   "left_s": 2.0
+  }
+ ],
+ "load_done_since_launch": 66.1,
+ "adapter": null,
+ "done": true,
+ "since_launch_s": 212.0
+}

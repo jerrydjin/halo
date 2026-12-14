@@ -1,0 +1,28 @@
+{
+ "n": 1200,
+ "base": 340000,
+ "min_seed": 340000,
+ "max_seed": 341200,
+ "scanned": 1201,
+ "rejected": {
+  "struct_eval": 1
+ },
+ "rejected_total": 1,
+ "out_of_range": 0,
+ "arm_a_sampled_seeds": 1000,
+ "by_stratum": {
+  "L3-full": 430,
+  "L1-full": 306,
+  "L3-mini": 233,
+  "L3-mid": 231
+ },
+ "leak_check": {
+  "pass": true,
+  "exact_prompt_collisions": 0,
+  "target_exact_hash_collisions": 0,
+  "target_struct_hash_collisions": 0
+ },
+ "pool_sha256": "59cf71b714de2351e4f8286e82e58eedf915a495c22798ef1aa5fc9efcf0d996",
+ "launch_n": 600,
+ "launch_sha256": "884de71a7f4dcce6ccf668c9f12cac62fcc03dc830e45d82eeacc2efef940f03"
+}

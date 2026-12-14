@@ -1,0 +1,17 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+https://modal.com/apps/jerrydjin/main/ap-6AvJ2a74ALiGGFZmWFtBiE
+✓ Created objects.
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/modal_r2_hfscore.py
+├── ✓ Uploaded /workspace/halo-staging/interp
+├── ✓ Uploaded /workspace/halo-staging/hcr
+├── ✓ Uploaded /workspace/halo-staging/eval
+├── ✓ Uploaded /workspace/halo-staging/ladder
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_modal_lib.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/modal/pivot_stage_eval.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/forced_stop_train/fs_eval_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/hf_score_stage.py
+├── ✓ Uploaded /workspace/r2push/round2/pivot/grpo_r2/out/hf_ref.json
+├── ✓ Created Function remote_hfscore.
+└── ✓ Created Function preflight.
+[pivot] spawned r2 hfscore call_id fc-01M9AYACFRX20TVT355288QK2V

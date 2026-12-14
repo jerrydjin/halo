@@ -1,0 +1,167 @@
+{
+  "effort_render": {
+    "ok": true,
+    "tokdir": "/workspace/halo-staging/round2/pivot/tok",
+    "n_items": 1,
+    "rows": [
+      {
+        "id": "L3-full-20000",
+        "kind": "set",
+        "kwarg": 0.2,
+        "expected": 0.2,
+        "got": 0.2,
+        "line": "Thinking effort level: 0.2",
+        "n_tokens": 1784,
+        "ok": true,
+        "head": "<|message_system|><|content_text|>Thinking effort level: 0.2<|end_message|><|message_user|><|content_text|>You are an interpretability researcher. A small neural network is in front of you; find the circuit that makes ou"
+      },
+      {
+        "id": "L3-full-20000",
+        "kind": "set",
+        "kwarg": 0.1,
+        "expected": 0.1,
+        "got": 0.1,
+        "line": "Thinking effort level: 0.1",
+        "n_tokens": 1784,
+        "ok": true,
+        "head": "<|message_system|><|content_text|>Thinking effort level: 0.1<|end_message|><|message_user|><|content_text|>You are an interpretability researcher. A small neural network is in front of you; find the circuit that makes ou"
+      },
+      {
+        "id": "L3-full-20000",
+        "kind": "set",
+        "kwarg": 0.9,
+        "expected": 0.9,
+        "got": 0.9,
+        "line": "Thinking effort level: 0.9",
+        "n_tokens": 1784,
+        "ok": true,
+        "head": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>You are an interpretability researcher. A small neural network is in front of you; find the circuit that makes ou"
+      },
+      {
+        "id": "L3-full-20000",
+        "kind": "unset",
+        "kwarg": null,
+        "expected": 0.9,
+        "got": 0.9,
+        "line": "Thinking effort level: 0.9",
+        "n_tokens": 1784,
+        "ok": true,
+        "head": "<|message_system|><|content_text|>Thinking effort level: 0.9<|end_message|><|message_user|><|content_text|>You are an interpretability researcher. A small neural network is in front of you; find the circuit that makes ou"
+      }
+    ],
+    "note": "token counts for 0.1/0.2/0.9 are typically identical; the effort line string is the check."
+  },
+  "effort_twin": {
+    "ok": true,
+    "summaries": {
+      "0.2": {
+        "n": 30,
+        "finished": 30,
+        "ok": 30,
+        "finish_rate": 1.0,
+        "ok_rate": 1.0,
+        "ok_given_finished": [
+          30,
+          30
+        ],
+        "ok_given_finished_rate": 1.0,
+        "wilson_finish": [
+          0.886,
+          1.0
+        ],
+        "wilson_ok": [
+          0.886,
+          1.0
+        ],
+        "wilson_ok_given_finished": [
+          0.886,
+          1.0
+        ],
+        "median_tokens_finished": 400,
+        "p90_tokens_finished": 400,
+        "n_length_cut": 0,
+        "n_time_cut": 0,
+        "go_finished_ge_16": true,
+        "go_ok_given_finished_ge_70": true,
+        "go": true
+      },
+      "0.1": {
+        "n": 30,
+        "finished": 0,
+        "ok": 0,
+        "finish_rate": 0.0,
+        "ok_rate": 0.0,
+        "ok_given_finished": [
+          0,
+          0
+        ],
+        "ok_given_finished_rate": null,
+        "wilson_finish": [
+          0.0,
+          0.114
+        ],
+        "wilson_ok": [
+          0.0,
+          0.114
+        ],
+        "wilson_ok_given_finished": null,
+        "median_tokens_finished": null,
+        "p90_tokens_finished": null,
+        "n_length_cut": 30,
+        "n_time_cut": 0,
+        "go_finished_ge_16": false,
+        "go_ok_given_finished_ge_70": false,
+        "go": false
+      }
+    },
+    "render_check": [
+      {
+        "effort": 0.2,
+        "ok": true,
+        "line": "Thinking effort level: 0.2",
+        "id": "L3-full-20000",
+        "n_prompt_tokens": 910
+      },
+      {
+        "effort": 0.1,
+        "ok": true,
+        "line": "Thinking effort level: 0.1",
+        "id": "L3-full-20000",
+        "n_prompt_tokens": 910
+      }
+    ],
+    "calls": [
+      {
+        "n": 30,
+        "effort": 0.2,
+        "temperature": 0.0,
+        "max_new": 2048
+      },
+      {
+        "n": 30,
+        "effort": 0.1,
+        "temperature": 0.0,
+        "max_new": 2048
+      }
+    ],
+    "efforts": [
+      0.2,
+      0.1
+    ]
+  },
+  "function_spec": {
+    "ok": true,
+    "stages_e0_effort": [
+      238,
+      226
+    ],
+    "launcher": [
+      238,
+      226
+    ],
+    "remote_timeout": 238,
+    "worst_case_usd": 0.4779,
+    "preflight_is_cpu": true
+  },
+  "ok": true
+}

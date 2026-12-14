@@ -1,0 +1,83 @@
+{
+ "baseline_usd": 170.0,
+ "baseline_read_at": "2026-12-09T02:42:31Z",
+ "cap_usd": 25.0,
+ "jobs": [
+  {
+   "tag": "tl20-preflight-attempt1-failed",
+   "job_id": "6b18c017126924c4c852006f",
+   "flavor": "cpu-upgrade",
+   "timeout_s": 1800,
+   "cap_usd": 0.0155,
+   "launched_at": "2026-12-09T02:42:31Z",
+   "balance_before": 170.0,
+   "status": "closed",
+   "balance_after": 170.0,
+   "est_cost_usd": 0.0155,
+   "ended_at": "2026-12-09T02:43:20Z",
+   "autorecharge_off_confirmed": "Jerry 2026-12-08 23:50 UK via parent",
+   "final_stage": "ERROR",
+   "note": "job_entry.sh KIND parameter-expansion brace bug (exit 2 after 8 s); fixed; tag renamed so the corrected preflight can launch"
+  },
+  {
+   "tag": "tl20-preflight",
+   "job_id": "6b18c057126924c4c85200b9",
+   "flavor": "cpu-upgrade",
+   "timeout_s": 1800,
+   "cap_usd": 0.0155,
+   "launched_at": "2026-12-09T02:43:35Z",
+   "balance_before": 170.0,
+   "status": "closed",
+   "balance_after": 169.99900000000002,
+   "est_cost_usd": 0.0155,
+   "ended_at": "2026-12-09T02:44:53Z",
+   "autorecharge_off_confirmed": "Jerry 2026-12-08 23:50 UK via parent",
+   "final_stage": "COMPLETED"
+  },
+  {
+   "tag": "tl20-l3-pass1",
+   "job_id": "6b18c0a76c85904311530f5e",
+   "flavor": "h200",
+   "timeout_s": 4680,
+   "cap_usd": 6.5807,
+   "launched_at": "2026-12-09T02:44:55Z",
+   "balance_before": 169.99900000000002,
+   "status": "closed",
+   "balance_after": 158.665712,
+   "est_cost_usd": 6.5807,
+   "ended_at": "2026-12-09T03:33:52Z",
+   "autorecharge_off_confirmed": "Jerry 2026-12-08 23:50 UK via parent",
+   "final_stage": "COMPLETED"
+  },
+  {
+   "tag": "tl20-general",
+   "job_id": "6b18c0a86c85904311530f60",
+   "flavor": "h200",
+   "timeout_s": 6300,
+   "cap_usd": 8.8298,
+   "launched_at": "2026-12-09T02:44:56Z",
+   "balance_before": 169.99900000000002,
+   "status": "closed",
+   "balance_after": 156.66572,
+   "est_cost_usd": 8.8298,
+   "ended_at": "2026-12-09T03:51:00Z",
+   "autorecharge_off_confirmed": "Jerry 2026-12-08 23:50 UK via parent",
+   "final_stage": "COMPLETED"
+  },
+  {
+   "tag": "tl20-l3-pass2",
+   "job_id": "6b18c2f9126924c4c85203c0",
+   "flavor": "h200",
+   "timeout_s": 4680,
+   "cap_usd": 6.5807,
+   "launched_at": "2026-12-09T02:54:49Z",
+   "balance_before": 168.33234000000002,
+   "status": "closed",
+   "balance_after": 157.082385,
+   "est_cost_usd": 6.5807,
+   "ended_at": "2026-12-09T03:44:36Z",
+   "autorecharge_off_confirmed": "Jerry 2026-12-08 23:50 UK via parent",
+   "final_stage": "COMPLETED"
+  }
+ ]
+}

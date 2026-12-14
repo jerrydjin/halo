@@ -1,0 +1,23 @@
+{
+ "verdict": "MERGED_PARTIAL",
+ "n": 128,
+ "slope": 0.552471096380232,
+ "ci95": [
+  0.18749526868587116,
+  0.8336014923202237
+ ],
+ "n_boot": 4000,
+ "seed": 0,
+ "corr": 0.581242185257781,
+ "mean_abs_merged_vs_hf_lora": 0.09442684510262273,
+ "mean_abs_merged_vs_hf_base": 0.13212593830099328,
+ "mean_abs_vllm_base_vs_hf_base": 0.08753579123785582,
+ "mean_abs_effect_vllm": 0.1376710707063532,
+ "mean_abs_effect_hf": 0.13811781930778128,
+ "sign_agreement": {
+  "n": 37,
+  "agree": 25,
+  "frac": 0.6756756756756757,
+  "min_abs_effect_hf": 0.1
+ }
+}

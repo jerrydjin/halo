@@ -1,0 +1,189 @@
+{
+ "samples": "out/sample/samples.jsonl",
+ "samples_sha256": "abc405eae93dfb73d96e060bd3715a618d1ab4bc2ad90876483dfe96df6b8127",
+ "n_records": 2400,
+ "n_error_records_dropped": 0,
+ "total_rollouts": 2400,
+ "masked_truncated": 254,
+ "masked_fraction": 0.1058,
+ "groups": 600,
+ "group_categories": {
+  "skipped_lt2_nontrunc": {
+   "n": 18,
+   "pct_of_groups": 3.0
+  },
+  "all_wrong": {
+   "n": 17,
+   "pct_of_groups": 2.8
+  },
+  "all_right": {
+   "n": 459,
+   "pct_of_groups": 76.5
+  },
+  "usable": {
+   "n": 106,
+   "pct_of_groups": 17.7
+  }
+ },
+ "usable": 106,
+ "per_stratum": {
+  "L1-full": {
+   "rollouts": 612,
+   "masked_truncated": 46,
+   "masked_fraction": 0.0752,
+   "groups": 153,
+   "categories": {
+    "skipped_lt2_nontrunc": {
+     "n": 1,
+     "pct_of_groups": 0.7
+    },
+    "all_wrong": {
+     "n": 0,
+     "pct_of_groups": 0.0
+    },
+    "all_right": {
+     "n": 144,
+     "pct_of_groups": 94.1
+    },
+    "usable": {
+     "n": 8,
+     "pct_of_groups": 5.2
+    }
+   },
+   "correct_non_truncated": 557,
+   "eos_but_scorer_unfinished": 0
+  },
+  "L3-full": {
+   "rollouts": 836,
+   "masked_truncated": 113,
+   "masked_fraction": 0.1352,
+   "groups": 209,
+   "categories": {
+    "skipped_lt2_nontrunc": {
+     "n": 12,
+     "pct_of_groups": 5.7
+    },
+    "all_wrong": {
+     "n": 10,
+     "pct_of_groups": 4.8
+    },
+    "all_right": {
+     "n": 143,
+     "pct_of_groups": 68.4
+    },
+    "usable": {
+     "n": 44,
+     "pct_of_groups": 21.1
+    }
+   },
+   "correct_non_truncated": 615,
+   "eos_but_scorer_unfinished": 0
+  },
+  "L3-mid": {
+   "rollouts": 476,
+   "masked_truncated": 54,
+   "masked_fraction": 0.1134,
+   "groups": 119,
+   "categories": {
+    "skipped_lt2_nontrunc": {
+     "n": 4,
+     "pct_of_groups": 3.4
+    },
+    "all_wrong": {
+     "n": 5,
+     "pct_of_groups": 4.2
+    },
+    "all_right": {
+     "n": 78,
+     "pct_of_groups": 65.5
+    },
+    "usable": {
+     "n": 32,
+     "pct_of_groups": 26.9
+    }
+   },
+   "correct_non_truncated": 356,
+   "eos_but_scorer_unfinished": 0
+  },
+  "L3-mini": {
+   "rollouts": 476,
+   "masked_truncated": 41,
+   "masked_fraction": 0.0861,
+   "groups": 119,
+   "categories": {
+    "skipped_lt2_nontrunc": {
+     "n": 1,
+     "pct_of_groups": 0.8
+    },
+    "all_wrong": {
+     "n": 2,
+     "pct_of_groups": 1.7
+    },
+    "all_right": {
+     "n": 94,
+     "pct_of_groups": 79.0
+    },
+    "usable": {
+     "n": 22,
+     "pct_of_groups": 18.5
+    }
+   },
+   "correct_non_truncated": 388,
+   "eos_but_scorer_unfinished": 0
+  }
+ },
+ "dropped_stratum": {},
+ "completion_tokens": {
+  "all": {
+   "n": 2400,
+   "min": 471,
+   "median": 1988.0,
+   "mean": 2220.2,
+   "p90": 4096,
+   "max": 4096
+  },
+  "non_truncated": {
+   "n": 2146,
+   "min": 471,
+   "median": 1834.0,
+   "mean": 1998.2,
+   "p90": 3358,
+   "max": 4091
+  },
+  "kept": {
+   "n": 394,
+   "min": 471,
+   "median": 1948.0,
+   "mean": 2046.6,
+   "p90": 3341,
+   "max": 4055
+  }
+ },
+ "group_sizes": {
+  "2": 4,
+  "3": 22,
+  "4": 80
+ },
+ "reward": "1.0 iff finished by EOS within 4096 and frozen scorer finished & ok, else 0.0; truncated rollouts masked (dropped before reward/advantage)",
+ "keep_rule": ">= 2 non-truncated members, >= 1 correct and >= 1 wrong among them",
+ "kept_by_stratum": {
+  "L3-mini": 22,
+  "L3-full": 44,
+  "L1-full": 8,
+  "L3-mid": 32
+ },
+ "seeds": {
+  "min": 340010,
+  "max": 340596,
+  "n": 106
+ },
+ "prerendered": {
+  "path": "out/groups/a2_groups.jsonl",
+  "sha256": "5915f36d4c7ffdf5f0bfda839f2b1a5a541b94d26a3d5d7ae0f44cd3b7d32940",
+  "rows": 106,
+  "equivalence_check_ok": true,
+  "copied_to": "/workspace/r2push/round2/pivot/forced_stop_train/data/a2_groups.jsonl"
+ },
+ "row_sha256": "5915f36d4c7ffdf5f0bfda839f2b1a5a541b94d26a3d5d7ae0f44cd3b7d32940",
+ "rows": 106
+}
